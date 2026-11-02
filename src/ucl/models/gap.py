@@ -118,9 +118,12 @@ def domestic_frame(cutoff) -> pd.DataFrame:
 def prepare(frame: pd.DataFrame) -> pd.DataFrame:
     """Add the shots-off-target columns the paper's third measure needs.
 
-    Floored at zero: one row in 33,930 (Newcastle v West Ham, 2021-08-15)
-    records more shots on target than shots, and a negative count of attacking
-    plays would send the replay chasing an impossible observation.
+    Floored at zero: a few rows (Newcastle v West Ham on 2021-08-15,
+    Fiorentina v Atalanta on 2026-10-29) record more shots on target than
+    shots, and a negative count of attacking plays would send the replay
+    chasing an impossible observation. The count of such typos belongs to the
+    data pull, so ``tests/test_football_data.py`` asserts the floor, not a
+    number of rows.
     """
     out = frame.copy()
     out["shots_off_home"] = (out.shots_home - out.sot_home).clip(lower=0)

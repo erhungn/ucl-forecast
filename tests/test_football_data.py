@@ -9,6 +9,7 @@ from ucl.data.football_data import (
     EXTRA_LEAGUES, MAIN_LEAGUES, cached_files, load_results,
 )
 from ucl.data.manifest import CacheNameError
+from ucl.models import gap
 
 
 def test_cache_has_both_schemas():
@@ -91,20 +92,42 @@ def test_the_two_schemas_produce_the_same_columns():
     assert list(extra.columns) == list(main.columns)
 
 
-def test_shots_on_target_exceed_shots_in_exactly_one_known_row():
-    """One football-data typo in 33,930 matches, and it must stay known.
+def test_shots_on_target_can_exceed_shots_and_the_derived_count_is_floored():
+    """football-data ships occasional shot typos, and the floor must hold.
 
-    Shots off target is shots minus shots on target, so this row would make it
-    -1. Newcastle v West Ham, 2021-08-15: 8 away shots, 9 on target. Anything
-    that derives a count from these columns has to floor it at zero.
+    Shots off target is shots minus shots on target, so such a row goes
+    negative and a negative count of attacking plays would send the GAP replay
+    chasing an impossible observation. ``gap.prepare`` floors it at zero.
+
+    This pins the **invariant**, not a row count. It used to assert exactly one
+    such row (Newcastle v West Ham, 2021-08-15, 8 away shots and 9 on target),
+    which held until the 2026-11-02 fetch brought in a second (Fiorentina v
+    Atalanta, 2026-10-29, 2 away shots and 5 on target). A count of upstream
+    typos is a property of a data pull, not of this code, so the assertion is
+    on what the code does about them.
     """
     frame = load_results(date(2027, 7, 1))
     bad = frame[(frame.sot_home > frame.shots_home)
                 | (frame.sot_away > frame.shots_away)]
-    assert len(bad) == 1
-    row = bad.iloc[0]
-    assert (row.home, row.away) == ("Newcastle", "West Ham")
-    assert row.date.date() == date(2021, 8, 15)
+
+    # The original row is in the frozen history cache, so it stays.
+    assert ((bad.home == "Newcastle") & (bad.away == "West Ham")
+            & (bad.date.dt.date == date(2021, 8, 15))).any(), (
+        "the known 2021-08-15 typo disappeared, so this test no longer "
+        "exercises the floor")
+
+    # Rare enough that a flood would mean the schema moved, not a typo.
+    assert len(bad) < 20, (
+        f"{len(bad)} rows have more shots on target than shots; that is too "
+        f"many to be typos and suggests the columns have been swapped")
+
+    prepared = gap.prepare(frame)
+    for side in ("home", "away"):
+        derived = prepared[f"shots_off_{side}"].dropna()
+        assert (derived >= 0).all(), f"shots_off_{side} went negative"
+    # The floor actually fires on these rows rather than being dead code.
+    floored = gap.prepare(bad)
+    assert ((floored.shots_off_home == 0) | (floored.shots_off_away == 0)).all()
 
 
 def test_the_shot_counts_are_plausible():
