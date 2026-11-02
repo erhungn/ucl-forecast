@@ -6,7 +6,9 @@ the code or from a fitted output rather than from a write-up.
 
 Fitted values quoted as "at the 2026-27 cutoff" are at `cutoff_date`
 = **2026-09-07**, the day before matchday 1, and come from
-`results/model_v2/model_2026-27.json` unless stated otherwise.
+`results/model_v3/model_2026-27.json` unless stated otherwise. v3 is the
+published model since **2026-11-02**; v2's own fitted values, where they are
+quoted for comparison, come from `results/model_v2/model_2026-27.json`.
 
 **Contents**
 
@@ -267,22 +269,38 @@ market-wide inflation cancel.
 rates, because the covariates are keyed by club id and cannot be evaluated
 without them — a guard added after that exact bug cost two re-runs.
 
-### Fitted coefficients, model v2
+### Fitted coefficients, model v3
 
 At the 2026-27 cutoff: **65,389 matches**, converged, full log-likelihood
-**−192,131.957**.
+**−192,094.330**.
 
 | parameter | value | meaning |
 |---|---|---|
-| $a$ | **0.169513** | log base rate, ≈ 1.185 goals |
-| $h$ | **0.233734** | home advantage, a factor of $e^{h}$ ≈ 1.263 on the home rate |
-| $b$ | **0.698176** | per 400 Elo points |
-| $\beta$ for `d_value` | **+0.040042** | per unit of log value ratio |
-| $\beta$ for `d_gap_sot` | **+0.023307** | per shot on target above Elo's prediction |
-| $\beta$ for `d_gap_shots_off` | **−0.003423** | |
-| $\beta$ for `d_gap_corners` | **−0.003195** | |
+| $a$ | **0.169889** | log base rate, ≈ 1.185 goals |
+| $h$ | **0.226537** | home advantage, a factor of $e^{h}$ ≈ 1.254 on the home rate |
+| $b$ | **0.697462** | per 400 Elo points |
+| $\beta$ for `d_value` | **+0.040052** | per unit of log value ratio |
+| $\beta$ for `d_gap_sot` | **+0.023075** | per shot on target above Elo's prediction |
+| $\beta$ for `d_gap_shots_off` | **−0.003411** | |
+| $\beta$ for `d_gap_corners` | **−0.003012** | |
+| $c_{\text{ucl main}}$ | **+0.104037** | goal scale on both rates, a factor of **1.1096** |
+| $c_{\text{other european}}$ | **−0.034772** | a factor of 0.9658 |
+| $g_{\text{ucl main}}$ | **+0.003960** | extra home advantage, home side only, zero at a neutral venue |
+| $g_{\text{other european}}$ | **+0.091344** | |
 
-Model v1 is the same form with `d_value` alone; its coefficients are in
+Domestic is the baseline level, so $c_{\text{domestic}} = g_{\text{domestic}} = 0$
+and the domestic arithmetic is unchanged in form. Note where the home-advantage
+term landed: $g_{\text{ucl main}}$ is essentially zero and $g_{\text{other
+european}}$ carries it, the same pattern as in all four backtest folds. It was
+declared before the run and kept as declared.
+
+**Model v2 is this form with the four level terms absent** — absent, not set to
+zero — and its coefficients are $a$ 0.169513, $h$ 0.233734, $b$ 0.698176,
+`d_value` +0.040042, `d_gap_sot` +0.023307, `d_gap_shots_off` −0.003423,
+`d_gap_corners` −0.003195, at log-likelihood −192,131.957. Configuring v3 that
+way reproduces `results/model_v2/forecast_2026-27.csv` **bit-identically** at
+50,000 iterations and seed 20260907, which was gate 1 of the promotion. Model
+v1 is the same form with `d_value` alone; its coefficients are in
 `results/model_v1/`. Coverage at this cutoff: `d_value` reaches 232 clubs and
 **79.2%** of the 144 league-phase fixtures, the three GAP terms 329 clubs and
 **64.6%**.
@@ -362,9 +380,16 @@ matches. $c_{\text{ucl main}}$ is +0.093 to +0.105 at every cutoff, a factor of
 about 1.10 on both rates. The draw rate moves 0.2326 → 0.2251 against 0.1943
 observed, which is the predicted partial effect.
 
-**Not promoted**: the published forecast is still v2. Full result, the declared
-weaknesses and the fitted coefficients per fold are in
-`results/candidate_euro_scale/`.
+**Promoted on 2026-11-02**, with the matchday-3 update: the published forecast
+is v3. Gate 1 was that v2 reproduces bit-identically with the four terms
+disabled, which it does. On the matchday-4 fixtures the switch raises mean goals
+2.810 → 3.140 (×1.117) and over-2.5 from 0.531 to 0.605, and lowers P(draw) by
+0.0169 in every one of the 18 matches — the predicted shape, and the predicted
+limit: it closes the goals and over-2.5 gaps and about a quarter of the draw
+gap, leaving the rest to the independent-Poisson form. Matchdays 1-3 were
+published under v2 and their record stays v2's; v3's score for the same matches
+is filed beside it. Full result, the declared weaknesses and the fitted
+coefficients per fold are in `results/candidate_euro_scale/`.
 
 **An open lead, post hoc and untested.** A pure goal scale cannot close the draw
 gap (above), and candidate C's fitted home-advantage term for the UCL main phase
@@ -975,6 +1000,12 @@ else: coverage was identical, and the two measures rank clubs at Spearman
 0.9894, because a club that can afford an expensive squad also gives those
 players the minutes.
 
+**Candidate C is not in this table** because it is not measured on the same
+quantity: its primary test is the exact Poisson scoreline loss on European
+matches alone, under the two-way rule, and putting a scoreline delta in a
+column of 1X2 deltas would invite a comparison that means nothing. It is in §3,
+with its 1X2 delta reported there as the guard it was declared to be.
+
 **No xG.** No maintained free source covers the backtest window;
 football-data has begun shipping xG columns but only 353 matches carry them at
 the cutoff, which is useless for a five-season forward chain.
@@ -993,7 +1024,7 @@ the cutoff, which is useless for a five-season forward chain.
 .venv/bin/python scripts/fit.py --season 2026-27
 
 # The published model is assembled and fitted inside the simulator
-.venv/bin/python scripts/simulate.py --season 2026-27 --model v2 -n 50000 --seed 20260907
+.venv/bin/python scripts/simulate.py --season 2026-27 --model v3 -n 50000 --seed 20260907
 
 # The inference of §8
 .venv/bin/python scripts/significance.py

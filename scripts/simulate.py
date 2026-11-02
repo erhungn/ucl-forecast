@@ -112,6 +112,15 @@ def main(argv: list[str] | None = None) -> int:
                              "ratings; v1: Elo plus the squad-value prior; "
                              "elo: the frozen baseline. The default is "
                              "whichever model is published.")
+    parser.add_argument("--anchor-matchday", type=int, default=None,
+                        help="The matchday the d_p_* columns are actually "
+                             "against, for the printed header only. The anchor "
+                             "FILE is chosen by name as always; this just stops "
+                             "the header claiming a one-matchday change when "
+                             "weekly_update.py has put a different matchday's "
+                             "snapshot there, which is what it does on a model "
+                             "switch. Deliberately label-only: the path logic "
+                             "is under the byte-identity gate.")
     parser.add_argument("--retroactive", action="store_true",
                         help="mark the forecast as produced after the matchday "
                              "was played, not before it. A backfilled snapshot "
@@ -327,7 +336,12 @@ def main(argv: list[str] | None = None) -> int:
         moved = frame.merge(previous, on="team", suffixes=("", "_prev"))
         for column in ("p_champion", "p_top8", "p_eliminated"):
             moved[f"d_{column}"] = moved[column] - moved[f"{column}_prev"]
-        print(f"\n=== change since matchday {matchday - 1} ({previous_name}) ===")
+        anchor_matchday = (matchday - 1 if args.anchor_matchday is None
+                           else args.anchor_matchday)
+        spanned = matchday - anchor_matchday
+        print(f"\n=== change since matchday {anchor_matchday} "
+              f"({previous_name}"
+              f"{f', a {spanned}-matchday change' if spanned != 1 else ''}) ===")
         ranked = moved.reindex(moved.d_p_top8.abs().sort_values(ascending=False).index)
         print(f"  {'team':22s} {'P(top8)':>18s} {'P(champion)':>18s} {'P(out)':>18s}")
         for row in ranked.head(10).itertuples():

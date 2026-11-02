@@ -136,9 +136,13 @@ outputs/         # scratch: csv tables + figures, and what tests clobber
 11. Reopened once, for one pre-declared candidate, then closed again -
    candidate C, a per-competition European goal scale and home advantage.
    **Accepted** on European scoreline log-loss, two-way clustered: delta
-   -0.00961, CI [-0.01892, -0.00087]. **Not promoted**: the published forecast
-   is still v2, and promotion to v3 is a separate decision with its own gates.
-   See `results/candidate_euro_scale/`. **Model development is closed again.**
+   -0.00961, CI [-0.01892, -0.00087]. **Promoted to `model-v3` on 2026-11-02**
+   with the matchday-3 update, under its own gates: v2 reproduced
+   bit-identically with the four terms disabled, v3's frozen archive was built
+   first so matchday 0 could be seeded from it, the switch was rehearsed on a
+   copy of `live/`, and the published record was not overwritten. See
+   `results/candidate_euro_scale/` and `results/model_v3/`. **Model
+   development is closed again.**
 10. Local app, round 2: club pages, the projected table, paths to the final,
    fixture scoreline grids and a top tab bar - DONE. **No model change.** The
    simulator gained four additive outputs (position matrix, knockout pairings,
@@ -218,6 +222,55 @@ outputs/         # scratch: csv tables + figures, and what tests clobber
   `webapp.staleness`'s own output. **A test that pins a published number must
   pin it to the artefact, not to a literal.**
 
+## Rules the v3 promotion established
+
+- **One switch point, and it is a declaration of intent.**
+  `config.MODEL_HISTORY` lists the published models oldest first and
+  `PUBLISHED_MODEL = MODEL_HISTORY[-1]`; the archive directory, the previous
+  archives, the tracking reference and every script's `--model` default all
+  derive from it. It is deliberately **not** `forecast.MODELS`, the list of
+  models the code can *build*: a model must be buildable, runnable and
+  rehearsable before it is published, and the two lists differ in exactly that
+  window. One test fails on purpose between flipping the constant and running
+  the update, because that window should be loud.
+- **Provenance is derived from the numbers, not stored.** The model that wrote
+  a published score is the tracking arm whose probabilities reproduce it
+  exactly - v2 reproduces `matchday_3_evaluation.csv` at 0.000e+00 and no
+  other arm comes within 8e-03. A provenance field could be wrong; a
+  reproduction cannot. `webapp.scoring.scoring_models()` is the reader.
+- **The published record is never overwritten, and "record" has to be defined
+  by whether the matches were played.** A `matchday_k_evaluation.csv` and a
+  `next_matchday_k.csv` for a round that has *already been played* are genuine
+  pre-match artefacts of the model published at the time; a later model's
+  score goes beside them as `matchday_k_evaluation_<model>.csv`. But
+  `next_matchday_{k+1}.csv` for a round **nobody has played** is a forecast,
+  not a record, and a switch must take it over. Gating that on `switched`
+  alone shipped v2's matchday-4 table beside v3's forecast of the same 18
+  fixtures, differing by up to 0.022. The condition is whether the round has
+  started, which `update.partial_matchdays` answers.
+- **On a switch the old model's whole series is moved, matchday 0 included,
+  before anything is seeded.** `live/<season>/archive_<model>/` keeps it with
+  an `about.json`, and the app reads it back as that model's history. Moving
+  after seeding would overwrite the one snapshot - matchday 0 - that anchors
+  every later `d_p_*` column.
+- **A fallback must not be gated on the run that caused the need for it.** The
+  delta anchor falls back to this model's own matchday 0 when md(k-1) is not
+  in `live/`, which is what a switch leaves behind. Conditioning that on
+  `switched` would work for the switching run and then send every later run
+  through the same matchday into the scratch `outputs/` directory for its
+  deltas. The condition that matters is whether the anchor is published, not
+  which run moved it.
+- **A log that renames what it read is a log that lies.** Step 9 writes the
+  anchor under the file name `simulate.py` derives from `matchday - 1`, so
+  after a switch the simulator read matchday 0 out of a file called
+  `..._md2.csv` and headed it "change since matchday 2" for what was a
+  three-matchday change. `--anchor-matchday` is label-only and deliberately
+  so: the path logic is under the byte-identity gate, and two 30-iteration
+  runs at one seed with and without the flag produce identical CSVs.
+- **Rehearse a switch with `--live-dir` on a copy of `live/`.** The whole
+  cycle runs against it, which is how the move, the reseed and the
+  score-beside were checked before being done for real.
+
 ## Rules the app work established
 - **Any new simulator output is additive, and the gate is byte-identity** of
   every existing output at the archived seed. Accumulating inside the Monte
@@ -254,8 +307,9 @@ outputs/         # scratch: csv tables + figures, and what tests clobber
   clustered, delta **-0.00961, CI [-0.01892, -0.00087]**, with the European 1X2
   delta as a non-worsening guard (-0.00240, passes on the point estimate; its
   own interval does not clear zero and no claim rests on it). `c_ucl_main` is
-  +0.093 to +0.105 at every cutoff, about a 1.10 factor on both rates.
-  **Not promoted** - the published forecast is v2.
+  +0.093 to +0.105 at every cutoff, about a 1.10 factor on both rates
+  (+0.10404 at the 2026-27 cutoff, a factor of 1.1096).
+  **Promoted to v3 on 2026-11-02** - the published forecast is v3.
   - **The scoreline metric was declared, not chosen.** 1X2 log-loss cannot
     resolve this candidate at any plausible effect size (|z| under 0.9); the
     scoreline likelihood carries 19x the KL divergence and is what the model is
@@ -356,8 +410,9 @@ outputs/         # scratch: csv tables + figures, and what tests clobber
   backtest had both clubs valued, the rest falling back to Elo - and it is a
   **pre-season prior**, frozen at 6 July, that cannot be refreshed while the
   source is paused. Both belong in any statement of what it delivers.
-- **Shot-based GAP ratings are accepted and promoted: the current model is
-  `model-v2`** (milestone 8, candidate A): pooled delta **-0.00042, cluster CI
+- **Shot-based GAP ratings are accepted and promoted, as model v2** (milestone
+  8, candidate A; the current model is `model-v3`, which contains this term):
+  pooled delta **-0.00042, cluster CI
   [-0.00076, -0.00008]**, measured against model v1, all four folds negative
   and stable across bootstrap draws and seeds. Wheatcroft's GAP ratings on
   shots on target, shots off target and corners, implemented from arXiv

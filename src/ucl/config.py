@@ -38,7 +38,7 @@ N_SIMULATIONS = 50_000
 #: ``ucl.models.forecast.MODELS`` for that. A model has to be buildable and
 #: runnable (and rehearsable, with ``weekly_update.py --live-dir``) before it
 #: is published, so the two lists differ in exactly the window that matters.
-MODEL_HISTORY: tuple[str, ...] = ("v1", "v2")
+MODEL_HISTORY: tuple[str, ...] = ("v1", "v2", "v3")
 
 #: The published model. One name, read by everything.
 PUBLISHED_MODEL = MODEL_HISTORY[-1]

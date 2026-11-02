@@ -1,0 +1,28 @@
+{
+  "model": "v2",
+  "superseded_by": "v3",
+  "superseded_at_utc": "2026-11-02T13:50:10+00:00",
+  "snapshots": [
+    "forecast_md0.csv",
+    "forecast_md1.csv",
+    "forecast_md2.csv",
+    "forecast_md3.csv",
+    "knockout_paths_md0.csv",
+    "knockout_paths_md1.csv",
+    "knockout_paths_md2.csv",
+    "knockout_paths_md3.csv",
+    "positions_md0.csv",
+    "positions_md1.csv",
+    "positions_md2.csv",
+    "positions_md3.csv",
+    "ratings_md0.csv",
+    "ratings_md1.csv",
+    "ratings_md2.csv",
+    "ratings_md3.csv",
+    "remaining_fixtures_md0.csv",
+    "remaining_fixtures_md1.csv",
+    "remaining_fixtures_md2.csv",
+    "remaining_fixtures_md3.csv"
+  ],
+  "note": "What this model published, kept as the record. The scores for these matchdays stay in live/<season>/ as matchday_k_evaluation.csv, and every model's score on every played match is in model_tracking.csv."
+}

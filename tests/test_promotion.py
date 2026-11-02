@@ -397,3 +397,200 @@ def test_a_rehearsal_directory_is_a_complete_parallel_of_live(tmp_path):
         assert path.name == (
             path.name if path.parent.name.startswith(paths.HISTORY_PREFIX)
             else Path(str(path).replace(str(tmp_path), str(paths.LIVE_DIR))).name)
+
+
+# --- the delta anchor after a switch ----------------------------------------
+
+def test_the_anchor_fallback_is_not_gated_on_this_run_doing_the_switching():
+    """The second run after a switch must still find matchday 0.
+
+    Step 9 falls back to this model's own matchday 0 when the previous
+    matchday's snapshot is not in ``live/`` - which is the state a switch
+    leaves behind, since the old model's snapshots are moved into
+    ``archive_<model>/``.
+
+    That fallback was originally written as ``if not anchor.exists() and
+    switched``. ``switched`` is true only for the run that performs the switch;
+    a later run through the same matchday (a ``--force`` re-run, or a rescore)
+    sees ``previous["model"] == args.model`` and so has it false, while
+    ``live/`` still has no md(k-1). It would then fall through to the NOTE
+    branch and compute every ``d_p_*`` column against whatever the scratch
+    ``outputs/`` directory happened to hold - which is exactly the poisoned
+    chain ``movement.chain_disagreement`` exists to detect, arrived at through
+    the publishing script rather than the test suite.
+
+    The condition that matters is whether the anchor is published, not which
+    run moved it.
+    """
+    source = (config.PROJECT_ROOT / "scripts" / "weekly_update.py").read_text(
+        encoding="utf-8")
+    tree = ast.parse(source)
+
+    guards = [node for node in ast.walk(tree)
+              if isinstance(node, ast.If)
+              and "anchor.exists()" in ast.unparse(node.test)
+              and isinstance(node.test, ast.UnaryOp)]
+    assert len(guards) == 1, (
+        f"expected exactly one `if not anchor.exists()` guard in step 9, "
+        f"found {len(guards)}")
+    test = ast.unparse(guards[0].test)
+    assert "switched" not in test, (
+        f"the anchor fallback is gated on `switched` ({test}), so only the run "
+        f"that performs the switch recovers the anchor. Every later run "
+        f"through the same matchday would compute its d_p_* columns against "
+        f"scratch outputs/.")
+    # And the body does fall back to matchday 0.
+    body = ast.unparse(guards[0])
+    assert "forecast_path(0" in body, (
+        "the fallback no longer anchors on matchday 0")
+
+
+def test_the_forecast_step_tells_the_simulator_which_anchor_it_used():
+    """Otherwise the log claims a one-matchday change for a three-matchday one.
+
+    Step 9 writes the anchor under the file name ``simulate.py`` derives from
+    ``matchday - 1``, so after a switch the simulator reads matchday 0's
+    numbers out of a file called ``..._md2.csv`` and its header said "change
+    since matchday 2". The numbers were right - ``chain_disagreement`` is
+    silent and the column equals md3 - md0 - but the log misdescribed them.
+
+    ``--anchor-matchday`` is deliberately label-only: the path logic is under
+    the byte-identity gate, and two 30-iteration runs at one seed with and
+    without the flag produce identical CSVs.
+    """
+    source = (config.PROJECT_ROOT / "scripts" / "weekly_update.py").read_text(
+        encoding="utf-8")
+    assert '"--anchor-matchday", str(anchor_matchday),' in source, (
+        "weekly_update.py no longer tells simulate.py which matchday the "
+        "anchor actually is")
+
+    simulate = (config.PROJECT_ROOT / "scripts" / "simulate.py").read_text(
+        encoding="utf-8")
+    assert "--anchor-matchday" in simulate, (
+        "simulate.py no longer accepts --anchor-matchday")
+    # The header must read the override, not the arithmetic.
+    for node in ast.walk(ast.parse(simulate)):
+        if (isinstance(node, ast.Assign)
+                and "anchor_matchday" in ast.unparse(node.targets)):
+            assert "args.anchor_matchday" in ast.unparse(node.value)
+            break
+    else:
+        raise AssertionError("simulate.py does not read args.anchor_matchday")
+
+
+# --- the upcoming round is a forecast, not a record -------------------------
+
+def test_the_upcoming_rounds_table_agrees_with_the_forecast_beside_it():
+    """``next_matchday_k.csv`` and ``remaining_fixtures`` must be one run.
+
+    Both are written by the same simulation, so for the round about to be
+    played they must hold the same 1X2 triple. They did not after the v3
+    switch: step 14 declined to republish ``next_matchday_4.csv`` because it
+    already existed and the model had changed, treating it as a pre-match
+    prediction the new model could not have made. For a round *already played*
+    that is right. For the round about to be played it is wrong - nothing has
+    happened yet, so it is a forecast - and ``live/`` shipped v2's matchday-4
+    table beside v3's forecast of the same fixtures, differing by up to 0.022.
+
+    This is the standing rule applied to the pair: a new artefact is tested
+    against the forecast it ships beside.
+    """
+    status = loaders.load_status(paths.SEASON)
+    if not status:
+        pytest.skip("no update has run")
+    matchday = status.get("through_matchday")
+    upcoming = matchday + 1
+    if upcoming in {int(k) for k in (status.get("partial_matchdays") or {})}:
+        pytest.skip(f"matchday {upcoming} has started, so its table is a record")
+
+    table = paths.next_matchday_path(upcoming, paths.SEASON)
+    beside = paths.remaining_fixtures_path(matchday, paths.SEASON)
+    if not table.exists() or not beside.exists():
+        pytest.skip("the pair is not published")
+
+    key = ["home", "away"]
+    left = pd.read_csv(table).set_index(key).sort_index()
+    right = pd.read_csv(beside)
+    right = right[right.matchday == upcoming].set_index(key).sort_index()
+    assert list(left.index) == list(right.index), (
+        f"next_matchday_{upcoming}.csv and remaining_fixtures_md{matchday}.csv "
+        f"disagree about which fixtures matchday {upcoming} holds")
+
+    columns = [c for c in ("p_home", "p_draw", "p_away") if c in right.columns]
+    worst = (left[columns] - right[columns]).abs().to_numpy().max()
+    assert worst < 5e-6, (
+        f"next_matchday_{upcoming}.csv differs from the same fixtures in "
+        f"remaining_fixtures_md{matchday}.csv by up to {worst:.6f}, so the two "
+        f"came from different models. The upcoming round's table is a "
+        f"forecast, not a record, and a model switch has to take it over.")
+
+
+def test_the_preview_is_kept_only_once_its_round_has_started():
+    """The guard must read the played state, not just ``switched``.
+
+    ``if destination.exists() and switched`` left the upcoming round's table
+    with the previous model. The round having started is what makes it a
+    record, so that is what the condition has to test.
+    """
+    source = (config.PROJECT_ROOT / "scripts" / "weekly_update.py").read_text(
+        encoding="utf-8")
+    tree = ast.parse(source)
+    guards = [node for node in ast.walk(tree)
+              if isinstance(node, ast.If)
+              and "destination.exists()" in ast.unparse(node.test)
+              and "switched" in ast.unparse(node.test)
+              # Step 4's seeding guard reads the same two names; the preview
+              # guard is the one that talks about a pre-match prediction.
+              and "pre-match prediction" in ast.unparse(node)]
+    assert len(guards) == 1, (
+        f"expected exactly one preview guard, found {len(guards)}")
+    for guard in guards:
+        assert "started" in ast.unparse(guard.test), (
+            f"the preview guard is `{ast.unparse(guard.test)}`, which keeps "
+            f"the previous model's table for a round nobody has played")
+
+
+# --- what a published archive has to contain --------------------------------
+
+def test_the_published_archive_holds_everything_matchday_zero_is_seeded_from():
+    """Step 4 seeds live/ matchday 0 from the published model's archive.
+
+    That is the archive's one hard requirement, and it is the one that would
+    stop a promotion dead: ``weekly_update.py`` refuses a switch outright when
+    ``forecast_<season>.csv`` is missing, and the four detail artefacts plus
+    ``club_inputs.csv`` are what the app's matchday-0 views read.
+
+    It is deliberately not "the same files as the previous archive". The three
+    archives have never held a uniform set - ``model_v1`` has no position
+    matrix, knockout pairings, ratings or remaining-fixtures table, because
+    those outputs did not exist when it was frozen, and the ``_md1`` forecasts
+    in v1 and v2 are development leftovers. A test demanding parity would
+    demand files with no consumer.
+    """
+    archive = paths.archive_dir(config.PUBLISHED_MODEL)
+    season = paths.SEASON
+    required = [
+        f"forecast_{season}.csv",
+        f"positions_{season}.csv",
+        f"knockout_paths_{season}.csv",
+        f"ratings_{season}.csv",
+        f"remaining_fixtures_{season}.csv",
+        "club_inputs.csv",
+        f"model_{season}.json",
+    ]
+    missing = [name for name in required if not (archive / name).exists()]
+    assert not missing, (
+        f"{archive.name} is the published model's archive but is missing "
+        f"{missing}. weekly_update.py seeds live/ matchday 0 from these, and "
+        f"a switch with no matchday-0 forecast refuses rather than anchoring "
+        f"every d_p_* column on the previous model.")
+
+
+def test_every_published_archive_can_still_seed_a_matchday_zero():
+    """Not just the current one: the app reads the earlier archives too."""
+    season = paths.SEASON
+    for model in config.MODEL_HISTORY:
+        archive = paths.archive_dir(model)
+        assert (archive / f"forecast_{season}.csv").exists(), (
+            f"{archive.name} has no frozen matchday-0 forecast, so neither "
+            f"the app's history view nor a roll-back to {model} could read it")

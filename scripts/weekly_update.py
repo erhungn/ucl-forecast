@@ -463,21 +463,36 @@ def _run(args, cfg, log: Log, status: dict, finish, previous: dict,
     # simulate.py computes d_p_* against the previous matchday's file in
     # outputs/, which the test suite overwrites with smoke runs. Copying the
     # published snapshot back makes live/ the anchor of the chain.
+    anchor_matchday = matchday - 1
     if matchday > 0:
         anchor_name = (f"forecast_{cfg.label}_md{matchday - 1}.csv" if matchday > 1
                        else f"forecast_{cfg.label}.csv")
         anchor = paths.forecast_path(matchday - 1, cfg.label, **live)
-        if not anchor.exists() and switched:
-            # A switch has just moved the previous matchday's snapshot into the
-            # old model's history, where it belongs: it is not this model's and
-            # a delta against it would be a change of model, not of chances.
+        if not anchor.exists():
+            # A switch has moved the previous matchday's snapshot into the old
+            # model's history, where it belongs: it is not this model's and a
+            # delta against it would be a change of model, not of chances.
             # Matchday 0 is this model's own, and is what the app will compare
             # against too, so the stored columns and the recomputed ones agree.
+            #
+            # NOT conditioned on ``switched``. The run that performs the switch
+            # has it set, but every later run through the same matchday does
+            # not, while live/ still has no md(k-1) - so gating on it would send
+            # the second run down the NOTE branch below and compute the deltas
+            # against whatever scratch outputs/ happened to hold. The condition
+            # that matters is whether the anchor is published, not which run
+            # moved it.
             anchor = paths.forecast_path(0, cfg.label, **live)
-            log(f"  delta anchor: matchday {matchday - 1} belongs to "
-                f"{previous_model}, so the d_p_* columns are against this "
-                f"model's own matchday 0 - a {matchday}-matchday change, which "
-                f"is what the app shows after a switch")
+            anchor_matchday = 0
+            # Only the run that switches knows whose the old snapshot was:
+            # on any later run ``previous_model`` is this model itself, so
+            # naming it there would attribute matchday k-1 to the wrong model.
+            whose = (f" (it belongs to {previous_model})"
+                     if switched and previous_model else "")
+            log(f"  delta anchor: matchday {matchday - 1} is not published by "
+                f"this model{whose}, so the d_p_* columns are against this "
+                f"model's own matchday 0 - a {matchday}-matchday change, "
+                f"which is what the app shows after a switch")
         if anchor.exists():
             update.publish(anchor, OUTPUTS_DIR / anchor_name)
             log(f"  delta anchor: {anchor.name} -> outputs/{anchor_name}")
@@ -491,7 +506,12 @@ def _run(args, cfg, log: Log, status: dict, finish, previous: dict,
         python, str(SCRIPTS / "simulate.py"), "--season", cfg.label,
         "-n", str(args.iterations), "--seed", str(args.seed),
         "--model", args.model, "--through-matchday", str(matchday),
+        # Label only. Step 9 writes the anchor under the name simulate.py
+        # expects, so without this the header would read "change since
+        # matchday k-1" for what is a k-matchday change after a switch.
+        "--anchor-matchday", str(anchor_matchday),
     ])
+    status["anchor_matchday"] = anchor_matchday
     status["simulate_returncode"] = code
     status["verification_passed"] = code == 0
     if code != 0:
@@ -576,16 +596,30 @@ def _run(args, cfg, log: Log, status: dict, finish, previous: dict,
         forecast, paths.forecast_path(matchday, cfg.label, **live)).name)
     preview = OUTPUTS_DIR / f"next_matchday_{matchday + 1}_{cfg.label}.csv"
     if preview.exists():
-        # The pre-match table for the round about to be played. Published once
-        # and then left alone like a score: it is the genuine prediction, made
-        # before the matches, and a later model cannot have made it.
+        # The pre-match table for the round about to be played. Once any of
+        # those matches has kicked off it is a genuine prediction, made before
+        # the result by whichever model was published at the time, and a later
+        # model cannot have made it - so it is left alone like a score.
+        #
+        # Until then it is not a record of anything: it is this model's
+        # forecast of a round nobody has played. A switch must take it over,
+        # or the app would show the new model's table beside the old model's
+        # fixture predictions, and when the round is finally scored the
+        # "pre-match prediction" on file would be the wrong model's.
         destination = paths.next_matchday_path(matchday + 1, cfg.label, **live)
-        if destination.exists() and switched:
-            log(f"  NOTE: {destination.name} already exists and was published "
-                f"by {previous_model} before matchday {matchday + 1}; left as "
-                f"it is, because it is a pre-match prediction and this model "
-                f"did not make it")
+        started = (matchday + 1) in partial
+        if destination.exists() and switched and started:
+            have, want = partial[matchday + 1]
+            log(f"  NOTE: {destination.name} already exists, was published by "
+                f"{previous_model}, and matchday {matchday + 1} has started "
+                f"({have} of {want} played); left as it is, because it is a "
+                f"pre-match prediction and this model did not make it")
         else:
+            if destination.exists() and switched:
+                log(f"  {destination.name} was published by {previous_model}, "
+                    f"but no match of matchday {matchday + 1} has been played, "
+                    f"so it is a forecast and not a record: republishing it "
+                    f"under {args.model}")
             artefacts.append(update.publish(preview, destination).name)
     elif len(later):
         log(f"  NOTE: {preview.name} was not written")

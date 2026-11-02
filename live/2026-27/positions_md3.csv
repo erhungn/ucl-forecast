@@ -1,68 +1,68 @@
 team,position,count
 AEK Athens,1,0
 AEK Athens,2,0
-AEK Athens,3,3
-AEK Athens,4,8
-AEK Athens,5,5
-AEK Athens,6,13
-AEK Athens,7,18
-AEK Athens,8,45
-AEK Athens,9,67
-AEK Athens,10,93
-AEK Athens,11,112
-AEK Athens,12,138
-AEK Athens,13,188
-AEK Athens,14,280
-AEK Athens,15,401
-AEK Athens,16,472
-AEK Athens,17,509
-AEK Athens,18,587
-AEK Athens,19,592
-AEK Athens,20,697
-AEK Athens,21,1009
-AEK Athens,22,1238
-AEK Athens,23,1490
-AEK Athens,24,1825
-AEK Athens,25,1969
-AEK Athens,26,2103
-AEK Athens,27,2235
-AEK Athens,28,2847
-AEK Athens,29,3495
-AEK Athens,30,4189
-AEK Athens,31,4489
-AEK Athens,32,4621
-AEK Athens,33,4846
-AEK Athens,34,5056
-AEK Athens,35,3377
-AEK Athens,36,983
-Arsenal,1,9872
-Arsenal,2,8532
-Arsenal,3,7399
-Arsenal,4,5685
-Arsenal,5,4554
-Arsenal,6,3795
-Arsenal,7,2661
-Arsenal,8,2016
-Arsenal,9,1421
-Arsenal,10,1087
-Arsenal,11,796
-Arsenal,12,689
-Arsenal,13,415
-Arsenal,14,304
-Arsenal,15,225
-Arsenal,16,183
-Arsenal,17,120
+AEK Athens,3,1
+AEK Athens,4,1
+AEK Athens,5,2
+AEK Athens,6,8
+AEK Athens,7,16
+AEK Athens,8,36
+AEK Athens,9,61
+AEK Athens,10,86
+AEK Athens,11,92
+AEK Athens,12,120
+AEK Athens,13,166
+AEK Athens,14,228
+AEK Athens,15,329
+AEK Athens,16,435
+AEK Athens,17,476
+AEK Athens,18,530
+AEK Athens,19,593
+AEK Athens,20,654
+AEK Athens,21,806
+AEK Athens,22,1120
+AEK Athens,23,1455
+AEK Athens,24,1794
+AEK Athens,25,1966
+AEK Athens,26,2149
+AEK Athens,27,2278
+AEK Athens,28,2768
+AEK Athens,29,3555
+AEK Athens,30,4354
+AEK Athens,31,4716
+AEK Athens,32,4736
+AEK Athens,33,4963
+AEK Athens,34,5187
+AEK Athens,35,3404
+AEK Athens,36,915
+Arsenal,1,10443
+Arsenal,2,8726
+Arsenal,3,7571
+Arsenal,4,5795
+Arsenal,5,4400
+Arsenal,6,3585
+Arsenal,7,2785
+Arsenal,8,1867
+Arsenal,9,1336
+Arsenal,10,904
+Arsenal,11,747
+Arsenal,12,560
+Arsenal,13,432
+Arsenal,14,253
+Arsenal,15,186
+Arsenal,16,120
+Arsenal,17,83
 Arsenal,18,69
-Arsenal,19,62
-Arsenal,20,44
-Arsenal,21,22
-Arsenal,22,12
-Arsenal,23,10
-Arsenal,24,5
-Arsenal,25,9
-Arsenal,26,4
-Arsenal,27,6
-Arsenal,28,3
+Arsenal,19,54
+Arsenal,20,41
+Arsenal,21,18
+Arsenal,22,10
+Arsenal,23,5
+Arsenal,24,3
+Arsenal,25,0
+Arsenal,26,3
+Arsenal,27,3
+Arsenal,28,1
 Arsenal,29,0
 Arsenal,30,0
 Arsenal,31,0
@@ -71,32 +71,32 @@ Arsenal,33,0
 Arsenal,34,0
 Arsenal,35,0
 Arsenal,36,0
-Aston Villa,1,4341
-Aston Villa,2,4846
-Aston Villa,3,4740
-Aston Villa,4,4709
-Aston Villa,5,4589
-Aston Villa,6,4386
-Aston Villa,7,4103
-Aston Villa,8,3363
-Aston Villa,9,2846
-Aston Villa,10,2384
-Aston Villa,11,2099
-Aston Villa,12,1781
-Aston Villa,13,1453
-Aston Villa,14,1046
-Aston Villa,15,833
-Aston Villa,16,609
-Aston Villa,17,534
-Aston Villa,18,401
-Aston Villa,19,301
-Aston Villa,20,240
-Aston Villa,21,135
-Aston Villa,22,108
-Aston Villa,23,82
-Aston Villa,24,45
-Aston Villa,25,19
-Aston Villa,26,5
+Aston Villa,1,4108
+Aston Villa,2,4597
+Aston Villa,3,4551
+Aston Villa,4,4558
+Aston Villa,5,4491
+Aston Villa,6,4487
+Aston Villa,7,4187
+Aston Villa,8,3552
+Aston Villa,9,2887
+Aston Villa,10,2406
+Aston Villa,11,2098
+Aston Villa,12,1852
+Aston Villa,13,1439
+Aston Villa,14,1152
+Aston Villa,15,880
+Aston Villa,16,713
+Aston Villa,17,556
+Aston Villa,18,464
+Aston Villa,19,336
+Aston Villa,20,230
+Aston Villa,21,181
+Aston Villa,22,115
+Aston Villa,23,79
+Aston Villa,24,43
+Aston Villa,25,28
+Aston Villa,26,8
 Aston Villa,27,2
 Aston Villa,28,0
 Aston Villa,29,0
@@ -107,474 +107,474 @@ Aston Villa,33,0
 Aston Villa,34,0
 Aston Villa,35,0
 Aston Villa,36,0
-Atletico Madrid,1,26
-Atletico Madrid,2,189
-Atletico Madrid,3,479
-Atletico Madrid,4,746
-Atletico Madrid,5,1113
-Atletico Madrid,6,1642
-Atletico Madrid,7,1923
-Atletico Madrid,8,2188
-Atletico Madrid,9,2285
-Atletico Madrid,10,2441
-Atletico Madrid,11,2862
-Atletico Madrid,12,3014
-Atletico Madrid,13,2887
-Atletico Madrid,14,2709
-Atletico Madrid,15,2549
-Atletico Madrid,16,2496
-Atletico Madrid,17,2495
-Atletico Madrid,18,2394
-Atletico Madrid,19,2313
-Atletico Madrid,20,2083
-Atletico Madrid,21,1784
-Atletico Madrid,22,1467
-Atletico Madrid,23,1328
-Atletico Madrid,24,1190
-Atletico Madrid,25,1157
-Atletico Madrid,26,1064
-Atletico Madrid,27,923
-Atletico Madrid,28,688
-Atletico Madrid,29,510
-Atletico Madrid,30,390
-Atletico Madrid,31,279
-Atletico Madrid,32,195
-Atletico Madrid,33,115
-Atletico Madrid,34,65
-Atletico Madrid,35,10
-Atletico Madrid,36,1
-Barcelona,1,1764
-Barcelona,2,3541
-Barcelona,3,4204
-Barcelona,4,4431
-Barcelona,5,4332
-Barcelona,6,4278
-Barcelona,7,3985
-Barcelona,8,3575
-Barcelona,9,3118
-Barcelona,10,2750
-Barcelona,11,2523
-Barcelona,12,2188
-Barcelona,13,1827
-Barcelona,14,1437
-Barcelona,15,1185
-Barcelona,16,945
-Barcelona,17,803
-Barcelona,18,672
-Barcelona,19,631
-Barcelona,20,520
-Barcelona,21,347
-Barcelona,22,240
-Barcelona,23,192
-Barcelona,24,153
-Barcelona,25,116
-Barcelona,26,76
-Barcelona,27,61
-Barcelona,28,53
-Barcelona,29,32
-Barcelona,30,12
+Atletico Madrid,1,24
+Atletico Madrid,2,193
+Atletico Madrid,3,528
+Atletico Madrid,4,741
+Atletico Madrid,5,1061
+Atletico Madrid,6,1523
+Atletico Madrid,7,2111
+Atletico Madrid,8,2250
+Atletico Madrid,9,2376
+Atletico Madrid,10,2571
+Atletico Madrid,11,2936
+Atletico Madrid,12,3199
+Atletico Madrid,13,3098
+Atletico Madrid,14,2711
+Atletico Madrid,15,2436
+Atletico Madrid,16,2413
+Atletico Madrid,17,2371
+Atletico Madrid,18,2367
+Atletico Madrid,19,2235
+Atletico Madrid,20,2136
+Atletico Madrid,21,1717
+Atletico Madrid,22,1468
+Atletico Madrid,23,1310
+Atletico Madrid,24,1186
+Atletico Madrid,25,1095
+Atletico Madrid,26,997
+Atletico Madrid,27,860
+Atletico Madrid,28,681
+Atletico Madrid,29,475
+Atletico Madrid,30,326
+Atletico Madrid,31,247
+Atletico Madrid,32,192
+Atletico Madrid,33,107
+Atletico Madrid,34,49
+Atletico Madrid,35,8
+Atletico Madrid,36,2
+Barcelona,1,1616
+Barcelona,2,3698
+Barcelona,3,4443
+Barcelona,4,4533
+Barcelona,5,4447
+Barcelona,6,4426
+Barcelona,7,4049
+Barcelona,8,3673
+Barcelona,9,3101
+Barcelona,10,2726
+Barcelona,11,2353
+Barcelona,12,2086
+Barcelona,13,1775
+Barcelona,14,1391
+Barcelona,15,1058
+Barcelona,16,976
+Barcelona,17,795
+Barcelona,18,656
+Barcelona,19,558
+Barcelona,20,435
+Barcelona,21,358
+Barcelona,22,234
+Barcelona,23,177
+Barcelona,24,134
+Barcelona,25,98
+Barcelona,26,80
+Barcelona,27,44
+Barcelona,28,47
+Barcelona,29,14
+Barcelona,30,11
 Barcelona,31,6
-Barcelona,32,3
+Barcelona,32,2
 Barcelona,33,0
 Barcelona,34,0
 Barcelona,35,0
 Barcelona,36,0
-Bayern Munich,1,1271
-Bayern Munich,2,3441
-Bayern Munich,3,4736
-Bayern Munich,4,5520
-Bayern Munich,5,5825
-Bayern Munich,6,4963
-Bayern Munich,7,4246
-Bayern Munich,8,3501
-Bayern Munich,9,3329
-Bayern Munich,10,2739
-Bayern Munich,11,2151
-Bayern Munich,12,1704
-Bayern Munich,13,1270
-Bayern Munich,14,1097
-Bayern Munich,15,936
-Bayern Munich,16,834
-Bayern Munich,17,608
-Bayern Munich,18,490
-Bayern Munich,19,344
-Bayern Munich,20,250
-Bayern Munich,21,213
-Bayern Munich,22,146
-Bayern Munich,23,118
-Bayern Munich,24,95
-Bayern Munich,25,68
-Bayern Munich,26,39
-Bayern Munich,27,31
-Bayern Munich,28,20
+Bayern Munich,1,1153
+Bayern Munich,2,3452
+Bayern Munich,3,4830
+Bayern Munich,4,5651
+Bayern Munich,5,6106
+Bayern Munich,6,5362
+Bayern Munich,7,4361
+Bayern Munich,8,3496
+Bayern Munich,9,3189
+Bayern Munich,10,2675
+Bayern Munich,11,2106
+Bayern Munich,12,1714
+Bayern Munich,13,1258
+Bayern Munich,14,970
+Bayern Munich,15,835
+Bayern Munich,16,710
+Bayern Munich,17,576
+Bayern Munich,18,434
+Bayern Munich,19,312
+Bayern Munich,20,214
+Bayern Munich,21,148
+Bayern Munich,22,125
+Bayern Munich,23,95
+Bayern Munich,24,74
+Bayern Munich,25,72
+Bayern Munich,26,28
+Bayern Munich,27,21
+Bayern Munich,28,17
 Bayern Munich,29,7
-Bayern Munich,30,4
-Bayern Munich,31,3
-Bayern Munich,32,1
-Bayern Munich,33,0
+Bayern Munich,30,3
+Bayern Munich,31,1
+Bayern Munich,32,4
+Bayern Munich,33,1
 Bayern Munich,34,0
 Bayern Munich,35,0
 Bayern Munich,36,0
 Bodo/Glimt,1,0
-Bodo/Glimt,2,3
-Bodo/Glimt,3,36
-Bodo/Glimt,4,76
-Bodo/Glimt,5,145
-Bodo/Glimt,6,194
-Bodo/Glimt,7,351
-Bodo/Glimt,8,608
-Bodo/Glimt,9,798
-Bodo/Glimt,10,976
-Bodo/Glimt,11,1076
-Bodo/Glimt,12,1132
-Bodo/Glimt,13,1270
-Bodo/Glimt,14,1636
-Bodo/Glimt,15,1947
-Bodo/Glimt,16,2134
-Bodo/Glimt,17,2160
-Bodo/Glimt,18,2182
-Bodo/Glimt,19,2206
-Bodo/Glimt,20,2281
-Bodo/Glimt,21,2443
-Bodo/Glimt,22,2665
-Bodo/Glimt,23,2657
-Bodo/Glimt,24,2626
-Bodo/Glimt,25,2452
+Bodo/Glimt,2,2
+Bodo/Glimt,3,17
+Bodo/Glimt,4,74
+Bodo/Glimt,5,158
+Bodo/Glimt,6,232
+Bodo/Glimt,7,336
+Bodo/Glimt,8,570
+Bodo/Glimt,9,744
+Bodo/Glimt,10,1017
+Bodo/Glimt,11,1161
+Bodo/Glimt,12,1208
+Bodo/Glimt,13,1278
+Bodo/Glimt,14,1724
+Bodo/Glimt,15,2033
+Bodo/Glimt,16,2083
+Bodo/Glimt,17,2306
+Bodo/Glimt,18,2220
+Bodo/Glimt,19,2196
+Bodo/Glimt,20,2273
+Bodo/Glimt,21,2445
+Bodo/Glimt,22,2631
+Bodo/Glimt,23,2714
+Bodo/Glimt,24,2744
+Bodo/Glimt,25,2568
 Bodo/Glimt,26,2289
-Bodo/Glimt,27,2177
-Bodo/Glimt,28,2043
-Bodo/Glimt,29,2086
-Bodo/Glimt,30,1947
-Bodo/Glimt,31,1612
-Bodo/Glimt,32,1352
-Bodo/Glimt,33,1080
-Bodo/Glimt,34,838
-Bodo/Glimt,35,418
-Bodo/Glimt,36,104
-Borussia Dortmund,1,147
-Borussia Dortmund,2,475
-Borussia Dortmund,3,713
-Borussia Dortmund,4,1115
-Borussia Dortmund,5,1394
-Borussia Dortmund,6,1664
-Borussia Dortmund,7,2065
-Borussia Dortmund,8,2535
-Borussia Dortmund,9,2904
-Borussia Dortmund,10,2834
-Borussia Dortmund,11,2756
-Borussia Dortmund,12,2914
-Borussia Dortmund,13,2825
-Borussia Dortmund,14,3042
-Borussia Dortmund,15,2870
-Borussia Dortmund,16,2738
-Borussia Dortmund,17,2449
-Borussia Dortmund,18,2205
-Borussia Dortmund,19,2021
-Borussia Dortmund,20,1733
-Borussia Dortmund,21,1716
-Borussia Dortmund,22,1554
-Borussia Dortmund,23,1280
-Borussia Dortmund,24,1050
-Borussia Dortmund,25,788
-Borussia Dortmund,26,626
-Borussia Dortmund,27,487
-Borussia Dortmund,28,367
-Borussia Dortmund,29,307
-Borussia Dortmund,30,207
-Borussia Dortmund,31,145
-Borussia Dortmund,32,55
-Borussia Dortmund,33,17
-Borussia Dortmund,34,2
+Bodo/Glimt,27,2155
+Bodo/Glimt,28,2070
+Bodo/Glimt,29,2045
+Bodo/Glimt,30,1820
+Bodo/Glimt,31,1501
+Bodo/Glimt,32,1205
+Bodo/Glimt,33,1033
+Bodo/Glimt,34,711
+Bodo/Glimt,35,358
+Bodo/Glimt,36,79
+Borussia Dortmund,1,152
+Borussia Dortmund,2,358
+Borussia Dortmund,3,737
+Borussia Dortmund,4,1049
+Borussia Dortmund,5,1439
+Borussia Dortmund,6,1691
+Borussia Dortmund,7,1974
+Borussia Dortmund,8,2433
+Borussia Dortmund,9,2779
+Borussia Dortmund,10,2963
+Borussia Dortmund,11,2949
+Borussia Dortmund,12,2768
+Borussia Dortmund,13,2940
+Borussia Dortmund,14,2995
+Borussia Dortmund,15,2957
+Borussia Dortmund,16,2747
+Borussia Dortmund,17,2574
+Borussia Dortmund,18,2211
+Borussia Dortmund,19,2011
+Borussia Dortmund,20,1774
+Borussia Dortmund,21,1708
+Borussia Dortmund,22,1514
+Borussia Dortmund,23,1290
+Borussia Dortmund,24,1053
+Borussia Dortmund,25,806
+Borussia Dortmund,26,597
+Borussia Dortmund,27,450
+Borussia Dortmund,28,364
+Borussia Dortmund,29,302
+Borussia Dortmund,30,204
+Borussia Dortmund,31,120
+Borussia Dortmund,32,66
+Borussia Dortmund,33,19
+Borussia Dortmund,34,6
 Borussia Dortmund,35,0
 Borussia Dortmund,36,0
-Club Brugge,1,240
-Club Brugge,2,557
-Club Brugge,3,947
-Club Brugge,4,1259
-Club Brugge,5,1639
-Club Brugge,6,1951
-Club Brugge,7,2372
-Club Brugge,8,2585
-Club Brugge,9,2594
-Club Brugge,10,2763
-Club Brugge,11,2744
-Club Brugge,12,2817
-Club Brugge,13,2883
-Club Brugge,14,2652
-Club Brugge,15,2521
-Club Brugge,16,2324
-Club Brugge,17,2234
-Club Brugge,18,2147
-Club Brugge,19,1903
-Club Brugge,20,1871
-Club Brugge,21,1635
-Club Brugge,22,1452
-Club Brugge,23,1261
-Club Brugge,24,1054
-Club Brugge,25,930
-Club Brugge,26,719
-Club Brugge,27,657
-Club Brugge,28,524
-Club Brugge,29,355
-Club Brugge,30,230
-Club Brugge,31,119
-Club Brugge,32,52
-Club Brugge,33,7
+Club Brugge,1,182
+Club Brugge,2,516
+Club Brugge,3,911
+Club Brugge,4,1303
+Club Brugge,5,1588
+Club Brugge,6,1827
+Club Brugge,7,2182
+Club Brugge,8,2547
+Club Brugge,9,2729
+Club Brugge,10,2718
+Club Brugge,11,2697
+Club Brugge,12,2756
+Club Brugge,13,2809
+Club Brugge,14,2737
+Club Brugge,15,2555
+Club Brugge,16,2372
+Club Brugge,17,2101
+Club Brugge,18,2130
+Club Brugge,19,1928
+Club Brugge,20,1883
+Club Brugge,21,1722
+Club Brugge,22,1504
+Club Brugge,23,1297
+Club Brugge,24,1148
+Club Brugge,25,1015
+Club Brugge,26,799
+Club Brugge,27,692
+Club Brugge,28,544
+Club Brugge,29,357
+Club Brugge,30,262
+Club Brugge,31,129
+Club Brugge,32,48
+Club Brugge,33,10
 Club Brugge,34,2
 Club Brugge,35,0
 Club Brugge,36,0
-Como,1,202
-Como,2,499
-Como,3,816
-Como,4,1174
-Como,5,1529
-Como,6,1896
-Como,7,2266
-Como,8,2579
-Como,9,2726
-Como,10,2882
-Como,11,2958
-Como,12,2999
-Como,13,3005
-Como,14,2828
-Como,15,2716
-Como,16,2519
-Como,17,2386
-Como,18,2152
-Como,19,2089
-Como,20,1907
-Como,21,1614
-Como,22,1297
-Como,23,1174
-Como,24,938
-Como,25,782
-Como,26,587
-Como,27,484
-Como,28,374
-Como,29,265
-Como,30,182
-Como,31,103
-Como,32,49
-Como,33,19
-Como,34,4
+Como,1,206
+Como,2,462
+Como,3,741
+Como,4,1027
+Como,5,1453
+Como,6,1815
+Como,7,2118
+Como,8,2523
+Como,9,2739
+Como,10,2946
+Como,11,3005
+Como,12,3062
+Como,13,3075
+Como,14,2908
+Como,15,2777
+Como,16,2573
+Como,17,2291
+Como,18,2195
+Como,19,2025
+Como,20,1921
+Como,21,1646
+Como,22,1377
+Como,23,1188
+Como,24,1000
+Como,25,735
+Como,26,613
+Como,27,475
+Como,28,407
+Como,29,305
+Como,30,206
+Como,31,107
+Como,32,65
+Como,33,12
+Como,34,2
 Como,35,0
 Como,36,0
 Fenerbahce,1,0
 Fenerbahce,2,0
-Fenerbahce,3,0
+Fenerbahce,3,1
 Fenerbahce,4,5
-Fenerbahce,5,24
-Fenerbahce,6,33
-Fenerbahce,7,31
-Fenerbahce,8,51
-Fenerbahce,9,116
-Fenerbahce,10,187
-Fenerbahce,11,267
-Fenerbahce,12,336
-Fenerbahce,13,369
-Fenerbahce,14,402
-Fenerbahce,15,513
-Fenerbahce,16,723
-Fenerbahce,17,913
-Fenerbahce,18,1028
-Fenerbahce,19,1136
-Fenerbahce,20,1268
-Fenerbahce,21,1288
-Fenerbahce,22,1454
-Fenerbahce,23,1772
-Fenerbahce,24,2154
-Fenerbahce,25,2429
-Fenerbahce,26,2654
-Fenerbahce,27,2695
-Fenerbahce,28,2826
-Fenerbahce,29,2904
-Fenerbahce,30,3307
-Fenerbahce,31,3932
-Fenerbahce,32,4068
-Fenerbahce,33,3753
-Fenerbahce,34,3512
-Fenerbahce,35,2737
-Fenerbahce,36,1113
+Fenerbahce,5,15
+Fenerbahce,6,42
+Fenerbahce,7,49
+Fenerbahce,8,46
+Fenerbahce,9,106
+Fenerbahce,10,182
+Fenerbahce,11,276
+Fenerbahce,12,368
+Fenerbahce,13,349
+Fenerbahce,14,386
+Fenerbahce,15,495
+Fenerbahce,16,658
+Fenerbahce,17,899
+Fenerbahce,18,1101
+Fenerbahce,19,1173
+Fenerbahce,20,1303
+Fenerbahce,21,1276
+Fenerbahce,22,1330
+Fenerbahce,23,1732
+Fenerbahce,24,2056
+Fenerbahce,25,2522
+Fenerbahce,26,2722
+Fenerbahce,27,2756
+Fenerbahce,28,2788
+Fenerbahce,29,2959
+Fenerbahce,30,3425
+Fenerbahce,31,3984
+Fenerbahce,32,4063
+Fenerbahce,33,3687
+Fenerbahce,34,3416
+Fenerbahce,35,2807
+Fenerbahce,36,1023
 Feyenoord,1,0
-Feyenoord,2,1
-Feyenoord,3,8
-Feyenoord,4,36
-Feyenoord,5,71
-Feyenoord,6,89
-Feyenoord,7,133
-Feyenoord,8,239
-Feyenoord,9,360
-Feyenoord,10,468
-Feyenoord,11,522
-Feyenoord,12,647
-Feyenoord,13,746
-Feyenoord,14,1001
-Feyenoord,15,1234
-Feyenoord,16,1311
-Feyenoord,17,1445
-Feyenoord,18,1515
-Feyenoord,19,1585
-Feyenoord,20,1825
-Feyenoord,21,2007
-Feyenoord,22,2212
-Feyenoord,23,2405
-Feyenoord,24,2484
-Feyenoord,25,2460
-Feyenoord,26,2624
-Feyenoord,27,2768
-Feyenoord,28,2843
-Feyenoord,29,3017
-Feyenoord,30,2973
-Feyenoord,31,2860
-Feyenoord,32,2573
-Feyenoord,33,2379
-Feyenoord,34,1918
-Feyenoord,35,998
-Feyenoord,36,243
-Galatasaray,1,1
-Galatasaray,2,4
-Galatasaray,3,23
+Feyenoord,2,3
+Feyenoord,3,12
+Feyenoord,4,34
+Feyenoord,5,77
+Feyenoord,6,82
+Feyenoord,7,128
+Feyenoord,8,230
+Feyenoord,9,371
+Feyenoord,10,456
+Feyenoord,11,555
+Feyenoord,12,596
+Feyenoord,13,782
+Feyenoord,14,987
+Feyenoord,15,1166
+Feyenoord,16,1368
+Feyenoord,17,1401
+Feyenoord,18,1585
+Feyenoord,19,1614
+Feyenoord,20,1703
+Feyenoord,21,1907
+Feyenoord,22,2236
+Feyenoord,23,2422
+Feyenoord,24,2440
+Feyenoord,25,2554
+Feyenoord,26,2601
+Feyenoord,27,2699
+Feyenoord,28,2854
+Feyenoord,29,3002
+Feyenoord,30,3053
+Feyenoord,31,2765
+Feyenoord,32,2677
+Feyenoord,33,2497
+Feyenoord,34,1907
+Feyenoord,35,1002
+Feyenoord,36,234
+Galatasaray,1,0
+Galatasaray,2,3
+Galatasaray,3,20
 Galatasaray,4,47
-Galatasaray,5,52
+Galatasaray,5,50
 Galatasaray,6,91
-Galatasaray,7,170
-Galatasaray,8,290
-Galatasaray,9,397
-Galatasaray,10,508
-Galatasaray,11,556
-Galatasaray,12,669
-Galatasaray,13,827
-Galatasaray,14,1134
-Galatasaray,15,1278
-Galatasaray,16,1442
-Galatasaray,17,1598
-Galatasaray,18,1652
-Galatasaray,19,1744
-Galatasaray,20,2042
-Galatasaray,21,2301
-Galatasaray,22,2655
-Galatasaray,23,2696
-Galatasaray,24,2695
-Galatasaray,25,2749
-Galatasaray,26,2808
-Galatasaray,27,2840
-Galatasaray,28,2778
-Galatasaray,29,2822
-Galatasaray,30,2600
-Galatasaray,31,2287
-Galatasaray,32,2106
-Galatasaray,33,1813
-Galatasaray,34,1442
-Galatasaray,35,726
-Galatasaray,36,157
+Galatasaray,7,159
+Galatasaray,8,255
+Galatasaray,9,392
+Galatasaray,10,528
+Galatasaray,11,572
+Galatasaray,12,618
+Galatasaray,13,761
+Galatasaray,14,1055
+Galatasaray,15,1365
+Galatasaray,16,1523
+Galatasaray,17,1667
+Galatasaray,18,1729
+Galatasaray,19,1765
+Galatasaray,20,2004
+Galatasaray,21,2283
+Galatasaray,22,2512
+Galatasaray,23,2806
+Galatasaray,24,2821
+Galatasaray,25,2762
+Galatasaray,26,2697
+Galatasaray,27,2747
+Galatasaray,28,2893
+Galatasaray,29,2789
+Galatasaray,30,2614
+Galatasaray,31,2417
+Galatasaray,32,2098
+Galatasaray,33,1750
+Galatasaray,34,1375
+Galatasaray,35,684
+Galatasaray,36,148
 Inter,1,2
-Inter,2,55
-Inter,3,246
-Inter,4,646
-Inter,5,916
-Inter,6,1180
-Inter,7,1638
-Inter,8,2046
-Inter,9,2367
-Inter,10,2488
-Inter,11,2520
-Inter,12,2742
-Inter,13,2820
-Inter,14,2804
-Inter,15,2766
-Inter,16,2631
-Inter,17,2486
-Inter,18,2364
-Inter,19,2352
-Inter,20,2265
-Inter,21,2000
-Inter,22,1757
-Inter,23,1562
-Inter,24,1355
-Inter,25,1223
-Inter,26,1108
-Inter,27,940
-Inter,28,771
-Inter,29,579
-Inter,30,459
-Inter,31,322
-Inter,32,248
-Inter,33,182
+Inter,2,49
+Inter,3,278
+Inter,4,634
+Inter,5,1030
+Inter,6,1280
+Inter,7,1713
+Inter,8,2180
+Inter,9,2509
+Inter,10,2668
+Inter,11,2606
+Inter,12,2722
+Inter,13,2867
+Inter,14,2811
+Inter,15,2745
+Inter,16,2641
+Inter,17,2437
+Inter,18,2246
+Inter,19,2276
+Inter,20,2153
+Inter,21,1952
+Inter,22,1685
+Inter,23,1556
+Inter,24,1395
+Inter,25,1184
+Inter,26,1000
+Inter,27,911
+Inter,28,696
+Inter,29,558
+Inter,30,389
+Inter,31,296
+Inter,32,236
+Inter,33,138
 Inter,34,109
-Inter,35,42
-Inter,36,9
+Inter,35,38
+Inter,36,10
 LASK,1,0
-LASK,2,4
-LASK,3,7
-LASK,4,12
-LASK,5,22
-LASK,6,21
-LASK,7,49
-LASK,8,99
-LASK,9,178
-LASK,10,214
-LASK,11,318
-LASK,12,348
-LASK,13,502
-LASK,14,707
-LASK,15,943
-LASK,16,1112
-LASK,17,1267
-LASK,18,1362
-LASK,19,1450
-LASK,20,1586
-LASK,21,2035
-LASK,22,2334
-LASK,23,2630
-LASK,24,2860
-LASK,25,2997
-LASK,26,2930
-LASK,27,3018
-LASK,28,3089
-LASK,29,3482
-LASK,30,3248
-LASK,31,3134
-LASK,32,2721
-LASK,33,2068
-LASK,34,1666
-LASK,35,1135
-LASK,36,452
+LASK,2,1
+LASK,3,3
+LASK,4,9
+LASK,5,16
+LASK,6,29
+LASK,7,54
+LASK,8,85
+LASK,9,166
+LASK,10,249
+LASK,11,287
+LASK,12,328
+LASK,13,437
+LASK,14,634
+LASK,15,837
+LASK,16,1078
+LASK,17,1299
+LASK,18,1306
+LASK,19,1380
+LASK,20,1630
+LASK,21,1937
+LASK,22,2389
+LASK,23,2670
+LASK,24,2901
+LASK,25,2951
+LASK,26,2973
+LASK,27,3091
+LASK,28,3257
+LASK,29,3508
+LASK,30,3363
+LASK,31,3111
+LASK,32,2637
+LASK,33,2138
+LASK,34,1709
+LASK,35,1101
+LASK,36,436
 Lens,1,0
-Lens,2,0
-Lens,3,2
-Lens,4,13
-Lens,5,17
-Lens,6,34
-Lens,7,67
-Lens,8,116
-Lens,9,182
-Lens,10,199
-Lens,11,224
-Lens,12,291
-Lens,13,368
+Lens,2,1
+Lens,3,6
+Lens,4,14
+Lens,5,29
+Lens,6,33
+Lens,7,48
+Lens,8,117
+Lens,9,134
+Lens,10,186
+Lens,11,247
+Lens,12,249
+Lens,13,353
 Lens,14,522
-Lens,15,685
-Lens,16,818
-Lens,17,900
-Lens,18,977
-Lens,19,1054
-Lens,20,1214
-Lens,21,1484
-Lens,22,1873
-Lens,23,2158
-Lens,24,2236
-Lens,25,2374
-Lens,26,2575
-Lens,27,2834
-Lens,28,3176
-Lens,29,3603
-Lens,30,3952
-Lens,31,3803
-Lens,32,3653
-Lens,33,3406
-Lens,34,3035
-Lens,35,1748
-Lens,36,407
+Lens,15,652
+Lens,16,762
+Lens,17,901
+Lens,18,917
+Lens,19,974
+Lens,20,1188
+Lens,21,1430
+Lens,22,1752
+Lens,23,2104
+Lens,24,2301
+Lens,25,2420
+Lens,26,2554
+Lens,27,2827
+Lens,28,3299
+Lens,29,3644
+Lens,30,3887
+Lens,31,3816
+Lens,32,3754
+Lens,33,3515
+Lens,34,3208
+Lens,35,1767
+Lens,36,389
 Lille,1,0
 Lille,2,0
 Lille,3,0
@@ -582,64 +582,64 @@ Lille,4,0
 Lille,5,0
 Lille,6,0
 Lille,7,3
-Lille,8,6
+Lille,8,9
 Lille,9,16
-Lille,10,16
-Lille,11,24
-Lille,12,31
-Lille,13,79
-Lille,14,106
-Lille,15,163
-Lille,16,180
-Lille,17,234
-Lille,18,260
-Lille,19,325
-Lille,20,427
-Lille,21,602
-Lille,22,786
-Lille,23,902
-Lille,24,1117
-Lille,25,1315
-Lille,26,1416
-Lille,27,1838
-Lille,28,2403
-Lille,29,2849
-Lille,30,3315
-Lille,31,3908
-Lille,32,4601
-Lille,33,5548
-Lille,34,6178
-Lille,35,5850
-Lille,36,5502
-Liverpool,1,5100
-Liverpool,2,5794
-Liverpool,3,5642
-Liverpool,4,5404
-Liverpool,5,4807
+Lille,10,18
+Lille,11,20
+Lille,12,35
+Lille,13,59
+Lille,14,101
+Lille,15,137
+Lille,16,175
+Lille,17,195
+Lille,18,238
+Lille,19,298
+Lille,20,420
+Lille,21,591
+Lille,22,714
+Lille,23,907
+Lille,24,1071
+Lille,25,1277
+Lille,26,1583
+Lille,27,1842
+Lille,28,2319
+Lille,29,2962
+Lille,30,3405
+Lille,31,4012
+Lille,32,4846
+Lille,33,5707
+Lille,34,6233
+Lille,35,5581
+Lille,36,5226
+Liverpool,1,5050
+Liverpool,2,5822
+Liverpool,3,5516
+Liverpool,4,5344
+Liverpool,5,4839
 Liverpool,6,4208
-Liverpool,7,3639
-Liverpool,8,3046
-Liverpool,9,2494
-Liverpool,10,2016
-Liverpool,11,1642
-Liverpool,12,1427
-Liverpool,13,1112
-Liverpool,14,849
-Liverpool,15,719
-Liverpool,16,550
-Liverpool,17,374
-Liverpool,18,319
-Liverpool,19,284
-Liverpool,20,170
-Liverpool,21,124
-Liverpool,22,111
-Liverpool,23,72
-Liverpool,24,45
-Liverpool,25,28
-Liverpool,26,13
-Liverpool,27,8
-Liverpool,28,2
-Liverpool,29,1
+Liverpool,7,3729
+Liverpool,8,3092
+Liverpool,9,2505
+Liverpool,10,2116
+Liverpool,11,1719
+Liverpool,12,1325
+Liverpool,13,1065
+Liverpool,14,834
+Liverpool,15,734
+Liverpool,16,543
+Liverpool,17,441
+Liverpool,18,320
+Liverpool,19,229
+Liverpool,20,188
+Liverpool,21,119
+Liverpool,22,78
+Liverpool,23,81
+Liverpool,24,42
+Liverpool,25,34
+Liverpool,26,21
+Liverpool,27,6
+Liverpool,28,0
+Liverpool,29,0
 Liverpool,30,0
 Liverpool,31,0
 Liverpool,32,0
@@ -647,176 +647,176 @@ Liverpool,33,0
 Liverpool,34,0
 Liverpool,35,0
 Liverpool,36,0
-Manchester City,1,814
-Manchester City,2,1919
-Manchester City,3,2697
-Manchester City,4,3314
-Manchester City,5,3676
-Manchester City,6,3922
-Manchester City,7,3983
-Manchester City,8,3849
-Manchester City,9,3579
-Manchester City,10,3181
-Manchester City,11,2906
-Manchester City,12,2596
-Manchester City,13,2313
-Manchester City,14,1928
-Manchester City,15,1513
-Manchester City,16,1386
-Manchester City,17,1129
-Manchester City,18,1051
-Manchester City,19,937
-Manchester City,20,764
-Manchester City,21,636
-Manchester City,22,462
-Manchester City,23,371
+Manchester City,1,734
+Manchester City,2,1920
+Manchester City,3,2762
+Manchester City,4,3388
+Manchester City,5,3724
+Manchester City,6,4028
+Manchester City,7,4124
+Manchester City,8,3983
+Manchester City,9,3608
+Manchester City,10,3213
+Manchester City,11,2772
+Manchester City,12,2565
+Manchester City,13,2258
+Manchester City,14,1974
+Manchester City,15,1557
+Manchester City,16,1253
+Manchester City,17,1110
+Manchester City,18,995
+Manchester City,19,878
+Manchester City,20,717
+Manchester City,21,563
+Manchester City,22,485
+Manchester City,23,344
 Manchester City,24,295
-Manchester City,25,239
-Manchester City,26,177
-Manchester City,27,137
-Manchester City,28,93
-Manchester City,29,61
-Manchester City,30,43
-Manchester City,31,16
-Manchester City,32,12
-Manchester City,33,1
+Manchester City,25,224
+Manchester City,26,198
+Manchester City,27,117
+Manchester City,28,92
+Manchester City,29,70
+Manchester City,30,28
+Manchester City,31,15
+Manchester City,32,4
+Manchester City,33,2
 Manchester City,34,0
 Manchester City,35,0
 Manchester City,36,0
 Manchester United,1,0
-Manchester United,2,8
-Manchester United,3,35
-Manchester United,4,79
-Manchester United,5,171
-Manchester United,6,218
-Manchester United,7,367
-Manchester United,8,516
-Manchester United,9,701
-Manchester United,10,870
-Manchester United,11,974
-Manchester United,12,1101
-Manchester United,13,1356
-Manchester United,14,1570
-Manchester United,15,1628
-Manchester United,16,1712
-Manchester United,17,1790
-Manchester United,18,1933
-Manchester United,19,2140
-Manchester United,20,2316
-Manchester United,21,2516
-Manchester United,22,2486
-Manchester United,23,2508
-Manchester United,24,2530
-Manchester United,25,2513
-Manchester United,26,2640
-Manchester United,27,2675
-Manchester United,28,2575
-Manchester United,29,2277
-Manchester United,30,2022
-Manchester United,31,1776
-Manchester United,32,1534
-Manchester United,33,1267
-Manchester United,34,783
-Manchester United,35,340
-Manchester United,36,73
-Napoli,1,0
-Napoli,2,0
-Napoli,3,18
-Napoli,4,64
-Napoli,5,86
-Napoli,6,163
-Napoli,7,294
-Napoli,8,449
-Napoli,9,550
-Napoli,10,772
-Napoli,11,854
-Napoli,12,972
-Napoli,13,1171
-Napoli,14,1534
-Napoli,15,1743
-Napoli,16,1836
-Napoli,17,2005
-Napoli,18,2114
-Napoli,19,2153
-Napoli,20,2339
-Napoli,21,2506
-Napoli,22,2679
-Napoli,23,2676
-Napoli,24,2580
-Napoli,25,2601
-Napoli,26,2555
-Napoli,27,2443
-Napoli,28,2395
-Napoli,29,2293
-Napoli,30,2025
-Napoli,31,1776
-Napoli,32,1511
-Napoli,33,1319
-Napoli,34,968
-Napoli,35,460
-Napoli,36,96
-PSV Eindhoven,1,5
-PSV Eindhoven,2,29
-PSV Eindhoven,3,99
-PSV Eindhoven,4,146
-PSV Eindhoven,5,235
-PSV Eindhoven,6,416
-PSV Eindhoven,7,601
-PSV Eindhoven,8,713
-PSV Eindhoven,9,881
-PSV Eindhoven,10,1156
-PSV Eindhoven,11,1385
-PSV Eindhoven,12,1680
-PSV Eindhoven,13,1800
-PSV Eindhoven,14,1830
-PSV Eindhoven,15,1837
-PSV Eindhoven,16,1928
-PSV Eindhoven,17,2126
-PSV Eindhoven,18,2407
-PSV Eindhoven,19,2636
-PSV Eindhoven,20,2684
-PSV Eindhoven,21,2506
-PSV Eindhoven,22,2435
-PSV Eindhoven,23,2414
-PSV Eindhoven,24,2406
-PSV Eindhoven,25,2460
-PSV Eindhoven,26,2499
-PSV Eindhoven,27,2284
-PSV Eindhoven,28,2059
-PSV Eindhoven,29,1599
-PSV Eindhoven,30,1350
-PSV Eindhoven,31,1195
-PSV Eindhoven,32,1102
-PSV Eindhoven,33,676
-PSV Eindhoven,34,328
-PSV Eindhoven,35,84
-PSV Eindhoven,36,9
-Paris Saint-Germain,1,12545
-Paris Saint-Germain,2,8550
-Paris Saint-Germain,3,6402
-Paris Saint-Germain,4,4957
-Paris Saint-Germain,5,4056
-Paris Saint-Germain,6,3298
-Paris Saint-Germain,7,2522
-Paris Saint-Germain,8,1813
-Paris Saint-Germain,9,1374
-Paris Saint-Germain,10,1125
-Paris Saint-Germain,11,865
-Paris Saint-Germain,12,639
-Paris Saint-Germain,13,530
-Paris Saint-Germain,14,373
-Paris Saint-Germain,15,266
-Paris Saint-Germain,16,196
-Paris Saint-Germain,17,155
-Paris Saint-Germain,18,111
-Paris Saint-Germain,19,80
-Paris Saint-Germain,20,59
-Paris Saint-Germain,21,27
-Paris Saint-Germain,22,23
-Paris Saint-Germain,23,21
-Paris Saint-Germain,24,6
+Manchester United,2,2
+Manchester United,3,19
+Manchester United,4,92
+Manchester United,5,148
+Manchester United,6,233
+Manchester United,7,350
+Manchester United,8,514
+Manchester United,9,705
+Manchester United,10,887
+Manchester United,11,915
+Manchester United,12,1080
+Manchester United,13,1295
+Manchester United,14,1511
+Manchester United,15,1661
+Manchester United,16,1833
+Manchester United,17,1892
+Manchester United,18,1944
+Manchester United,19,2132
+Manchester United,20,2245
+Manchester United,21,2493
+Manchester United,22,2580
+Manchester United,23,2527
+Manchester United,24,2534
+Manchester United,25,2474
+Manchester United,26,2525
+Manchester United,27,2696
+Manchester United,28,2613
+Manchester United,29,2308
+Manchester United,30,1996
+Manchester United,31,1798
+Manchester United,32,1626
+Manchester United,33,1183
+Manchester United,34,820
+Manchester United,35,321
+Manchester United,36,48
+Napoli,1,1
+Napoli,2,2
+Napoli,3,14
+Napoli,4,73
+Napoli,5,103
+Napoli,6,166
+Napoli,7,259
+Napoli,8,406
+Napoli,9,580
+Napoli,10,736
+Napoli,11,863
+Napoli,12,931
+Napoli,13,1206
+Napoli,14,1404
+Napoli,15,1747
+Napoli,16,1812
+Napoli,17,1931
+Napoli,18,2140
+Napoli,19,2215
+Napoli,20,2281
+Napoli,21,2656
+Napoli,22,2665
+Napoli,23,2727
+Napoli,24,2607
+Napoli,25,2651
+Napoli,26,2650
+Napoli,27,2539
+Napoli,28,2484
+Napoli,29,2302
+Napoli,30,1904
+Napoli,31,1712
+Napoli,32,1436
+Napoli,33,1356
+Napoli,34,926
+Napoli,35,440
+Napoli,36,75
+PSV Eindhoven,1,4
+PSV Eindhoven,2,35
+PSV Eindhoven,3,93
+PSV Eindhoven,4,170
+PSV Eindhoven,5,242
+PSV Eindhoven,6,390
+PSV Eindhoven,7,616
+PSV Eindhoven,8,786
+PSV Eindhoven,9,911
+PSV Eindhoven,10,1082
+PSV Eindhoven,11,1299
+PSV Eindhoven,12,1597
+PSV Eindhoven,13,1773
+PSV Eindhoven,14,1856
+PSV Eindhoven,15,1830
+PSV Eindhoven,16,1933
+PSV Eindhoven,17,2117
+PSV Eindhoven,18,2432
+PSV Eindhoven,19,2690
+PSV Eindhoven,20,2619
+PSV Eindhoven,21,2608
+PSV Eindhoven,22,2484
+PSV Eindhoven,23,2305
+PSV Eindhoven,24,2338
+PSV Eindhoven,25,2353
+PSV Eindhoven,26,2583
+PSV Eindhoven,27,2387
+PSV Eindhoven,28,2043
+PSV Eindhoven,29,1600
+PSV Eindhoven,30,1392
+PSV Eindhoven,31,1237
+PSV Eindhoven,32,1007
+PSV Eindhoven,33,715
+PSV Eindhoven,34,367
+PSV Eindhoven,35,94
+PSV Eindhoven,36,12
+Paris Saint-Germain,1,13012
+Paris Saint-Germain,2,8547
+Paris Saint-Germain,3,6379
+Paris Saint-Germain,4,4953
+Paris Saint-Germain,5,4002
+Paris Saint-Germain,6,3181
+Paris Saint-Germain,7,2456
+Paris Saint-Germain,8,1860
+Paris Saint-Germain,9,1339
+Paris Saint-Germain,10,1068
+Paris Saint-Germain,11,834
+Paris Saint-Germain,12,678
+Paris Saint-Germain,13,456
+Paris Saint-Germain,14,349
+Paris Saint-Germain,15,232
+Paris Saint-Germain,16,193
+Paris Saint-Germain,17,137
+Paris Saint-Germain,18,97
+Paris Saint-Germain,19,73
+Paris Saint-Germain,20,66
+Paris Saint-Germain,21,30
+Paris Saint-Germain,22,24
+Paris Saint-Germain,23,7
+Paris Saint-Germain,24,17
 Paris Saint-Germain,25,5
-Paris Saint-Germain,26,2
+Paris Saint-Germain,26,5
 Paris Saint-Germain,27,0
 Paris Saint-Germain,28,0
 Paris Saint-Germain,29,0
@@ -830,104 +830,104 @@ Paris Saint-Germain,36,0
 Porto,1,0
 Porto,2,0
 Porto,3,0
-Porto,4,0
-Porto,5,2
-Porto,6,16
-Porto,7,69
-Porto,8,157
-Porto,9,310
-Porto,10,363
-Porto,11,436
-Porto,12,578
-Porto,13,829
-Porto,14,1188
-Porto,15,1270
-Porto,16,1470
-Porto,17,1618
-Porto,18,1792
-Porto,19,1893
-Porto,20,2292
-Porto,21,2389
-Porto,22,2435
-Porto,23,2467
-Porto,24,2630
-Porto,25,2636
-Porto,26,2784
-Porto,27,2879
-Porto,28,2880
-Porto,29,2587
-Porto,30,2404
-Porto,31,2289
-Porto,32,2112
-Porto,33,1857
-Porto,34,1439
-Porto,35,1195
-Porto,36,734
+Porto,4,1
+Porto,5,1
+Porto,6,15
+Porto,7,68
+Porto,8,190
+Porto,9,336
+Porto,10,422
+Porto,11,485
+Porto,12,655
+Porto,13,968
+Porto,14,1182
+Porto,15,1420
+Porto,16,1598
+Porto,17,1717
+Porto,18,1767
+Porto,19,2066
+Porto,20,2375
+Porto,21,2489
+Porto,22,2550
+Porto,23,2550
+Porto,24,2549
+Porto,25,2718
+Porto,26,2625
+Porto,27,2856
+Porto,28,2746
+Porto,29,2490
+Porto,30,2345
+Porto,31,2170
+Porto,32,1969
+Porto,33,1803
+Porto,34,1334
+Porto,35,971
+Porto,36,569
 RB Leipzig,1,1
-RB Leipzig,2,6
-RB Leipzig,3,23
-RB Leipzig,4,101
-RB Leipzig,5,199
-RB Leipzig,6,273
-RB Leipzig,7,424
-RB Leipzig,8,685
-RB Leipzig,9,888
-RB Leipzig,10,999
-RB Leipzig,11,1186
-RB Leipzig,12,1210
-RB Leipzig,13,1453
-RB Leipzig,14,1760
-RB Leipzig,15,2017
-RB Leipzig,16,2190
-RB Leipzig,17,2210
-RB Leipzig,18,2278
-RB Leipzig,19,2185
-RB Leipzig,20,2179
-RB Leipzig,21,2451
-RB Leipzig,22,2598
-RB Leipzig,23,2650
-RB Leipzig,24,2525
-RB Leipzig,25,2380
-RB Leipzig,26,2299
-RB Leipzig,27,2061
-RB Leipzig,28,2089
-RB Leipzig,29,1992
-RB Leipzig,30,1803
-RB Leipzig,31,1520
-RB Leipzig,32,1246
-RB Leipzig,33,1018
-RB Leipzig,34,693
-RB Leipzig,35,339
-RB Leipzig,36,69
-Real Betis,1,554
-Real Betis,2,1005
-Real Betis,3,1510
-Real Betis,4,1943
-Real Betis,5,2371
-Real Betis,6,2669
-Real Betis,7,2882
-Real Betis,8,3390
-Real Betis,9,3607
-Real Betis,10,3705
-Real Betis,11,3319
-Real Betis,12,2860
-Real Betis,13,2801
-Real Betis,14,2829
-Real Betis,15,2769
-Real Betis,16,2482
-Real Betis,17,2200
-Real Betis,18,1674
-Real Betis,19,1300
-Real Betis,20,1012
-Real Betis,21,854
-Real Betis,22,736
-Real Betis,23,609
-Real Betis,24,410
-Real Betis,25,294
-Real Betis,26,135
-Real Betis,27,58
-Real Betis,28,19
-Real Betis,29,3
+RB Leipzig,2,3
+RB Leipzig,3,27
+RB Leipzig,4,122
+RB Leipzig,5,177
+RB Leipzig,6,283
+RB Leipzig,7,394
+RB Leipzig,8,659
+RB Leipzig,9,927
+RB Leipzig,10,1071
+RB Leipzig,11,1231
+RB Leipzig,12,1286
+RB Leipzig,13,1397
+RB Leipzig,14,1759
+RB Leipzig,15,2079
+RB Leipzig,16,2282
+RB Leipzig,17,2300
+RB Leipzig,18,2299
+RB Leipzig,19,2293
+RB Leipzig,20,2196
+RB Leipzig,21,2401
+RB Leipzig,22,2626
+RB Leipzig,23,2562
+RB Leipzig,24,2568
+RB Leipzig,25,2392
+RB Leipzig,26,2281
+RB Leipzig,27,2104
+RB Leipzig,28,2053
+RB Leipzig,29,1989
+RB Leipzig,30,1722
+RB Leipzig,31,1512
+RB Leipzig,32,1177
+RB Leipzig,33,898
+RB Leipzig,34,624
+RB Leipzig,35,251
+RB Leipzig,36,54
+Real Betis,1,478
+Real Betis,2,914
+Real Betis,3,1343
+Real Betis,4,1777
+Real Betis,5,2291
+Real Betis,6,2478
+Real Betis,7,2713
+Real Betis,8,3179
+Real Betis,9,3659
+Real Betis,10,3639
+Real Betis,11,3544
+Real Betis,12,2963
+Real Betis,13,2787
+Real Betis,14,2782
+Real Betis,15,2815
+Real Betis,16,2769
+Real Betis,17,2291
+Real Betis,18,1945
+Real Betis,19,1319
+Real Betis,20,1006
+Real Betis,21,794
+Real Betis,22,782
+Real Betis,23,653
+Real Betis,24,506
+Real Betis,25,316
+Real Betis,26,175
+Real Betis,27,56
+Real Betis,28,21
+Real Betis,29,5
 Real Betis,30,0
 Real Betis,31,0
 Real Betis,32,0
@@ -935,34 +935,34 @@ Real Betis,33,0
 Real Betis,34,0
 Real Betis,35,0
 Real Betis,36,0
-Real Madrid,1,12686
-Real Madrid,2,9353
-Real Madrid,3,7115
-Real Madrid,4,5553
-Real Madrid,5,4114
-Real Madrid,6,3096
-Real Madrid,7,2291
-Real Madrid,8,1636
-Real Madrid,9,1172
-Real Madrid,10,859
-Real Madrid,11,597
-Real Madrid,12,437
-Real Madrid,13,293
-Real Madrid,14,239
-Real Madrid,15,168
-Real Madrid,16,115
-Real Madrid,17,95
-Real Madrid,18,52
-Real Madrid,19,45
-Real Madrid,20,28
-Real Madrid,21,26
-Real Madrid,22,15
-Real Madrid,23,11
-Real Madrid,24,3
-Real Madrid,25,0
-Real Madrid,26,0
+Real Madrid,1,12451
+Real Madrid,2,9641
+Real Madrid,3,7165
+Real Madrid,4,5722
+Real Madrid,5,4192
+Real Madrid,6,3064
+Real Madrid,7,2221
+Real Madrid,8,1670
+Real Madrid,9,1100
+Real Madrid,10,824
+Real Madrid,11,522
+Real Madrid,12,408
+Real Madrid,13,312
+Real Madrid,14,234
+Real Madrid,15,136
+Real Madrid,16,112
+Real Madrid,17,77
+Real Madrid,18,43
+Real Madrid,19,35
+Real Madrid,20,26
+Real Madrid,21,13
+Real Madrid,22,10
+Real Madrid,23,4
+Real Madrid,24,8
+Real Madrid,25,9
+Real Madrid,26,1
 Real Madrid,27,0
-Real Madrid,28,1
+Real Madrid,28,0
 Real Madrid,29,0
 Real Madrid,30,0
 Real Madrid,31,0
@@ -971,114 +971,114 @@ Real Madrid,33,0
 Real Madrid,34,0
 Real Madrid,35,0
 Real Madrid,36,0
-Roma,1,29
-Roma,2,133
-Roma,3,278
-Roma,4,400
-Roma,5,681
-Roma,6,1059
-Roma,7,1354
-Roma,8,1589
-Roma,9,1772
-Roma,10,2079
-Roma,11,2624
-Roma,12,2839
-Roma,13,2747
-Roma,14,2452
-Roma,15,2389
-Roma,16,2487
-Roma,17,2695
-Roma,18,2805
-Roma,19,2674
-Roma,20,2378
-Roma,21,1961
-Roma,22,1765
-Roma,23,1621
-Roma,24,1631
-Roma,25,1543
-Roma,26,1434
-Roma,27,1218
-Roma,28,932
-Roma,29,673
-Roma,30,540
-Roma,31,431
-Roma,32,378
-Roma,33,273
-Roma,34,111
-Roma,35,25
-Roma,36,0
+Roma,1,23
+Roma,2,134
+Roma,3,268
+Roma,4,402
+Roma,5,627
+Roma,6,1122
+Roma,7,1415
+Roma,8,1626
+Roma,9,1784
+Roma,10,2011
+Roma,11,2605
+Roma,12,2851
+Roma,13,2832
+Roma,14,2653
+Roma,15,2341
+Roma,16,2363
+Roma,17,2675
+Roma,18,2790
+Roma,19,2761
+Roma,20,2467
+Roma,21,2050
+Roma,22,1781
+Roma,23,1566
+Roma,24,1518
+Roma,25,1441
+Roma,26,1399
+Roma,27,1236
+Roma,28,889
+Roma,29,636
+Roma,30,471
+Roma,31,477
+Roma,32,383
+Roma,33,255
+Roma,34,117
+Roma,35,28
+Roma,36,3
 Sabah,1,0
 Sabah,2,0
 Sabah,3,1
-Sabah,4,1
-Sabah,5,1
+Sabah,4,0
+Sabah,5,2
 Sabah,6,3
 Sabah,7,6
-Sabah,8,6
-Sabah,9,12
-Sabah,10,22
-Sabah,11,30
-Sabah,12,35
-Sabah,13,82
-Sabah,14,118
-Sabah,15,179
-Sabah,16,214
-Sabah,17,265
-Sabah,18,272
-Sabah,19,387
-Sabah,20,432
-Sabah,21,643
-Sabah,22,869
-Sabah,23,1043
-Sabah,24,1353
-Sabah,25,1424
-Sabah,26,1584
-Sabah,27,1888
-Sabah,28,2404
-Sabah,29,3086
-Sabah,30,3913
-Sabah,31,4527
-Sabah,32,5077
-Sabah,33,5947
-Sabah,34,7171
-Sabah,35,5436
-Sabah,36,1569
-Shakhtar Donetsk,1,9
-Shakhtar Donetsk,2,25
-Shakhtar Donetsk,3,52
-Shakhtar Donetsk,4,92
-Shakhtar Donetsk,5,158
-Shakhtar Donetsk,6,295
-Shakhtar Donetsk,7,422
-Shakhtar Donetsk,8,496
-Shakhtar Donetsk,9,613
-Shakhtar Donetsk,10,886
-Shakhtar Donetsk,11,1147
-Shakhtar Donetsk,12,1367
-Shakhtar Donetsk,13,1613
-Shakhtar Donetsk,14,1586
-Shakhtar Donetsk,15,1713
-Shakhtar Donetsk,16,1845
-Shakhtar Donetsk,17,2097
-Shakhtar Donetsk,18,2393
-Shakhtar Donetsk,19,2704
-Shakhtar Donetsk,20,2799
-Shakhtar Donetsk,21,2601
-Shakhtar Donetsk,22,2392
-Shakhtar Donetsk,23,2437
-Shakhtar Donetsk,24,2462
-Shakhtar Donetsk,25,2571
-Shakhtar Donetsk,26,2802
-Shakhtar Donetsk,27,2706
-Shakhtar Donetsk,28,2222
-Shakhtar Donetsk,29,1797
-Shakhtar Donetsk,30,1522
-Shakhtar Donetsk,31,1328
-Shakhtar Donetsk,32,1206
-Shakhtar Donetsk,33,909
-Shakhtar Donetsk,34,530
-Shakhtar Donetsk,35,169
-Shakhtar Donetsk,36,34
+Sabah,8,7
+Sabah,9,15
+Sabah,10,21
+Sabah,11,25
+Sabah,12,38
+Sabah,13,50
+Sabah,14,84
+Sabah,15,129
+Sabah,16,205
+Sabah,17,239
+Sabah,18,230
+Sabah,19,328
+Sabah,20,397
+Sabah,21,545
+Sabah,22,780
+Sabah,23,974
+Sabah,24,1177
+Sabah,25,1375
+Sabah,26,1469
+Sabah,27,1747
+Sabah,28,2322
+Sabah,29,3167
+Sabah,30,4033
+Sabah,31,4628
+Sabah,32,5133
+Sabah,33,5943
+Sabah,34,7627
+Sabah,35,5718
+Sabah,36,1582
+Shakhtar Donetsk,1,6
+Shakhtar Donetsk,2,19
+Shakhtar Donetsk,3,50
+Shakhtar Donetsk,4,87
+Shakhtar Donetsk,5,159
+Shakhtar Donetsk,6,282
+Shakhtar Donetsk,7,393
+Shakhtar Donetsk,8,494
+Shakhtar Donetsk,9,589
+Shakhtar Donetsk,10,865
+Shakhtar Donetsk,11,1106
+Shakhtar Donetsk,12,1345
+Shakhtar Donetsk,13,1566
+Shakhtar Donetsk,14,1617
+Shakhtar Donetsk,15,1720
+Shakhtar Donetsk,16,1779
+Shakhtar Donetsk,17,2054
+Shakhtar Donetsk,18,2349
+Shakhtar Donetsk,19,2728
+Shakhtar Donetsk,20,2828
+Shakhtar Donetsk,21,2704
+Shakhtar Donetsk,22,2568
+Shakhtar Donetsk,23,2435
+Shakhtar Donetsk,24,2540
+Shakhtar Donetsk,25,2582
+Shakhtar Donetsk,26,2743
+Shakhtar Donetsk,27,2658
+Shakhtar Donetsk,28,2281
+Shakhtar Donetsk,29,1847
+Shakhtar Donetsk,30,1532
+Shakhtar Donetsk,31,1307
+Shakhtar Donetsk,32,1160
+Shakhtar Donetsk,33,951
+Shakhtar Donetsk,34,475
+Shakhtar Donetsk,35,157
+Shakhtar Donetsk,36,24
 Slavia Praha,1,0
 Slavia Praha,2,0
 Slavia Praha,3,0
@@ -1088,33 +1088,33 @@ Slavia Praha,6,0
 Slavia Praha,7,0
 Slavia Praha,8,0
 Slavia Praha,9,0
-Slavia Praha,10,0
-Slavia Praha,11,2
-Slavia Praha,12,1
-Slavia Praha,13,5
-Slavia Praha,14,4
-Slavia Praha,15,7
-Slavia Praha,16,9
-Slavia Praha,17,21
-Slavia Praha,18,38
-Slavia Praha,19,48
-Slavia Praha,20,69
-Slavia Praha,21,93
-Slavia Praha,22,116
-Slavia Praha,23,166
-Slavia Praha,24,186
-Slavia Praha,25,322
-Slavia Praha,26,442
-Slavia Praha,27,662
-Slavia Praha,28,911
-Slavia Praha,29,1104
-Slavia Praha,30,1380
-Slavia Praha,31,1949
-Slavia Praha,32,3120
-Slavia Praha,33,4723
-Slavia Praha,34,6429
-Slavia Praha,35,13869
-Slavia Praha,36,14324
+Slavia Praha,10,2
+Slavia Praha,11,1
+Slavia Praha,12,2
+Slavia Praha,13,3
+Slavia Praha,14,5
+Slavia Praha,15,6
+Slavia Praha,16,12
+Slavia Praha,17,18
+Slavia Praha,18,20
+Slavia Praha,19,39
+Slavia Praha,20,60
+Slavia Praha,21,78
+Slavia Praha,22,94
+Slavia Praha,23,124
+Slavia Praha,24,170
+Slavia Praha,25,240
+Slavia Praha,26,390
+Slavia Praha,27,622
+Slavia Praha,28,805
+Slavia Praha,29,1017
+Slavia Praha,30,1326
+Slavia Praha,31,1858
+Slavia Praha,32,3064
+Slavia Praha,33,4821
+Slavia Praha,34,6335
+Slavia Praha,35,14398
+Slavia Praha,36,14490
 Slovan Bratislava,1,0
 Slovan Bratislava,2,0
 Slovan Bratislava,3,0
@@ -1125,173 +1125,173 @@ Slovan Bratislava,7,0
 Slovan Bratislava,8,1
 Slovan Bratislava,9,1
 Slovan Bratislava,10,4
-Slovan Bratislava,11,5
-Slovan Bratislava,12,2
+Slovan Bratislava,11,4
+Slovan Bratislava,12,4
 Slovan Bratislava,13,6
-Slovan Bratislava,14,22
-Slovan Bratislava,15,28
-Slovan Bratislava,16,34
-Slovan Bratislava,17,49
-Slovan Bratislava,18,57
-Slovan Bratislava,19,58
-Slovan Bratislava,20,67
-Slovan Bratislava,21,112
-Slovan Bratislava,22,174
-Slovan Bratislava,23,239
-Slovan Bratislava,24,296
-Slovan Bratislava,25,358
-Slovan Bratislava,26,425
-Slovan Bratislava,27,467
-Slovan Bratislava,28,707
-Slovan Bratislava,29,993
-Slovan Bratislava,30,1501
-Slovan Bratislava,31,1863
-Slovan Bratislava,32,2393
-Slovan Bratislava,33,3226
-Slovan Bratislava,34,4779
-Slovan Bratislava,35,8902
-Slovan Bratislava,36,23231
-Sporting CP,1,111
-Sporting CP,2,307
-Sporting CP,3,553
-Sporting CP,4,843
-Sporting CP,5,1095
-Sporting CP,6,1463
-Sporting CP,7,1785
-Sporting CP,8,2043
-Sporting CP,9,2301
-Sporting CP,10,2434
-Sporting CP,11,2575
-Sporting CP,12,2601
-Sporting CP,13,2726
-Sporting CP,14,2723
-Sporting CP,15,2668
-Sporting CP,16,2640
-Sporting CP,17,2468
-Sporting CP,18,2351
-Sporting CP,19,2280
-Sporting CP,20,2147
-Sporting CP,21,2072
-Sporting CP,22,1811
-Sporting CP,23,1561
-Sporting CP,24,1432
-Sporting CP,25,1185
-Sporting CP,26,966
-Sporting CP,27,920
-Sporting CP,28,722
-Sporting CP,29,555
-Sporting CP,30,360
-Sporting CP,31,206
-Sporting CP,32,76
-Sporting CP,33,17
-Sporting CP,34,3
+Slovan Bratislava,14,13
+Slovan Bratislava,15,30
+Slovan Bratislava,16,24
+Slovan Bratislava,17,42
+Slovan Bratislava,18,47
+Slovan Bratislava,19,47
+Slovan Bratislava,20,56
+Slovan Bratislava,21,101
+Slovan Bratislava,22,137
+Slovan Bratislava,23,225
+Slovan Bratislava,24,315
+Slovan Bratislava,25,320
+Slovan Bratislava,26,384
+Slovan Bratislava,27,487
+Slovan Bratislava,28,648
+Slovan Bratislava,29,973
+Slovan Bratislava,30,1411
+Slovan Bratislava,31,1881
+Slovan Bratislava,32,2344
+Slovan Bratislava,33,3017
+Slovan Bratislava,34,4747
+Slovan Bratislava,35,8874
+Slovan Bratislava,36,23857
+Sporting CP,1,104
+Sporting CP,2,239
+Sporting CP,3,530
+Sporting CP,4,807
+Sporting CP,5,1099
+Sporting CP,6,1327
+Sporting CP,7,1666
+Sporting CP,8,2003
+Sporting CP,9,2224
+Sporting CP,10,2410
+Sporting CP,11,2607
+Sporting CP,12,2621
+Sporting CP,13,2647
+Sporting CP,14,2695
+Sporting CP,15,2665
+Sporting CP,16,2624
+Sporting CP,17,2554
+Sporting CP,18,2363
+Sporting CP,19,2222
+Sporting CP,20,2224
+Sporting CP,21,2125
+Sporting CP,22,1841
+Sporting CP,23,1690
+Sporting CP,24,1388
+Sporting CP,25,1234
+Sporting CP,26,1144
+Sporting CP,27,912
+Sporting CP,28,777
+Sporting CP,29,586
+Sporting CP,30,396
+Sporting CP,31,184
+Sporting CP,32,64
+Sporting CP,33,23
+Sporting CP,34,5
 Sporting CP,35,0
 Sporting CP,36,0
-VfB Stuttgart,1,280
-VfB Stuttgart,2,711
-VfB Stuttgart,3,1149
-VfB Stuttgart,4,1486
-VfB Stuttgart,5,1873
-VfB Stuttgart,6,2339
-VfB Stuttgart,7,2714
-VfB Stuttgart,8,2839
-VfB Stuttgart,9,2876
-VfB Stuttgart,10,3139
-VfB Stuttgart,11,3280
-VfB Stuttgart,12,3155
-VfB Stuttgart,13,2949
-VfB Stuttgart,14,2569
-VfB Stuttgart,15,2332
-VfB Stuttgart,16,2206
-VfB Stuttgart,17,2104
-VfB Stuttgart,18,2047
-VfB Stuttgart,19,1837
-VfB Stuttgart,20,1653
-VfB Stuttgart,21,1287
-VfB Stuttgart,22,1123
-VfB Stuttgart,23,907
-VfB Stuttgart,24,751
-VfB Stuttgart,25,691
-VfB Stuttgart,26,641
-VfB Stuttgart,27,468
-VfB Stuttgart,28,324
-VfB Stuttgart,29,165
-VfB Stuttgart,30,67
-VfB Stuttgart,31,30
-VfB Stuttgart,32,7
-VfB Stuttgart,33,1
+VfB Stuttgart,1,250
+VfB Stuttgart,2,645
+VfB Stuttgart,3,1118
+VfB Stuttgart,4,1432
+VfB Stuttgart,5,1794
+VfB Stuttgart,6,2377
+VfB Stuttgart,7,2765
+VfB Stuttgart,8,2759
+VfB Stuttgart,9,2864
+VfB Stuttgart,10,2919
+VfB Stuttgart,11,3073
+VfB Stuttgart,12,3224
+VfB Stuttgart,13,2988
+VfB Stuttgart,14,2685
+VfB Stuttgart,15,2391
+VfB Stuttgart,16,2124
+VfB Stuttgart,17,2092
+VfB Stuttgart,18,2051
+VfB Stuttgart,19,1958
+VfB Stuttgart,20,1780
+VfB Stuttgart,21,1390
+VfB Stuttgart,22,1209
+VfB Stuttgart,23,958
+VfB Stuttgart,24,801
+VfB Stuttgart,25,664
+VfB Stuttgart,26,585
+VfB Stuttgart,27,465
+VfB Stuttgart,28,359
+VfB Stuttgart,29,178
+VfB Stuttgart,30,69
+VfB Stuttgart,31,28
+VfB Stuttgart,32,2
+VfB Stuttgart,33,3
 VfB Stuttgart,34,0
 VfB Stuttgart,35,0
 VfB Stuttgart,36,0
 Viking,1,0
 Viking,2,0
 Viking,3,0
-Viking,4,3
-Viking,5,11
-Viking,6,23
-Viking,7,57
-Viking,8,101
-Viking,9,149
-Viking,10,201
-Viking,11,329
-Viking,12,449
-Viking,13,605
-Viking,14,661
-Viking,15,836
-Viking,16,919
-Viking,17,1108
-Viking,18,1396
-Viking,19,1621
-Viking,20,1727
-Viking,21,1913
-Viking,22,1958
-Viking,23,2147
-Viking,24,2286
-Viking,25,2653
-Viking,26,2907
-Viking,27,3142
-Viking,28,3117
-Viking,29,2989
-Viking,30,2770
-Viking,31,2975
-Viking,32,3052
-Viking,33,2823
-Viking,34,2436
-Viking,35,1818
-Viking,36,818
+Viking,4,1
+Viking,5,6
+Viking,6,22
+Viking,7,70
+Viking,8,134
+Viking,9,159
+Viking,10,198
+Viking,11,301
+Viking,12,493
+Viking,13,611
+Viking,14,738
+Viking,15,759
+Viking,16,884
+Viking,17,1035
+Viking,18,1326
+Viking,19,1721
+Viking,20,1904
+Viking,21,2013
+Viking,22,2014
+Viking,23,2092
+Viking,24,2146
+Viking,25,2677
+Viking,26,3041
+Viking,27,3299
+Viking,28,3150
+Viking,29,2863
+Viking,30,2788
+Viking,31,2928
+Viking,32,3130
+Viking,33,2799
+Viking,34,2265
+Viking,35,1696
+Viking,36,737
 Villarreal,1,0
-Villarreal,2,13
-Villarreal,3,67
-Villarreal,4,132
-Villarreal,5,237
-Villarreal,6,309
-Villarreal,7,509
-Villarreal,8,829
-Villarreal,9,1016
-Villarreal,10,1160
-Villarreal,11,1336
-Villarreal,12,1611
-Villarreal,13,1875
-Villarreal,14,2058
-Villarreal,15,2153
+Villarreal,2,16
+Villarreal,3,65
+Villarreal,4,154
+Villarreal,5,232
+Villarreal,6,308
+Villarreal,7,482
+Villarreal,8,768
+Villarreal,9,1059
+Villarreal,10,1213
+Villarreal,11,1387
+Villarreal,12,1693
+Villarreal,13,1902
+Villarreal,14,2060
+Villarreal,15,2305
 Villarreal,16,2310
 Villarreal,17,2350
-Villarreal,18,2453
-Villarreal,19,2630
-Villarreal,20,2632
-Villarreal,21,2648
-Villarreal,22,2562
-Villarreal,23,2363
-Villarreal,24,2291
-Villarreal,25,2260
-Villarreal,26,2068
-Villarreal,27,1988
-Villarreal,28,1743
-Villarreal,29,1512
-Villarreal,30,1285
-Villarreal,31,1117
-Villarreal,32,876
-Villarreal,33,710
-Villarreal,34,503
-Villarreal,35,322
-Villarreal,36,72
+Villarreal,18,2444
+Villarreal,19,2538
+Villarreal,20,2603
+Villarreal,21,2703
+Villarreal,22,2576
+Villarreal,23,2369
+Villarreal,24,2317
+Villarreal,25,2238
+Villarreal,26,2088
+Villarreal,27,1960
+Villarreal,28,1712
+Villarreal,29,1487
+Villarreal,30,1265
+Villarreal,31,1037
+Villarreal,32,872
+Villarreal,33,654
+Villarreal,34,444
+Villarreal,35,302
+Villarreal,36,87

@@ -154,26 +154,43 @@ def test_status_round_trips(tmp_path):
 
 
 def test_the_next_matchday_table_matches_the_frozen_evaluation():
-    """Both are the model fitted at the cutoff, so they must agree exactly.
+    """Both are the published model fitted at the cutoff, so they must agree.
 
-    This is the check on the table scripts/simulate.py now persists: if the
-    writer ever drifts from the probabilities the evaluation computes
-    independently, one of the two is wrong.
+    This is the check on the pre-match table ``scripts/simulate.py``
+    persists: if the writer ever drifts from the probabilities the evaluation
+    computes independently, one of the two is wrong.
+
+    Both sides are **published artefacts**. It used to read the table out of
+    the scratch ``outputs/`` directory, where a 5-iteration smoke run from the
+    test suite can be sitting, and the score out of
+    ``ARCHIVE_DIR/matchday_1_evaluation_<season>.csv``, which only v1's and
+    v2's archives happen to contain - so it broke on the v3 promotion while
+    both artefacts it cares about were present and in agreement. The score is
+    now found the way the app finds it: the published record if the published
+    model wrote it, otherwise that model's own file beside it.
     """
-    from ucl.config import OUTPUTS_DIR
-    from ucl.webapp import paths
+    from ucl import config
+    from ucl.webapp import paths, scoring
 
-    saved = OUTPUTS_DIR / "next_matchday_1_2026-27.csv"
-    if not saved.exists():
-        pytest.skip("run scripts/simulate.py once to produce the table")
-    evaluation = pd.read_csv(
-        paths.ARCHIVE_DIR / "matchday_1_evaluation_2026-27.csv")
-    merged = pd.read_csv(saved).merge(
-        evaluation, on=["home", "away"], suffixes=("_next", "_eval"))
-    assert len(merged) == 18
+    season = paths.SEASON
+    table = paths.archive_dir(config.PUBLISHED_MODEL) / f"next_matchday_1_{season}.csv"
+    if not table.exists():
+        pytest.skip(f"{config.PUBLISHED_MODEL}'s archive has no matchday-1 table")
+
+    owner = scoring.scoring_models(season).get(1)
+    score = paths.evaluation_path(
+        1, season,
+        model=None if owner == config.PUBLISHED_MODEL else config.PUBLISHED_MODEL)
+    if not score.exists():
+        pytest.skip(f"matchday 1 has no score by {config.PUBLISHED_MODEL}")
+
+    merged = pd.read_csv(table).merge(
+        pd.read_csv(score), on=["home", "away"], suffixes=("_next", "_eval"))
+    assert len(merged) == 18, (
+        f"{table.name} and {score.name} share {len(merged)} of 18 fixtures")
     for column in ("p_home", "p_draw", "p_away"):
         assert merged[f"{column}_next"].to_numpy() == pytest.approx(
-            merged[f"{column}_eval"].to_numpy(), abs=1e-9)
+            merged[f"{column}_eval"].to_numpy(), abs=1e-9), column
 
 
 def test_the_script_runs():

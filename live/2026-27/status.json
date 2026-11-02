@@ -2,15 +2,15 @@
   "season": "2026-27",
   "state": "ok",
   "message": "",
-  "pid": 98088,
-  "model": "v2",
+  "pid": 99970,
+  "model": "v3",
   "iterations": 50000,
   "seed": 20260907,
-  "git_commit": "2a5484908a5215fbda1f0fc1ea5b1c5b233ff6f6",
-  "started_at_utc": "2026-11-02T12:13:57+00:00",
+  "git_commit": "354428c2fa998d48c13f5e85b0713dfcbc796abf",
+  "started_at_utc": "2026-11-02T14:11:07+00:00",
   "collisions": [],
   "pruned": [],
-  "wikipedia_refreshed": true,
+  "wikipedia_refreshed": false,
   "through_matchday": 3,
   "as_of": "2026-11-02",
   "played_matches": 54,
@@ -26,6 +26,7 @@
   "allow_stale": false,
   "domestic_last_result": "2026-11-01",
   "inputs_hash": "sha256:832ac9ad9cc3f4865b3bed76e09f75d7135ae72968c4fee7d8d7539a25be8e8d",
+  "anchor_matchday": 0,
   "simulate_returncode": 0,
   "verification_passed": true,
   "sources": {
@@ -61,9 +62,11 @@
     "v2+B",
     "uniform"
   ],
-  "evaluations_added": [],
-  "finished_at_utc": "2026-11-02T12:22:40+00:00",
-  "duration_seconds": 522.2,
+  "evaluations_added": [
+    "matchday_3_evaluation_v3.csv"
+  ],
+  "finished_at_utc": "2026-11-02T14:20:26+00:00",
+  "duration_seconds": 559.4,
   "artefacts": [
     "forecast_md3.csv",
     "next_matchday_4.csv",
@@ -71,7 +74,7 @@
     "knockout_paths_md3.csv",
     "ratings_md3.csv",
     "remaining_fixtures_md3.csv",
-    "matchday_3_evaluation.csv",
+    "matchday_3_evaluation_v3.csv",
     "information_set.csv",
     "model_tracking.csv"
   ]

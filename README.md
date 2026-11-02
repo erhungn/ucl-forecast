@@ -7,11 +7,14 @@ rules. Candidate improvements were evaluated by forward chaining over five
 seasons against a pre-declared primary test with a cluster bootstrap. Ten
 candidates were tried: six returned nulls, one was significantly worse than the
 baseline, and three were accepted - a pre-season squad-value covariate, then
-shot-based GAP ratings, which give the published model `model-v2`, and then a
-per-competition European goal scale (candidate C). Candidate C is accepted on
-its pre-declared European **scoreline** metric under the two-way cluster rule
-and is **not promoted**: the published forecast is still v2, and v3 is a
-separate decision with its own gates.
+shot-based GAP ratings, and then a per-competition European goal scale
+(candidate C), accepted on its pre-declared European **scoreline** metric under
+the two-way cluster rule. Candidate C was **promoted on 2026-11-02** with the
+matchday-3 update, so the published model is now `model-v3`. Matchday 3 and
+everything before it was published under v2 and the record stays v2's: those
+forecasts are in `live/2026-27/archive_v2/`, their scores in
+`matchday_k_evaluation.csv`, and v3's score for the same matches is filed
+beside them as `matchday_k_evaluation_v3.csv`.
 
 Cutoff: **2026-09-07**, the day before Matchday 1.
 
@@ -29,25 +32,26 @@ Outputs, for all 36 clubs and all 144 league-phase fixtures:
 - team level - P(top 8), P(play-off, 9-24), P(eliminated, 25-36), and
   P(reach R16 / QF / SF / final / champion).
 
-Headline numbers as published, **through matchday 2** - 36 of the 144
-league-phase matches played, 50,000 iterations at the 2026-10-19 as-of date
-(`live/2026-27/forecast_md2.csv`, model v2):
+Headline numbers as published, **through matchday 3** - 54 of the 144
+league-phase matches played, 50,000 iterations at the 2026-11-02 as-of date
+(`live/2026-27/forecast_md3.csv`, model v3):
 
 | club | P(top 8) | P(champion) | market |
 |---|---|---|---|
-| Arsenal | 0.871 | 0.198 | 0.109 |
-| Bayern Munich | 0.701 | 0.179 | 0.109 |
-| Barcelona | 0.761 | 0.150 | 0.102 |
-| Paris Saint-Germain | 0.720 | 0.093 | 0.127 |
-| Real Madrid | 0.812 | 0.090 | 0.096 |
-| Manchester City | 0.432 | 0.086 | 0.090 |
+| Real Madrid | 0.923 | 0.116 | 0.096 |
+| Arsenal | 0.903 | 0.226 | 0.109 |
+| Paris Saint-Germain | 0.888 | 0.121 | 0.127 |
+| Bayern Munich | 0.688 | 0.172 | 0.109 |
+| Barcelona | 0.618 | 0.114 | 0.102 |
+| Manchester City | 0.493 | 0.073 | 0.090 |
 
-Matchday 3 was played on 20-21 October and is not in this forecast; the next
-weekly update publishes through it. The frozen pre-tournament forecast, from the
-2026-09-07 information set and before a ball was kicked, is
-`results/model_v2/forecast_2026-27.csv` - Arsenal 0.786 / 0.220, Bayern Munich
-0.747 / 0.200, Barcelona 0.577 / 0.104 - and is what the archived candidate
-tests and the model-tracking arms are scored from.
+The frozen pre-tournament forecast, from the 2026-09-07 information set and
+before a ball was kicked, is `results/model_v3/forecast_2026-27.csv` - Arsenal
+0.799 / 0.230, Bayern Munich 0.760 / 0.204, Barcelona 0.587 / 0.107. v2's own
+frozen forecast stays at `results/model_v2/forecast_2026-27.csv` - Arsenal
+0.786 / 0.220, Bayern Munich 0.747 / 0.200, Barcelona 0.577 / 0.104 - because
+it is what v2 published, and it is what the archived candidate tests and the
+pre-promotion tracking arms were scored from.
 
 The market column is a de-vigged pre-season outright snapshot, used **only** as a
 diagnostic - it never enters any objective, and it does not move with the season,
@@ -163,20 +167,40 @@ is fitted by a Davidson model (MLE in Elo points, with a draw parameter) on all
 pre-cutoff European matches, and added to starting ratings. That is what makes
 "Bodø/Glimt vs Barcelona" meaningful.
 
-## Model v2
+## Model v3
 
 ```
 d       = (elo_home - elo_away) / 400
 d_value = log(value_home) - log(value_away)        # 0 unless both clubs are valued
 d_gap_m = Elo-residual GAP shot ratings, one per measure m
+l       = the competition level: domestic, ucl_main or other_european
 
 log(lambda_home) = a + h + b*d + b_value*d_value + sum_m b_m * d_gap_m
-log(lambda_away) = a     - b*d - b_value*d_value - sum_m b_m * d_gap_m
+                     + c_l + (0 if neutral else g_l)
+log(lambda_away) = a     - b*d - b_value*d_value - sum_m b_m * d_gap_m + c_l
 ```
+
+`c_l` is a **goal scale**: it is added to both log-rates, so it multiplies both
+by `exp(c_l)` and leaves the rating difference alone. `g_l` is extra home
+advantage on European matches, added to the home side only and switched off at
+a neutral venue exactly as `h` is - by construction, not by a caller
+remembering. Domestic is the baseline, so `c_domestic = g_domestic = 0`.
+
+At the 2026-09-07 cutoff, on 65,389 matches, log-likelihood -192,094.330:
 
 | a | h | b | b_value | sot | shots off | corners |
 |---|---|---|---|---|---|---|
-| 0.16951 | 0.23373 | 0.69818 | +0.04004 | **+0.02331** | -0.00342 | -0.00319 |
+| 0.16989 | 0.22654 | 0.69746 | +0.04005 | **+0.02308** | -0.00341 | -0.00301 |
+
+| c_ucl_main | c_other_european | g_ucl_main | g_other_european |
+|---|---|---|---|
+| **+0.10404** | -0.03477 | +0.00396 | +0.09134 |
+
+`c_ucl_main` of +0.10404 is a factor of **1.1096** on both UCL main-phase rates.
+Model v2 is the same form with the four level terms absent; its coefficients
+are `0.16951 / 0.23373 / 0.69818 / +0.04004 / +0.02331 / -0.00342 / -0.00319`,
+and configuring v3 with them dropped reproduces `results/model_v2/` bit for
+bit at 50,000 iterations, which is the gate promotion had to clear.
 
 The shot term is the part of a club's GAP rating that Elo does not explain:
 within each league the ratings are regressed on Elo and only the residual is
@@ -244,7 +268,7 @@ bit-identical to the original run, so that only the covariate could have moved.
 | 2' | squad market value, ~50% coverage (binding re-run) | weighted pooled | **-0.00099** | **[-0.00187, -0.00008]** | **accepted -> v1** |
 | A | GAP shot ratings, as the Elo residual | weighted pooled | **-0.00042** | **[-0.00076, -0.00008]** | **accepted -> v2** |
 | B | minutes-weighted squad value | weighted pooled | -0.00001 | [-0.00047, +0.00044] | **null** |
-| C | European goal scale + home advantage, per competition | European **scoreline**, two-way | **-0.00961** | **two-way [-0.01892, -0.00087]** | **accepted - not yet promoted** |
+| C | European goal scale + home advantage, per competition | European **scoreline**, two-way | **-0.00961** | **two-way [-0.01892, -0.00087]** | **accepted -> v3** |
 
 Negative is better. Each row is archived under `results/` with its folds, paired
 losses, decision JSON and a README - including the rejections. Candidates A, B
@@ -336,7 +360,7 @@ re-forecasts through it, scores what was played, scores every candidate model
 on the played matches, and publishes to `live/<season>/`, which is the only
 directory the app reads. Beside the forecast it publishes the position matrix,
 the knockout pairings, the current Elo and every remaining fixture's 1X2. The
-matchday-0 copies of those are seeded from `results/model_v2/`, because the
+matchday-0 copies of those are seeded from `results/model_v3/`, because the
 weekly run forecasts through the latest *complete* matchday and so can never
 produce a matchday-0 artefact again. It refuses rather
 than guesses - mid-round, on a skipped round, on a cache collision (unless
@@ -364,12 +388,16 @@ european/wikipedia             present                 2026-09-10   2026-09-10
 squad_value/transfermarkt      frozen (source paused)  2026-06-28   2026-07-06
 ```
 
-Both v1 and v2 are scored prospectively on this season's matches from the same
-frozen cutoff information set (`live/<season>/model_tracking.csv`, shown on the
-app's Played matches page) as **monitoring, not a gate**: the paired standard
-error between them is 0.004 after matchday 1 and will be roughly 0.0014 over
-all 144 league-phase matches, still about three times the effect the backtest
-resolved. This season cannot choose between them.
+v1, v2 and v3 are all scored prospectively on this season's matches from the
+same frozen cutoff information set (`live/<season>/model_tracking.csv`, shown on
+the app's Played matches page) as **monitoring, not a gate**: the paired
+standard error is 0.004 after matchday 1 and will be roughly 0.0014 over all 144
+league-phase matches, still about three times the effect the backtest resolved.
+This season cannot choose between them. Through matchday 3, over 54 matches, v3
+leads v2 by 0.0121 in log-loss with a standard error of 0.0043. That is the
+right sign and about the right size, but candidate C was motivated partly by
+**this season's** goal rates, so it is not independent evidence - it is the
+in-sample reading of the thing the term was built to fix.
 
 Results refresh weekly (UCL from the Wikipedia league-phase page; domestic
 through the Colab fetch). **Squad value cannot be refreshed** - its `used_to`
@@ -434,7 +462,7 @@ scripts/run_app.sh --lan      # also reachable from a phone on the same Wi-Fi
 Streamlit lives in its own `.venv-app` so `requirements.lock.txt` stays exactly
 the model's environment; `weekly_update.py` always runs the pipeline with
 `.venv/bin/python` whichever interpreter serves the UI. The app only reads
-`live/` and `results/model_v2/`, and a test asserts that running any page
+`live/` and `results/model_v3/`, and a test asserts that running any page
 changes no file under `live/`, `results/` or `outputs/`.
 
 Page switches re-read the published CSVs rather than caching them: the whole of
@@ -449,7 +477,7 @@ the hand-drawn cards cannot drift apart.
 
 The suite runs in both environments: `.venv` covers everything but the Altair
 and AppTest modules, which skip there and run under
-`.venv-app/bin/python -m pytest` - 757 tests in all (706 of them in `.venv`).
+`.venv-app/bin/python -m pytest` - 791 tests in all (740 of them in `.venv`).
 
 **`--lan` serves the app unauthenticated to every device on the network.** The
 pages give nothing away, but the update button starts a five-minute job
@@ -516,13 +544,18 @@ in `.streamlit/secrets.toml` (gitignored) and the button goes behind it; omit
    about a third of the draw gap; the rest is the independent-Poisson form, and
    the Dixon-Coles null that would have caught it was measured on the pooled
    sample, never on European matches alone. See `docs/METHODOLOGY.md` §3.
-   **Candidate C addresses this limitation and is accepted but not promoted**,
-   so every number published above still carries it. The fitted UCL main-phase
-   scale is about 1.10 rather than the 1.165 that would land goals on target,
-   and it moves the European draw rate only 0.2326 -> 0.2251 against 0.1943
-   observed, so even once promoted it closes the goals and over-2.5 gaps and
-   about a quarter of the draw gap. Promotion to a published v3 is a separate
-   decision with its own gates. See `results/candidate_euro_scale/`.
+   **Candidate C addresses this limitation and was promoted to v3 on
+   2026-11-02**, so the numbers published above carry a reduced version of it
+   rather than the full one. The fitted UCL main-phase scale is 1.110, not the
+   1.165 that would land goals on target, and it moves the European draw rate
+   only 0.2326 -> 0.2251 against 0.1943 observed. On the matchday-4 fixtures
+   the switch raises mean goals 2.810 -> 3.140 and over-2.5 0.531 -> 0.605,
+   and lowers P(draw) by 0.0169 in every one of the 18 matches - so the goals
+   and over-2.5 gaps are largely closed and roughly a quarter of the draw gap
+   is. **The rest of the draw excess is the independent-Poisson form and is
+   still there**, which is why this stays on the list. See
+   `results/candidate_euro_scale/` and the open lead on a European-specific
+   slope in `docs/METHODOLOGY.md` §3.
 
 ## Layout
 
@@ -541,13 +574,14 @@ scripts/             17 entry points: fetch, fit, simulate, backtest, tune_*, bu
                      check_*, export_club_inputs, weekly_update
 scripts/colab/       the three football-data fetch scripts, run outside this network
 app/                 Streamlit entry point and its nine views
-tests/               757 tests (706 in .venv, all of them in .venv-app)
+tests/               791 tests (740 in .venv, all of them in .venv-app)
 results/             one archived folder per experiment, accepted or rejected
 live/<season>/       what the weekly update publishes, and all the app reads
 data/raw/            hand-fetched caches with manifests (payloads gitignored)
 ```
 
-Tags: `elo-baseline-v0` (the Elo-only reference), `model-v1`, `model-v2` (current).
+Tags: `elo-baseline-v0` (the Elo-only reference), `model-v1`, `model-v2`,
+`model-v3` (current).
 
 ## How this was built
 

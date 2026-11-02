@@ -9,6 +9,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
+from ucl import config
 from ucl.data import fixtures as fx
 from ucl.data import league_results
 from ucl.models.poisson import PoissonModel
@@ -107,7 +108,10 @@ def test_a_forecast_carries_no_retroactive_column_unless_asked():
     after = pd.read_csv("outputs/t_retro_md1.csv")
     assert "retroactive" not in before.columns
     assert after.retroactive.all()
-    assert set(after.retroactive_model) == {"v2"}
+    # Pinned to the constant, not to a literal: this column holds whichever
+    # model the run used, which defaults to the published one, so a literal
+    # here fails on every promotion for no reason.
+    assert set(after.retroactive_model) == {config.PUBLISHED_MODEL}
     assert "marked retroactive" in marked.stdout
     # Nothing else moves: the same seed, the same iterations, the same numbers.
     pd.testing.assert_frame_equal(

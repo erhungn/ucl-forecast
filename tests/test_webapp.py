@@ -17,7 +17,20 @@ from ucl.webapp import (
     loaders, movement, opponents, paths, scoring, staleness,
 )
 
-ARCHIVE = paths.ARCHIVE_DIR
+# A fixed archive, deliberately NOT ``paths.ARCHIVE_DIR``.
+#
+# These are loader tests: they need a live/-shaped directory with two
+# matchdays and a scored matchday 1 in it, and they assert that the loaders
+# reproduce the numbers in whichever archive they read. Following
+# ``PUBLISHED_MODEL`` made that a promotion tripwire for no benefit - v3's
+# archive carries the matchday-0 seeding set that ``weekly_update.py`` step 4
+# needs and nothing else, so 20 tests errored in the fixture the moment the
+# constant moved. The archives have never had a uniform file set anyway:
+# model_v1 has no positions/knockout_paths/ratings/remaining_fixtures at all,
+# and the ``_md1`` files in v1 and v2 are development leftovers, not a
+# requirement. ``test_promotion.py`` asserts what the published archive must
+# actually contain.
+ARCHIVE = paths.archive_dir("v2")
 SEASON = "2026-27"
 
 
