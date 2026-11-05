@@ -556,6 +556,52 @@ in `.streamlit/secrets.toml` (gitignored) and the button goes behind it; omit
    still there**, which is why this stays on the list. See
    `results/candidate_euro_scale/` and the open lead on a European-specific
    slope in `docs/METHODOLOGY.md` §3.
+10. **Through 72 matches this season the gaps in (9) are wider than the
+   history that motivated the fix, and the 1X2 forecast is under-confident.**
+   An in-season observation, recorded here as monitoring. **Nothing in the
+   model was changed for it.** Over matchdays 1-4, scored from the frozen
+   2026-09-07 information set so that only the model differs:
+
+   | | observed | v2 | v3 | v3 closes |
+   |---|---|---|---|---|
+   | draw rate | 0.097 (7 of 72) | 0.226 | 0.210 | 12.1% of v2's gap |
+   | goals per match | 4.042 | 2.827 | 3.132 | 25.1% |
+   | over 2.5 | 0.750 (54 of 72) | 0.535 | 0.603 | 31.8% |
+   | home win rate | 0.556 (40 of 72) | 0.452 | 0.461 | 9.4% |
+
+   So v3 moves every one of them the right way, in about the ratio candidate C
+   predicted - most of the over-2.5 gap, a quarter of the goals gap, little of
+   the draw gap, because a symmetric scale disperses the Skellam difference
+   only weakly. But the season is running beyond even v3: goals per match is
+   **3.8 SE** above v3's mean rate (SE 0.239), 7 draws in 72 is binomial
+   p = 9.3e-03 against v3, and 54 over-2.5 in 72 is p = 6.5e-03. Landing goals
+   on 4.042 would take a **1.290** scale on top of v3, against the **1.110**
+   that was fitted. The home-win shortfall is the same sign as the backtest's,
+   and it is where nearly all of the surplus draw mass belongs: of v3's 0.113
+   of over-predicted draws, 0.094 is home wins and only 0.019 away wins.
+
+   The 1X2 calibration says the same thing from the other side. Binned over
+   all 216 published probabilities, the [0.20, 0.35) band - which is where
+   almost every `p_draw` sits - came in at 0.149 observed against 0.256
+   predicted, and both bands above 0.35 came in high. Split by outcome: draws
+   7 against 15.8 expected, home wins 40 against 32.6, away wins 25 against
+   23.6. The picks are the clearest symptom: **55 of 72 correct against 39.9
+   expected** (Monte Carlo P(>=55) = 0.00015). The model's *ordering* of the
+   fixtures is much better than its *confidence* in them, which is what an
+   excess draw mass does to a 1X2 triple.
+
+   Four reasons this is not evidence for a model change. It is 72 matches of
+   one season, and three results (Lens 1-9 Como, LASK 3-6 Liverpool, PSG 6-1
+   Slovan Bratislava) carry a visible share of the goal total. The three
+   outcomes of a match are mutually exclusive rather than independent trials,
+   so the per-outcome figures are indicative, not tests. It points the same way
+   candidate C was motivated by - and candidate C was motivated partly by this
+   season's rates - so it confirms a prior rather than testing one. And the
+   standing acceptance rule is a two-way clustered interval on the backtest,
+   which this is not. **Model development is closed**; the open lead on a
+   European-specific slope `b`, which would lower P(draw) and raise P(home) for
+   the stronger side at once, remains where it is in `docs/METHODOLOGY.md` §3,
+   post hoc and needing a holdout that played no part in generating it.
 
 ## Layout
 
