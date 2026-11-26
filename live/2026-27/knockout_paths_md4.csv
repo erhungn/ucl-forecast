@@ -1,0 +1,4937 @@
+round,club,opponent,count
+play_off,AEK Athens,Como,434
+play_off,AEK Athens,Real Betis,409
+play_off,AEK Athens,Borussia Dortmund,387
+play_off,AEK Athens,Inter,378
+play_off,AEK Athens,Club Brugge,377
+play_off,AEK Athens,Sporting CP,376
+play_off,AEK Athens,Aston Villa,328
+play_off,AEK Athens,Liverpool,321
+play_off,AEK Athens,Manchester City,294
+play_off,AEK Athens,Atletico Madrid,281
+play_off,AEK Athens,VfB Stuttgart,277
+play_off,AEK Athens,Barcelona,194
+play_off,AEK Athens,Porto,191
+play_off,AEK Athens,Manchester United,186
+play_off,AEK Athens,RB Leipzig,122
+play_off,AEK Athens,Villarreal,122
+play_off,AEK Athens,Bayern Munich,120
+play_off,AEK Athens,Fenerbahce,116
+play_off,AEK Athens,LASK,106
+play_off,AEK Athens,Bodo/Glimt,99
+play_off,AEK Athens,Roma,97
+play_off,AEK Athens,Galatasaray,91
+play_off,AEK Athens,Napoli,79
+play_off,AEK Athens,Viking,77
+play_off,AEK Athens,Shakhtar Donetsk,74
+play_off,AEK Athens,PSV Eindhoven,69
+play_off,AEK Athens,Arsenal,68
+play_off,AEK Athens,Paris Saint-Germain,34
+play_off,AEK Athens,Real Madrid,29
+play_off,AEK Athens,Feyenoord,18
+play_off,AEK Athens,Lens,9
+play_off,AEK Athens,Lille,4
+play_off,AEK Athens,Slovan Bratislava,2
+play_off,AEK Athens,Sabah,1
+play_off,Arsenal,RB Leipzig,283
+play_off,Arsenal,Galatasaray,281
+play_off,Arsenal,Porto,276
+play_off,Arsenal,LASK,268
+play_off,Arsenal,Manchester United,265
+play_off,Arsenal,Bodo/Glimt,253
+play_off,Arsenal,Villarreal,253
+play_off,Arsenal,Napoli,240
+play_off,Arsenal,Roma,238
+play_off,Arsenal,Viking,237
+play_off,Arsenal,Shakhtar Donetsk,232
+play_off,Arsenal,Fenerbahce,223
+play_off,Arsenal,PSV Eindhoven,204
+play_off,Arsenal,Atletico Madrid,194
+play_off,Arsenal,VfB Stuttgart,185
+play_off,Arsenal,Feyenoord,137
+play_off,Arsenal,Sporting CP,119
+play_off,Arsenal,Inter,113
+play_off,Arsenal,Lens,74
+play_off,Arsenal,AEK Athens,68
+play_off,Arsenal,Club Brugge,59
+play_off,Arsenal,Como,52
+play_off,Arsenal,Real Betis,49
+play_off,Arsenal,Sabah,44
+play_off,Arsenal,Lille,41
+play_off,Arsenal,Borussia Dortmund,37
+play_off,Arsenal,Aston Villa,31
+play_off,Arsenal,Liverpool,26
+play_off,Arsenal,Manchester City,17
+play_off,Arsenal,Barcelona,7
+play_off,Arsenal,Bayern Munich,7
+play_off,Arsenal,Slavia Praha,4
+play_off,Arsenal,Slovan Bratislava,3
+play_off,Arsenal,Paris Saint-Germain,2
+play_off,Aston Villa,Galatasaray,1531
+play_off,Aston Villa,Porto,1341
+play_off,Aston Villa,RB Leipzig,1284
+play_off,Aston Villa,Roma,1272
+play_off,Aston Villa,LASK,1249
+play_off,Aston Villa,Manchester United,1244
+play_off,Aston Villa,Villarreal,1220
+play_off,Aston Villa,Fenerbahce,1198
+play_off,Aston Villa,Bodo/Glimt,1180
+play_off,Aston Villa,Atletico Madrid,1125
+play_off,Aston Villa,VfB Stuttgart,1120
+play_off,Aston Villa,PSV Eindhoven,1076
+play_off,Aston Villa,Shakhtar Donetsk,1041
+play_off,Aston Villa,Viking,1031
+play_off,Aston Villa,Napoli,989
+play_off,Aston Villa,Real Betis,911
+play_off,Aston Villa,Sporting CP,793
+play_off,Aston Villa,Inter,663
+play_off,Aston Villa,Feyenoord,561
+play_off,Aston Villa,Club Brugge,533
+play_off,Aston Villa,Como,447
+play_off,Aston Villa,Borussia Dortmund,439
+play_off,Aston Villa,AEK Athens,328
+play_off,Aston Villa,Liverpool,296
+play_off,Aston Villa,Lens,276
+play_off,Aston Villa,Manchester City,196
+play_off,Aston Villa,Lille,193
+play_off,Aston Villa,Sabah,119
+play_off,Aston Villa,Barcelona,91
+play_off,Aston Villa,Bayern Munich,53
+play_off,Aston Villa,Arsenal,31
+play_off,Aston Villa,Slavia Praha,22
+play_off,Aston Villa,Slovan Bratislava,18
+play_off,Aston Villa,Real Madrid,12
+play_off,Aston Villa,Paris Saint-Germain,7
+play_off,Atletico Madrid,Real Betis,2174
+play_off,Atletico Madrid,VfB Stuttgart,2146
+play_off,Atletico Madrid,Galatasaray,2034
+play_off,Atletico Madrid,Sporting CP,1988
+play_off,Atletico Madrid,Roma,1953
+play_off,Atletico Madrid,Porto,1949
+play_off,Atletico Madrid,Manchester United,1888
+play_off,Atletico Madrid,Inter,1866
+play_off,Atletico Madrid,Borussia Dortmund,1784
+play_off,Atletico Madrid,RB Leipzig,1634
+play_off,Atletico Madrid,Como,1607
+play_off,Atletico Madrid,Villarreal,1496
+play_off,Atletico Madrid,Bodo/Glimt,1495
+play_off,Atletico Madrid,Fenerbahce,1472
+play_off,Atletico Madrid,LASK,1460
+play_off,Atletico Madrid,Club Brugge,1438
+play_off,Atletico Madrid,PSV Eindhoven,1271
+play_off,Atletico Madrid,Viking,1239
+play_off,Atletico Madrid,Shakhtar Donetsk,1230
+play_off,Atletico Madrid,Liverpool,1201
+play_off,Atletico Madrid,Aston Villa,1125
+play_off,Atletico Madrid,Napoli,1103
+play_off,Atletico Madrid,Manchester City,958
+play_off,Atletico Madrid,Feyenoord,545
+play_off,Atletico Madrid,Barcelona,472
+play_off,Atletico Madrid,Bayern Munich,328
+play_off,Atletico Madrid,AEK Athens,281
+play_off,Atletico Madrid,Lens,235
+play_off,Atletico Madrid,Lille,196
+play_off,Atletico Madrid,Arsenal,194
+play_off,Atletico Madrid,Paris Saint-Germain,101
+play_off,Atletico Madrid,Sabah,85
+play_off,Atletico Madrid,Real Madrid,83
+play_off,Atletico Madrid,Slavia Praha,16
+play_off,Atletico Madrid,Slovan Bratislava,12
+play_off,Barcelona,Porto,676
+play_off,Barcelona,Galatasaray,656
+play_off,Barcelona,Bodo/Glimt,628
+play_off,Barcelona,LASK,615
+play_off,Barcelona,Villarreal,611
+play_off,Barcelona,Manchester United,607
+play_off,Barcelona,Roma,600
+play_off,Barcelona,RB Leipzig,584
+play_off,Barcelona,Fenerbahce,540
+play_off,Barcelona,PSV Eindhoven,533
+play_off,Barcelona,Viking,530
+play_off,Barcelona,Shakhtar Donetsk,521
+play_off,Barcelona,VfB Stuttgart,520
+play_off,Barcelona,Napoli,512
+play_off,Barcelona,Atletico Madrid,472
+play_off,Barcelona,Feyenoord,333
+play_off,Barcelona,Inter,272
+play_off,Barcelona,Real Betis,264
+play_off,Barcelona,Borussia Dortmund,226
+play_off,Barcelona,AEK Athens,194
+play_off,Barcelona,Sporting CP,190
+play_off,Barcelona,Lens,176
+play_off,Barcelona,Club Brugge,171
+play_off,Barcelona,Lille,110
+play_off,Barcelona,Liverpool,98
+play_off,Barcelona,Sabah,94
+play_off,Barcelona,Aston Villa,91
+play_off,Barcelona,Como,77
+play_off,Barcelona,Manchester City,33
+play_off,Barcelona,Slavia Praha,13
+play_off,Barcelona,Bayern Munich,11
+play_off,Barcelona,Arsenal,7
+play_off,Barcelona,Slovan Bratislava,6
+play_off,Barcelona,Paris Saint-Germain,3
+play_off,Bayern Munich,LASK,469
+play_off,Bayern Munich,Galatasaray,448
+play_off,Bayern Munich,Bodo/Glimt,438
+play_off,Bayern Munich,Porto,437
+play_off,Bayern Munich,Villarreal,414
+play_off,Bayern Munich,Fenerbahce,413
+play_off,Bayern Munich,RB Leipzig,411
+play_off,Bayern Munich,Napoli,385
+play_off,Bayern Munich,PSV Eindhoven,385
+play_off,Bayern Munich,Manchester United,382
+play_off,Bayern Munich,Viking,373
+play_off,Bayern Munich,Roma,361
+play_off,Bayern Munich,VfB Stuttgart,361
+play_off,Bayern Munich,Shakhtar Donetsk,359
+play_off,Bayern Munich,Atletico Madrid,328
+play_off,Bayern Munich,Sporting CP,218
+play_off,Bayern Munich,Feyenoord,213
+play_off,Bayern Munich,Inter,168
+play_off,Bayern Munich,Real Betis,130
+play_off,Bayern Munich,Borussia Dortmund,122
+play_off,Bayern Munich,AEK Athens,120
+play_off,Bayern Munich,Lille,114
+play_off,Bayern Munich,Club Brugge,107
+play_off,Bayern Munich,Lens,102
+play_off,Bayern Munich,Como,89
+play_off,Bayern Munich,Sabah,61
+play_off,Bayern Munich,Liverpool,58
+play_off,Bayern Munich,Aston Villa,53
+play_off,Bayern Munich,Manchester City,40
+play_off,Bayern Munich,Slavia Praha,24
+play_off,Bayern Munich,Barcelona,11
+play_off,Bayern Munich,Arsenal,7
+play_off,Bayern Munich,Slovan Bratislava,5
+play_off,Bodo/Glimt,Real Betis,1829
+play_off,Bodo/Glimt,Inter,1678
+play_off,Bodo/Glimt,Borussia Dortmund,1669
+play_off,Bodo/Glimt,Sporting CP,1563
+play_off,Bodo/Glimt,Atletico Madrid,1495
+play_off,Bodo/Glimt,Club Brugge,1479
+play_off,Bodo/Glimt,VfB Stuttgart,1457
+play_off,Bodo/Glimt,Como,1423
+play_off,Bodo/Glimt,Roma,1230
+play_off,Bodo/Glimt,Liverpool,1193
+play_off,Bodo/Glimt,Aston Villa,1180
+play_off,Bodo/Glimt,Manchester United,1180
+play_off,Bodo/Glimt,Galatasaray,1138
+play_off,Bodo/Glimt,Manchester City,1048
+play_off,Bodo/Glimt,Porto,976
+play_off,Bodo/Glimt,RB Leipzig,940
+play_off,Bodo/Glimt,Fenerbahce,780
+play_off,Bodo/Glimt,Villarreal,756
+play_off,Bodo/Glimt,Viking,641
+play_off,Bodo/Glimt,Barcelona,628
+play_off,Bodo/Glimt,PSV Eindhoven,622
+play_off,Bodo/Glimt,Shakhtar Donetsk,589
+play_off,Bodo/Glimt,LASK,533
+play_off,Bodo/Glimt,Napoli,486
+play_off,Bodo/Glimt,Bayern Munich,438
+play_off,Bodo/Glimt,Arsenal,253
+play_off,Bodo/Glimt,Feyenoord,207
+play_off,Bodo/Glimt,Paris Saint-Germain,123
+play_off,Bodo/Glimt,AEK Athens,99
+play_off,Bodo/Glimt,Real Madrid,98
+play_off,Bodo/Glimt,Lille,56
+play_off,Bodo/Glimt,Lens,37
+play_off,Bodo/Glimt,Sabah,16
+play_off,Bodo/Glimt,Slavia Praha,2
+play_off,Bodo/Glimt,Slovan Bratislava,2
+play_off,Borussia Dortmund,Galatasaray,2117
+play_off,Borussia Dortmund,Porto,2044
+play_off,Borussia Dortmund,Roma,1979
+play_off,Borussia Dortmund,Manchester United,1974
+play_off,Borussia Dortmund,VfB Stuttgart,1967
+play_off,Borussia Dortmund,RB Leipzig,1838
+play_off,Borussia Dortmund,Villarreal,1800
+play_off,Borussia Dortmund,Atletico Madrid,1784
+play_off,Borussia Dortmund,LASK,1676
+play_off,Borussia Dortmund,Bodo/Glimt,1669
+play_off,Borussia Dortmund,Fenerbahce,1545
+play_off,Borussia Dortmund,PSV Eindhoven,1545
+play_off,Borussia Dortmund,Real Betis,1537
+play_off,Borussia Dortmund,Shakhtar Donetsk,1474
+play_off,Borussia Dortmund,Napoli,1455
+play_off,Borussia Dortmund,Viking,1453
+play_off,Borussia Dortmund,Sporting CP,1437
+play_off,Borussia Dortmund,Inter,1135
+play_off,Borussia Dortmund,Como,914
+play_off,Borussia Dortmund,Club Brugge,913
+play_off,Borussia Dortmund,Feyenoord,660
+play_off,Borussia Dortmund,Liverpool,613
+play_off,Borussia Dortmund,Manchester City,474
+play_off,Borussia Dortmund,Aston Villa,439
+play_off,Borussia Dortmund,AEK Athens,387
+play_off,Borussia Dortmund,Lens,341
+play_off,Borussia Dortmund,Lille,249
+play_off,Borussia Dortmund,Barcelona,226
+play_off,Borussia Dortmund,Sabah,128
+play_off,Borussia Dortmund,Bayern Munich,122
+play_off,Borussia Dortmund,Arsenal,37
+play_off,Borussia Dortmund,Real Madrid,30
+play_off,Borussia Dortmund,Paris Saint-Germain,27
+play_off,Borussia Dortmund,Slavia Praha,27
+play_off,Borussia Dortmund,Slovan Bratislava,19
+play_off,Club Brugge,Galatasaray,1685
+play_off,Club Brugge,Manchester United,1650
+play_off,Club Brugge,Porto,1640
+play_off,Club Brugge,Roma,1528
+play_off,Club Brugge,RB Leipzig,1515
+play_off,Club Brugge,VfB Stuttgart,1508
+play_off,Club Brugge,Bodo/Glimt,1479
+play_off,Club Brugge,Atletico Madrid,1438
+play_off,Club Brugge,LASK,1384
+play_off,Club Brugge,Villarreal,1376
+play_off,Club Brugge,Napoli,1291
+play_off,Club Brugge,Fenerbahce,1288
+play_off,Club Brugge,PSV Eindhoven,1248
+play_off,Club Brugge,Viking,1244
+play_off,Club Brugge,Real Betis,1230
+play_off,Club Brugge,Shakhtar Donetsk,1216
+play_off,Club Brugge,Sporting CP,1120
+play_off,Club Brugge,Inter,1076
+play_off,Club Brugge,Borussia Dortmund,913
+play_off,Club Brugge,Como,704
+play_off,Club Brugge,Feyenoord,639
+play_off,Club Brugge,Aston Villa,533
+play_off,Club Brugge,AEK Athens,377
+play_off,Club Brugge,Manchester City,371
+play_off,Club Brugge,Liverpool,338
+play_off,Club Brugge,Lens,288
+play_off,Club Brugge,Lille,217
+play_off,Club Brugge,Barcelona,171
+play_off,Club Brugge,Sabah,123
+play_off,Club Brugge,Bayern Munich,107
+play_off,Club Brugge,Arsenal,59
+play_off,Club Brugge,Real Madrid,32
+play_off,Club Brugge,Slavia Praha,23
+play_off,Club Brugge,Paris Saint-Germain,22
+play_off,Club Brugge,Slovan Bratislava,14
+play_off,Como,Porto,1807
+play_off,Como,Galatasaray,1792
+play_off,Como,Manchester United,1707
+play_off,Como,RB Leipzig,1686
+play_off,Como,VfB Stuttgart,1661
+play_off,Como,Roma,1647
+play_off,Como,Villarreal,1613
+play_off,Como,Atletico Madrid,1607
+play_off,Como,LASK,1528
+play_off,Como,PSV Eindhoven,1453
+play_off,Como,Bodo/Glimt,1423
+play_off,Como,Fenerbahce,1415
+play_off,Como,Shakhtar Donetsk,1391
+play_off,Como,Viking,1348
+play_off,Como,Napoli,1277
+play_off,Como,Sporting CP,1166
+play_off,Como,Inter,1080
+play_off,Como,Real Betis,1011
+play_off,Como,Borussia Dortmund,914
+play_off,Como,Club Brugge,704
+play_off,Como,Feyenoord,669
+play_off,Como,Liverpool,512
+play_off,Como,Aston Villa,447
+play_off,Como,AEK Athens,434
+play_off,Como,Lens,323
+play_off,Como,Manchester City,320
+play_off,Como,Lille,255
+play_off,Como,Sabah,123
+play_off,Como,Bayern Munich,89
+play_off,Como,Barcelona,77
+play_off,Como,Arsenal,52
+play_off,Como,Slavia Praha,31
+play_off,Como,Real Madrid,21
+play_off,Como,Slovan Bratislava,18
+play_off,Como,Paris Saint-Germain,4
+play_off,Fenerbahce,Real Betis,1673
+play_off,Fenerbahce,Inter,1635
+play_off,Fenerbahce,Sporting CP,1608
+play_off,Fenerbahce,Borussia Dortmund,1545
+play_off,Fenerbahce,Atletico Madrid,1472
+play_off,Fenerbahce,Como,1415
+play_off,Fenerbahce,VfB Stuttgart,1398
+play_off,Fenerbahce,Club Brugge,1288
+play_off,Fenerbahce,Roma,1262
+play_off,Fenerbahce,Manchester United,1238
+play_off,Fenerbahce,Galatasaray,1213
+play_off,Fenerbahce,Aston Villa,1198
+play_off,Fenerbahce,Liverpool,1167
+play_off,Fenerbahce,Porto,1118
+play_off,Fenerbahce,RB Leipzig,913
+play_off,Fenerbahce,Manchester City,906
+play_off,Fenerbahce,Bodo/Glimt,780
+play_off,Fenerbahce,Viking,707
+play_off,Fenerbahce,PSV Eindhoven,679
+play_off,Fenerbahce,Villarreal,586
+play_off,Fenerbahce,Barcelona,540
+play_off,Fenerbahce,LASK,537
+play_off,Fenerbahce,Napoli,529
+play_off,Fenerbahce,Bayern Munich,413
+play_off,Fenerbahce,Shakhtar Donetsk,393
+play_off,Fenerbahce,Feyenoord,251
+play_off,Fenerbahce,Arsenal,223
+play_off,Fenerbahce,Paris Saint-Germain,128
+play_off,Fenerbahce,AEK Athens,116
+play_off,Fenerbahce,Real Madrid,104
+play_off,Fenerbahce,Lens,94
+play_off,Fenerbahce,Lille,60
+play_off,Fenerbahce,Sabah,29
+play_off,Fenerbahce,Slavia Praha,7
+play_off,Fenerbahce,Slovan Bratislava,2
+play_off,Feyenoord,Real Betis,733
+play_off,Feyenoord,Inter,715
+play_off,Feyenoord,Como,669
+play_off,Feyenoord,Borussia Dortmund,660
+play_off,Feyenoord,Club Brugge,639
+play_off,Feyenoord,Sporting CP,621
+play_off,Feyenoord,Aston Villa,561
+play_off,Feyenoord,Atletico Madrid,545
+play_off,Feyenoord,VfB Stuttgart,539
+play_off,Feyenoord,Liverpool,531
+play_off,Feyenoord,Manchester City,483
+play_off,Feyenoord,Manchester United,405
+play_off,Feyenoord,Roma,376
+play_off,Feyenoord,Barcelona,333
+play_off,Feyenoord,Galatasaray,254
+play_off,Feyenoord,Fenerbahce,251
+play_off,Feyenoord,Villarreal,229
+play_off,Feyenoord,LASK,215
+play_off,Feyenoord,Bayern Munich,213
+play_off,Feyenoord,Bodo/Glimt,207
+play_off,Feyenoord,PSV Eindhoven,183
+play_off,Feyenoord,Porto,181
+play_off,Feyenoord,Shakhtar Donetsk,140
+play_off,Feyenoord,Napoli,138
+play_off,Feyenoord,Arsenal,137
+play_off,Feyenoord,RB Leipzig,106
+play_off,Feyenoord,Viking,102
+play_off,Feyenoord,Paris Saint-Germain,60
+play_off,Feyenoord,Real Madrid,44
+play_off,Feyenoord,Lens,23
+play_off,Feyenoord,AEK Athens,18
+play_off,Feyenoord,Lille,13
+play_off,Feyenoord,Sabah,5
+play_off,Galatasaray,Real Betis,2358
+play_off,Galatasaray,Borussia Dortmund,2117
+play_off,Galatasaray,Inter,2061
+play_off,Galatasaray,VfB Stuttgart,2041
+play_off,Galatasaray,Sporting CP,2040
+play_off,Galatasaray,Atletico Madrid,2034
+play_off,Galatasaray,Como,1792
+play_off,Galatasaray,Roma,1768
+play_off,Galatasaray,Manchester United,1764
+play_off,Galatasaray,Club Brugge,1685
+play_off,Galatasaray,Porto,1641
+play_off,Galatasaray,Aston Villa,1531
+play_off,Galatasaray,RB Leipzig,1461
+play_off,Galatasaray,Liverpool,1391
+play_off,Galatasaray,Villarreal,1269
+play_off,Galatasaray,Fenerbahce,1213
+play_off,Galatasaray,LASK,1198
+play_off,Galatasaray,Manchester City,1196
+play_off,Galatasaray,Bodo/Glimt,1138
+play_off,Galatasaray,Viking,1073
+play_off,Galatasaray,PSV Eindhoven,1021
+play_off,Galatasaray,Shakhtar Donetsk,997
+play_off,Galatasaray,Napoli,791
+play_off,Galatasaray,Barcelona,656
+play_off,Galatasaray,Bayern Munich,448
+play_off,Galatasaray,Arsenal,281
+play_off,Galatasaray,Feyenoord,254
+play_off,Galatasaray,Lens,157
+play_off,Galatasaray,Real Madrid,135
+play_off,Galatasaray,Paris Saint-Germain,113
+play_off,Galatasaray,Lille,94
+play_off,Galatasaray,AEK Athens,91
+play_off,Galatasaray,Sabah,55
+play_off,Galatasaray,Slavia Praha,14
+play_off,Galatasaray,Slovan Bratislava,4
+play_off,Inter,VfB Stuttgart,2073
+play_off,Inter,Galatasaray,2061
+play_off,Inter,Porto,2022
+play_off,Inter,Manchester United,1956
+play_off,Inter,Roma,1905
+play_off,Inter,Atletico Madrid,1866
+play_off,Inter,Villarreal,1819
+play_off,Inter,RB Leipzig,1770
+play_off,Inter,LASK,1765
+play_off,Inter,Bodo/Glimt,1678
+play_off,Inter,Fenerbahce,1635
+play_off,Inter,Real Betis,1567
+play_off,Inter,Sporting CP,1525
+play_off,Inter,Viking,1520
+play_off,Inter,Shakhtar Donetsk,1453
+play_off,Inter,PSV Eindhoven,1446
+play_off,Inter,Napoli,1338
+play_off,Inter,Borussia Dortmund,1135
+play_off,Inter,Como,1080
+play_off,Inter,Club Brugge,1076
+play_off,Inter,Feyenoord,715
+play_off,Inter,Aston Villa,663
+play_off,Inter,Manchester City,528
+play_off,Inter,Liverpool,521
+play_off,Inter,AEK Athens,378
+play_off,Inter,Lens,335
+play_off,Inter,Barcelona,272
+play_off,Inter,Lille,257
+play_off,Inter,Bayern Munich,168
+play_off,Inter,Sabah,162
+play_off,Inter,Arsenal,113
+play_off,Inter,Paris Saint-Germain,43
+play_off,Inter,Real Madrid,35
+play_off,Inter,Slavia Praha,25
+play_off,Inter,Slovan Bratislava,11
+play_off,LASK,Real Betis,1878
+play_off,LASK,Inter,1765
+play_off,LASK,Borussia Dortmund,1676
+play_off,LASK,Sporting CP,1659
+play_off,LASK,Como,1528
+play_off,LASK,VfB Stuttgart,1510
+play_off,LASK,Atletico Madrid,1460
+play_off,LASK,Club Brugge,1384
+play_off,LASK,Liverpool,1271
+play_off,LASK,Aston Villa,1249
+play_off,LASK,Galatasaray,1198
+play_off,LASK,Manchester City,1186
+play_off,LASK,Manchester United,1147
+play_off,LASK,Roma,1124
+play_off,LASK,Porto,838
+play_off,LASK,RB Leipzig,809
+play_off,LASK,Villarreal,730
+play_off,LASK,PSV Eindhoven,627
+play_off,LASK,Barcelona,615
+play_off,LASK,Viking,564
+play_off,LASK,Fenerbahce,537
+play_off,LASK,Bodo/Glimt,533
+play_off,LASK,Shakhtar Donetsk,505
+play_off,LASK,Bayern Munich,469
+play_off,LASK,Napoli,424
+play_off,LASK,Arsenal,268
+play_off,LASK,Feyenoord,215
+play_off,LASK,Paris Saint-Germain,130
+play_off,LASK,Real Madrid,110
+play_off,LASK,AEK Athens,106
+play_off,LASK,Lens,88
+play_off,LASK,Lille,53
+play_off,LASK,Sabah,22
+play_off,LASK,Slavia Praha,5
+play_off,LASK,Slovan Bratislava,2
+play_off,Lens,Real Betis,360
+play_off,Lens,Sporting CP,353
+play_off,Lens,Borussia Dortmund,341
+play_off,Lens,Inter,335
+play_off,Lens,Como,323
+play_off,Lens,Liverpool,319
+play_off,Lens,Manchester City,297
+play_off,Lens,Club Brugge,288
+play_off,Lens,Aston Villa,276
+play_off,Lens,Atletico Madrid,235
+play_off,Lens,VfB Stuttgart,217
+play_off,Lens,Barcelona,176
+play_off,Lens,Manchester United,174
+play_off,Lens,Galatasaray,157
+play_off,Lens,Roma,150
+play_off,Lens,Porto,131
+play_off,Lens,Bayern Munich,102
+play_off,Lens,Fenerbahce,94
+play_off,Lens,Villarreal,93
+play_off,Lens,LASK,88
+play_off,Lens,Arsenal,74
+play_off,Lens,PSV Eindhoven,72
+play_off,Lens,Viking,66
+play_off,Lens,Shakhtar Donetsk,50
+play_off,Lens,RB Leipzig,49
+play_off,Lens,Napoli,42
+play_off,Lens,Bodo/Glimt,37
+play_off,Lens,Paris Saint-Germain,32
+play_off,Lens,Feyenoord,23
+play_off,Lens,Real Madrid,18
+play_off,Lens,AEK Athens,9
+play_off,Lens,Lille,3
+play_off,Lens,Sabah,2
+play_off,Lens,Slavia Praha,1
+play_off,Lille,Inter,257
+play_off,Lille,Como,255
+play_off,Lille,Borussia Dortmund,249
+play_off,Lille,Real Betis,247
+play_off,Lille,Sporting CP,234
+play_off,Lille,Club Brugge,217
+play_off,Lille,Liverpool,200
+play_off,Lille,Atletico Madrid,196
+play_off,Lille,Aston Villa,193
+play_off,Lille,Manchester City,157
+play_off,Lille,Manchester United,121
+play_off,Lille,Bayern Munich,114
+play_off,Lille,Barcelona,110
+play_off,Lille,Porto,110
+play_off,Lille,VfB Stuttgart,109
+play_off,Lille,Galatasaray,94
+play_off,Lille,RB Leipzig,72
+play_off,Lille,Fenerbahce,60
+play_off,Lille,PSV Eindhoven,58
+play_off,Lille,Bodo/Glimt,56
+play_off,Lille,Roma,56
+play_off,Lille,Viking,55
+play_off,Lille,Villarreal,55
+play_off,Lille,LASK,53
+play_off,Lille,Shakhtar Donetsk,44
+play_off,Lille,Arsenal,41
+play_off,Lille,Napoli,31
+play_off,Lille,Paris Saint-Germain,20
+play_off,Lille,Feyenoord,13
+play_off,Lille,Real Madrid,12
+play_off,Lille,AEK Athens,4
+play_off,Lille,Lens,3
+play_off,Lille,Sabah,1
+play_off,Liverpool,Porto,1524
+play_off,Liverpool,Galatasaray,1391
+play_off,Liverpool,RB Leipzig,1371
+play_off,Liverpool,Manchester United,1360
+play_off,Liverpool,Roma,1308
+play_off,Liverpool,LASK,1271
+play_off,Liverpool,Villarreal,1259
+play_off,Liverpool,VfB Stuttgart,1256
+play_off,Liverpool,Atletico Madrid,1201
+play_off,Liverpool,Bodo/Glimt,1193
+play_off,Liverpool,Fenerbahce,1167
+play_off,Liverpool,Shakhtar Donetsk,1128
+play_off,Liverpool,Viking,1107
+play_off,Liverpool,PSV Eindhoven,1106
+play_off,Liverpool,Napoli,1046
+play_off,Liverpool,Real Betis,860
+play_off,Liverpool,Sporting CP,852
+play_off,Liverpool,Borussia Dortmund,613
+play_off,Liverpool,Feyenoord,531
+play_off,Liverpool,Inter,521
+play_off,Liverpool,Como,512
+play_off,Liverpool,Club Brugge,338
+play_off,Liverpool,AEK Athens,321
+play_off,Liverpool,Lens,319
+play_off,Liverpool,Aston Villa,296
+play_off,Liverpool,Manchester City,213
+play_off,Liverpool,Lille,200
+play_off,Liverpool,Sabah,137
+play_off,Liverpool,Barcelona,98
+play_off,Liverpool,Bayern Munich,58
+play_off,Liverpool,Arsenal,26
+play_off,Liverpool,Slavia Praha,18
+play_off,Liverpool,Slovan Bratislava,16
+play_off,Liverpool,Paris Saint-Germain,15
+play_off,Liverpool,Real Madrid,12
+play_off,Manchester City,Galatasaray,1196
+play_off,Manchester City,LASK,1186
+play_off,Manchester City,Manchester United,1134
+play_off,Manchester City,Porto,1127
+play_off,Manchester City,Napoli,1064
+play_off,Manchester City,RB Leipzig,1052
+play_off,Manchester City,Bodo/Glimt,1048
+play_off,Manchester City,Villarreal,1043
+play_off,Manchester City,Roma,1039
+play_off,Manchester City,Atletico Madrid,958
+play_off,Manchester City,VfB Stuttgart,957
+play_off,Manchester City,Viking,950
+play_off,Manchester City,Shakhtar Donetsk,915
+play_off,Manchester City,Fenerbahce,906
+play_off,Manchester City,PSV Eindhoven,894
+play_off,Manchester City,Real Betis,654
+play_off,Manchester City,Inter,528
+play_off,Manchester City,Feyenoord,483
+play_off,Manchester City,Borussia Dortmund,474
+play_off,Manchester City,Sporting CP,436
+play_off,Manchester City,Club Brugge,371
+play_off,Manchester City,Como,320
+play_off,Manchester City,Lens,297
+play_off,Manchester City,AEK Athens,294
+play_off,Manchester City,Liverpool,213
+play_off,Manchester City,Aston Villa,196
+play_off,Manchester City,Lille,157
+play_off,Manchester City,Sabah,135
+play_off,Manchester City,Bayern Munich,40
+play_off,Manchester City,Barcelona,33
+play_off,Manchester City,Slavia Praha,18
+play_off,Manchester City,Arsenal,17
+play_off,Manchester City,Slovan Bratislava,13
+play_off,Manchester City,Paris Saint-Germain,12
+play_off,Manchester City,Real Madrid,8
+play_off,Manchester United,Real Betis,2286
+play_off,Manchester United,Sporting CP,2282
+play_off,Manchester United,VfB Stuttgart,2016
+play_off,Manchester United,Borussia Dortmund,1974
+play_off,Manchester United,Inter,1956
+play_off,Manchester United,Atletico Madrid,1888
+play_off,Manchester United,Galatasaray,1764
+play_off,Manchester United,Como,1707
+play_off,Manchester United,Roma,1661
+play_off,Manchester United,Club Brugge,1650
+play_off,Manchester United,Porto,1601
+play_off,Manchester United,Liverpool,1360
+play_off,Manchester United,RB Leipzig,1267
+play_off,Manchester United,Aston Villa,1244
+play_off,Manchester United,Fenerbahce,1238
+play_off,Manchester United,Bodo/Glimt,1180
+play_off,Manchester United,LASK,1147
+play_off,Manchester United,Manchester City,1134
+play_off,Manchester United,Villarreal,1124
+play_off,Manchester United,PSV Eindhoven,1054
+play_off,Manchester United,Viking,1017
+play_off,Manchester United,Shakhtar Donetsk,944
+play_off,Manchester United,Napoli,767
+play_off,Manchester United,Barcelona,607
+play_off,Manchester United,Feyenoord,405
+play_off,Manchester United,Bayern Munich,382
+play_off,Manchester United,Arsenal,265
+play_off,Manchester United,AEK Athens,186
+play_off,Manchester United,Lens,174
+play_off,Manchester United,Paris Saint-Germain,142
+play_off,Manchester United,Real Madrid,122
+play_off,Manchester United,Lille,121
+play_off,Manchester United,Sabah,58
+play_off,Manchester United,Slavia Praha,13
+play_off,Manchester United,Slovan Bratislava,5
+play_off,Napoli,Real Betis,1476
+play_off,Napoli,Borussia Dortmund,1455
+play_off,Napoli,Inter,1338
+play_off,Napoli,Club Brugge,1291
+play_off,Napoli,Como,1277
+play_off,Napoli,Sporting CP,1262
+play_off,Napoli,Atletico Madrid,1103
+play_off,Napoli,VfB Stuttgart,1086
+play_off,Napoli,Manchester City,1064
+play_off,Napoli,Liverpool,1046
+play_off,Napoli,Aston Villa,989
+play_off,Napoli,Roma,858
+play_off,Napoli,Galatasaray,791
+play_off,Napoli,Manchester United,767
+play_off,Napoli,Porto,743
+play_off,Napoli,RB Leipzig,581
+play_off,Napoli,Fenerbahce,529
+play_off,Napoli,Barcelona,512
+play_off,Napoli,Villarreal,508
+play_off,Napoli,Bodo/Glimt,486
+play_off,Napoli,PSV Eindhoven,471
+play_off,Napoli,LASK,424
+play_off,Napoli,Bayern Munich,385
+play_off,Napoli,Shakhtar Donetsk,346
+play_off,Napoli,Viking,251
+play_off,Napoli,Arsenal,240
+play_off,Napoli,Feyenoord,138
+play_off,Napoli,Paris Saint-Germain,137
+play_off,Napoli,Real Madrid,94
+play_off,Napoli,AEK Athens,79
+play_off,Napoli,Lens,42
+play_off,Napoli,Lille,31
+play_off,Napoli,Sabah,2
+play_off,Napoli,Slovan Bratislava,2
+play_off,Napoli,Slavia Praha,1
+play_off,PSV Eindhoven,Real Betis,1598
+play_off,PSV Eindhoven,Borussia Dortmund,1545
+play_off,PSV Eindhoven,Sporting CP,1462
+play_off,PSV Eindhoven,Como,1453
+play_off,PSV Eindhoven,Inter,1446
+play_off,PSV Eindhoven,VfB Stuttgart,1328
+play_off,PSV Eindhoven,Atletico Madrid,1271
+play_off,PSV Eindhoven,Club Brugge,1248
+play_off,PSV Eindhoven,Liverpool,1106
+play_off,PSV Eindhoven,Aston Villa,1076
+play_off,PSV Eindhoven,Roma,1075
+play_off,PSV Eindhoven,Manchester United,1054
+play_off,PSV Eindhoven,Galatasaray,1021
+play_off,PSV Eindhoven,Porto,930
+play_off,PSV Eindhoven,Manchester City,894
+play_off,PSV Eindhoven,RB Leipzig,749
+play_off,PSV Eindhoven,Fenerbahce,679
+play_off,PSV Eindhoven,LASK,627
+play_off,PSV Eindhoven,Bodo/Glimt,622
+play_off,PSV Eindhoven,Villarreal,620
+play_off,PSV Eindhoven,Barcelona,533
+play_off,PSV Eindhoven,Shakhtar Donetsk,483
+play_off,PSV Eindhoven,Napoli,471
+play_off,PSV Eindhoven,Viking,398
+play_off,PSV Eindhoven,Bayern Munich,385
+play_off,PSV Eindhoven,Arsenal,204
+play_off,PSV Eindhoven,Feyenoord,183
+play_off,PSV Eindhoven,Real Madrid,108
+play_off,PSV Eindhoven,Paris Saint-Germain,105
+play_off,PSV Eindhoven,Lens,72
+play_off,PSV Eindhoven,AEK Athens,69
+play_off,PSV Eindhoven,Lille,58
+play_off,PSV Eindhoven,Sabah,23
+play_off,PSV Eindhoven,Slavia Praha,8
+play_off,PSV Eindhoven,Slovan Bratislava,2
+play_off,Paris Saint-Germain,Manchester United,142
+play_off,Paris Saint-Germain,Napoli,137
+play_off,Paris Saint-Germain,LASK,130
+play_off,Paris Saint-Germain,Porto,129
+play_off,Paris Saint-Germain,Fenerbahce,128
+play_off,Paris Saint-Germain,Shakhtar Donetsk,128
+play_off,Paris Saint-Germain,Villarreal,126
+play_off,Paris Saint-Germain,Bodo/Glimt,123
+play_off,Paris Saint-Germain,RB Leipzig,117
+play_off,Paris Saint-Germain,Viking,114
+play_off,Paris Saint-Germain,Galatasaray,113
+play_off,Paris Saint-Germain,VfB Stuttgart,110
+play_off,Paris Saint-Germain,PSV Eindhoven,105
+play_off,Paris Saint-Germain,Atletico Madrid,101
+play_off,Paris Saint-Germain,Roma,100
+play_off,Paris Saint-Germain,Feyenoord,60
+play_off,Paris Saint-Germain,Real Betis,60
+play_off,Paris Saint-Germain,Sporting CP,60
+play_off,Paris Saint-Germain,Inter,43
+play_off,Paris Saint-Germain,AEK Athens,34
+play_off,Paris Saint-Germain,Lens,32
+play_off,Paris Saint-Germain,Borussia Dortmund,27
+play_off,Paris Saint-Germain,Club Brugge,22
+play_off,Paris Saint-Germain,Lille,20
+play_off,Paris Saint-Germain,Liverpool,15
+play_off,Paris Saint-Germain,Sabah,13
+play_off,Paris Saint-Germain,Manchester City,12
+play_off,Paris Saint-Germain,Aston Villa,7
+play_off,Paris Saint-Germain,Como,4
+play_off,Paris Saint-Germain,Barcelona,3
+play_off,Paris Saint-Germain,Slovan Bratislava,3
+play_off,Paris Saint-Germain,Arsenal,2
+play_off,Paris Saint-Germain,Slavia Praha,2
+play_off,Porto,Real Betis,2293
+play_off,Porto,Borussia Dortmund,2044
+play_off,Porto,Inter,2022
+play_off,Porto,Sporting CP,1984
+play_off,Porto,Atletico Madrid,1949
+play_off,Porto,VfB Stuttgart,1917
+play_off,Porto,Como,1807
+play_off,Porto,Roma,1689
+play_off,Porto,Galatasaray,1641
+play_off,Porto,Club Brugge,1640
+play_off,Porto,Manchester United,1601
+play_off,Porto,Liverpool,1524
+play_off,Porto,Aston Villa,1341
+play_off,Porto,RB Leipzig,1277
+play_off,Porto,Manchester City,1127
+play_off,Porto,Fenerbahce,1118
+play_off,Porto,Villarreal,1107
+play_off,Porto,Bodo/Glimt,976
+play_off,Porto,Viking,935
+play_off,Porto,PSV Eindhoven,930
+play_off,Porto,LASK,838
+play_off,Porto,Shakhtar Donetsk,830
+play_off,Porto,Napoli,743
+play_off,Porto,Barcelona,676
+play_off,Porto,Bayern Munich,437
+play_off,Porto,Arsenal,276
+play_off,Porto,AEK Athens,191
+play_off,Porto,Feyenoord,181
+play_off,Porto,Lens,131
+play_off,Porto,Paris Saint-Germain,129
+play_off,Porto,Real Madrid,111
+play_off,Porto,Lille,110
+play_off,Porto,Sabah,44
+play_off,Porto,Slovan Bratislava,4
+play_off,RB Leipzig,Real Betis,2041
+play_off,RB Leipzig,Borussia Dortmund,1838
+play_off,RB Leipzig,Inter,1770
+play_off,RB Leipzig,Sporting CP,1764
+play_off,RB Leipzig,VfB Stuttgart,1737
+play_off,RB Leipzig,Como,1686
+play_off,RB Leipzig,Atletico Madrid,1634
+play_off,RB Leipzig,Club Brugge,1515
+play_off,RB Leipzig,Galatasaray,1461
+play_off,RB Leipzig,Liverpool,1371
+play_off,RB Leipzig,Roma,1356
+play_off,RB Leipzig,Aston Villa,1284
+play_off,RB Leipzig,Porto,1277
+play_off,RB Leipzig,Manchester United,1267
+play_off,RB Leipzig,Manchester City,1052
+play_off,RB Leipzig,Villarreal,955
+play_off,RB Leipzig,Bodo/Glimt,940
+play_off,RB Leipzig,Fenerbahce,913
+play_off,RB Leipzig,LASK,809
+play_off,RB Leipzig,Viking,750
+play_off,RB Leipzig,PSV Eindhoven,749
+play_off,RB Leipzig,Barcelona,584
+play_off,RB Leipzig,Napoli,581
+play_off,RB Leipzig,Shakhtar Donetsk,535
+play_off,RB Leipzig,Bayern Munich,411
+play_off,RB Leipzig,Arsenal,283
+play_off,RB Leipzig,AEK Athens,122
+play_off,RB Leipzig,Paris Saint-Germain,117
+play_off,RB Leipzig,Feyenoord,106
+play_off,RB Leipzig,Real Madrid,103
+play_off,RB Leipzig,Lille,72
+play_off,RB Leipzig,Lens,49
+play_off,RB Leipzig,Sabah,31
+play_off,RB Leipzig,Slovan Bratislava,5
+play_off,RB Leipzig,Slavia Praha,4
+play_off,Real Betis,Galatasaray,2358
+play_off,Real Betis,Porto,2293
+play_off,Real Betis,Manchester United,2286
+play_off,Real Betis,VfB Stuttgart,2231
+play_off,Real Betis,Roma,2229
+play_off,Real Betis,Atletico Madrid,2174
+play_off,Real Betis,RB Leipzig,2041
+play_off,Real Betis,LASK,1878
+play_off,Real Betis,Sporting CP,1858
+play_off,Real Betis,Villarreal,1830
+play_off,Real Betis,Bodo/Glimt,1829
+play_off,Real Betis,Fenerbahce,1673
+play_off,Real Betis,Viking,1614
+play_off,Real Betis,PSV Eindhoven,1598
+play_off,Real Betis,Inter,1567
+play_off,Real Betis,Borussia Dortmund,1537
+play_off,Real Betis,Shakhtar Donetsk,1526
+play_off,Real Betis,Napoli,1476
+play_off,Real Betis,Club Brugge,1230
+play_off,Real Betis,Como,1011
+play_off,Real Betis,Aston Villa,911
+play_off,Real Betis,Liverpool,860
+play_off,Real Betis,Feyenoord,733
+play_off,Real Betis,Manchester City,654
+play_off,Real Betis,AEK Athens,409
+play_off,Real Betis,Lens,360
+play_off,Real Betis,Barcelona,264
+play_off,Real Betis,Lille,247
+play_off,Real Betis,Sabah,134
+play_off,Real Betis,Bayern Munich,130
+play_off,Real Betis,Paris Saint-Germain,60
+play_off,Real Betis,Real Madrid,52
+play_off,Real Betis,Arsenal,49
+play_off,Real Betis,Slavia Praha,26
+play_off,Real Betis,Slovan Bratislava,5
+play_off,Real Madrid,Galatasaray,135
+play_off,Real Madrid,Manchester United,122
+play_off,Real Madrid,Porto,111
+play_off,Real Madrid,LASK,110
+play_off,Real Madrid,PSV Eindhoven,108
+play_off,Real Madrid,Villarreal,106
+play_off,Real Madrid,Fenerbahce,104
+play_off,Real Madrid,RB Leipzig,103
+play_off,Real Madrid,Viking,100
+play_off,Real Madrid,Bodo/Glimt,98
+play_off,Real Madrid,VfB Stuttgart,98
+play_off,Real Madrid,Napoli,94
+play_off,Real Madrid,Shakhtar Donetsk,91
+play_off,Real Madrid,Roma,86
+play_off,Real Madrid,Atletico Madrid,83
+play_off,Real Madrid,Sporting CP,53
+play_off,Real Madrid,Real Betis,52
+play_off,Real Madrid,Feyenoord,44
+play_off,Real Madrid,Inter,35
+play_off,Real Madrid,Club Brugge,32
+play_off,Real Madrid,Borussia Dortmund,30
+play_off,Real Madrid,AEK Athens,29
+play_off,Real Madrid,Como,21
+play_off,Real Madrid,Lens,18
+play_off,Real Madrid,Sabah,16
+play_off,Real Madrid,Aston Villa,12
+play_off,Real Madrid,Lille,12
+play_off,Real Madrid,Liverpool,12
+play_off,Real Madrid,Manchester City,8
+play_off,Real Madrid,Slavia Praha,1
+play_off,Real Madrid,Slovan Bratislava,1
+play_off,Roma,Sporting CP,2333
+play_off,Roma,Real Betis,2229
+play_off,Roma,Borussia Dortmund,1979
+play_off,Roma,VfB Stuttgart,1966
+play_off,Roma,Atletico Madrid,1953
+play_off,Roma,Inter,1905
+play_off,Roma,Galatasaray,1768
+play_off,Roma,Porto,1689
+play_off,Roma,Manchester United,1661
+play_off,Roma,Como,1647
+play_off,Roma,Club Brugge,1528
+play_off,Roma,RB Leipzig,1356
+play_off,Roma,Liverpool,1308
+play_off,Roma,Aston Villa,1272
+play_off,Roma,Fenerbahce,1262
+play_off,Roma,Bodo/Glimt,1230
+play_off,Roma,Villarreal,1192
+play_off,Roma,LASK,1124
+play_off,Roma,PSV Eindhoven,1075
+play_off,Roma,Viking,1070
+play_off,Roma,Manchester City,1039
+play_off,Roma,Shakhtar Donetsk,997
+play_off,Roma,Napoli,858
+play_off,Roma,Barcelona,600
+play_off,Roma,Feyenoord,376
+play_off,Roma,Bayern Munich,361
+play_off,Roma,Arsenal,238
+play_off,Roma,Lens,150
+play_off,Roma,Paris Saint-Germain,100
+play_off,Roma,AEK Athens,97
+play_off,Roma,Real Madrid,86
+play_off,Roma,Lille,56
+play_off,Roma,Sabah,38
+play_off,Roma,Slavia Praha,9
+play_off,Roma,Slovan Bratislava,5
+play_off,Sabah,Inter,162
+play_off,Sabah,Liverpool,137
+play_off,Sabah,Manchester City,135
+play_off,Sabah,Real Betis,134
+play_off,Sabah,Sporting CP,131
+play_off,Sabah,Borussia Dortmund,128
+play_off,Sabah,Club Brugge,123
+play_off,Sabah,Como,123
+play_off,Sabah,Aston Villa,119
+play_off,Sabah,Barcelona,94
+play_off,Sabah,Atletico Madrid,85
+play_off,Sabah,VfB Stuttgart,73
+play_off,Sabah,Bayern Munich,61
+play_off,Sabah,Manchester United,58
+play_off,Sabah,Galatasaray,55
+play_off,Sabah,Arsenal,44
+play_off,Sabah,Porto,44
+play_off,Sabah,Roma,38
+play_off,Sabah,RB Leipzig,31
+play_off,Sabah,Fenerbahce,29
+play_off,Sabah,PSV Eindhoven,23
+play_off,Sabah,LASK,22
+play_off,Sabah,Viking,19
+play_off,Sabah,Bodo/Glimt,16
+play_off,Sabah,Real Madrid,16
+play_off,Sabah,Shakhtar Donetsk,15
+play_off,Sabah,Paris Saint-Germain,13
+play_off,Sabah,Villarreal,12
+play_off,Sabah,Feyenoord,5
+play_off,Sabah,Lens,2
+play_off,Sabah,Napoli,2
+play_off,Sabah,AEK Athens,1
+play_off,Sabah,Lille,1
+play_off,Sabah,Slovan Bratislava,1
+play_off,Shakhtar Donetsk,Real Betis,1526
+play_off,Shakhtar Donetsk,Borussia Dortmund,1474
+play_off,Shakhtar Donetsk,Inter,1453
+play_off,Shakhtar Donetsk,Sporting CP,1428
+play_off,Shakhtar Donetsk,Como,1391
+play_off,Shakhtar Donetsk,VfB Stuttgart,1300
+play_off,Shakhtar Donetsk,Atletico Madrid,1230
+play_off,Shakhtar Donetsk,Club Brugge,1216
+play_off,Shakhtar Donetsk,Liverpool,1128
+play_off,Shakhtar Donetsk,Aston Villa,1041
+play_off,Shakhtar Donetsk,Galatasaray,997
+play_off,Shakhtar Donetsk,Roma,997
+play_off,Shakhtar Donetsk,Manchester United,944
+play_off,Shakhtar Donetsk,Manchester City,915
+play_off,Shakhtar Donetsk,Porto,830
+play_off,Shakhtar Donetsk,Bodo/Glimt,589
+play_off,Shakhtar Donetsk,Villarreal,565
+play_off,Shakhtar Donetsk,RB Leipzig,535
+play_off,Shakhtar Donetsk,Barcelona,521
+play_off,Shakhtar Donetsk,LASK,505
+play_off,Shakhtar Donetsk,PSV Eindhoven,483
+play_off,Shakhtar Donetsk,Viking,472
+play_off,Shakhtar Donetsk,Fenerbahce,393
+play_off,Shakhtar Donetsk,Bayern Munich,359
+play_off,Shakhtar Donetsk,Napoli,346
+play_off,Shakhtar Donetsk,Arsenal,232
+play_off,Shakhtar Donetsk,Feyenoord,140
+play_off,Shakhtar Donetsk,Paris Saint-Germain,128
+play_off,Shakhtar Donetsk,Real Madrid,91
+play_off,Shakhtar Donetsk,AEK Athens,74
+play_off,Shakhtar Donetsk,Lens,50
+play_off,Shakhtar Donetsk,Lille,44
+play_off,Shakhtar Donetsk,Sabah,15
+play_off,Shakhtar Donetsk,Slovan Bratislava,2
+play_off,Shakhtar Donetsk,Slavia Praha,1
+play_off,Slavia Praha,Como,31
+play_off,Slavia Praha,Borussia Dortmund,27
+play_off,Slavia Praha,Real Betis,26
+play_off,Slavia Praha,Inter,25
+play_off,Slavia Praha,Bayern Munich,24
+play_off,Slavia Praha,Club Brugge,23
+play_off,Slavia Praha,Sporting CP,23
+play_off,Slavia Praha,Aston Villa,22
+play_off,Slavia Praha,VfB Stuttgart,20
+play_off,Slavia Praha,Liverpool,18
+play_off,Slavia Praha,Manchester City,18
+play_off,Slavia Praha,Atletico Madrid,16
+play_off,Slavia Praha,Galatasaray,14
+play_off,Slavia Praha,Barcelona,13
+play_off,Slavia Praha,Manchester United,13
+play_off,Slavia Praha,Roma,9
+play_off,Slavia Praha,PSV Eindhoven,8
+play_off,Slavia Praha,Fenerbahce,7
+play_off,Slavia Praha,Viking,6
+play_off,Slavia Praha,LASK,5
+play_off,Slavia Praha,Arsenal,4
+play_off,Slavia Praha,RB Leipzig,4
+play_off,Slavia Praha,Bodo/Glimt,2
+play_off,Slavia Praha,Paris Saint-Germain,2
+play_off,Slavia Praha,Lens,1
+play_off,Slavia Praha,Napoli,1
+play_off,Slavia Praha,Real Madrid,1
+play_off,Slavia Praha,Shakhtar Donetsk,1
+play_off,Slovan Bratislava,Borussia Dortmund,19
+play_off,Slovan Bratislava,Aston Villa,18
+play_off,Slovan Bratislava,Como,18
+play_off,Slovan Bratislava,Liverpool,16
+play_off,Slovan Bratislava,Club Brugge,14
+play_off,Slovan Bratislava,Manchester City,13
+play_off,Slovan Bratislava,Sporting CP,13
+play_off,Slovan Bratislava,Atletico Madrid,12
+play_off,Slovan Bratislava,Inter,11
+play_off,Slovan Bratislava,Barcelona,6
+play_off,Slovan Bratislava,VfB Stuttgart,6
+play_off,Slovan Bratislava,Bayern Munich,5
+play_off,Slovan Bratislava,Manchester United,5
+play_off,Slovan Bratislava,RB Leipzig,5
+play_off,Slovan Bratislava,Real Betis,5
+play_off,Slovan Bratislava,Roma,5
+play_off,Slovan Bratislava,Galatasaray,4
+play_off,Slovan Bratislava,Porto,4
+play_off,Slovan Bratislava,Arsenal,3
+play_off,Slovan Bratislava,Paris Saint-Germain,3
+play_off,Slovan Bratislava,Villarreal,3
+play_off,Slovan Bratislava,AEK Athens,2
+play_off,Slovan Bratislava,Bodo/Glimt,2
+play_off,Slovan Bratislava,Fenerbahce,2
+play_off,Slovan Bratislava,LASK,2
+play_off,Slovan Bratislava,Napoli,2
+play_off,Slovan Bratislava,PSV Eindhoven,2
+play_off,Slovan Bratislava,Shakhtar Donetsk,2
+play_off,Slovan Bratislava,Real Madrid,1
+play_off,Slovan Bratislava,Sabah,1
+play_off,Slovan Bratislava,Viking,1
+play_off,Sporting CP,Roma,2333
+play_off,Sporting CP,Manchester United,2282
+play_off,Sporting CP,Galatasaray,2040
+play_off,Sporting CP,VfB Stuttgart,2028
+play_off,Sporting CP,Atletico Madrid,1988
+play_off,Sporting CP,Porto,1984
+play_off,Sporting CP,Real Betis,1858
+play_off,Sporting CP,RB Leipzig,1764
+play_off,Sporting CP,Villarreal,1681
+play_off,Sporting CP,LASK,1659
+play_off,Sporting CP,Fenerbahce,1608
+play_off,Sporting CP,Bodo/Glimt,1563
+play_off,Sporting CP,Inter,1525
+play_off,Sporting CP,Viking,1511
+play_off,Sporting CP,PSV Eindhoven,1462
+play_off,Sporting CP,Borussia Dortmund,1437
+play_off,Sporting CP,Shakhtar Donetsk,1428
+play_off,Sporting CP,Napoli,1262
+play_off,Sporting CP,Como,1166
+play_off,Sporting CP,Club Brugge,1120
+play_off,Sporting CP,Liverpool,852
+play_off,Sporting CP,Aston Villa,793
+play_off,Sporting CP,Feyenoord,621
+play_off,Sporting CP,Manchester City,436
+play_off,Sporting CP,AEK Athens,376
+play_off,Sporting CP,Lens,353
+play_off,Sporting CP,Lille,234
+play_off,Sporting CP,Bayern Munich,218
+play_off,Sporting CP,Barcelona,190
+play_off,Sporting CP,Sabah,131
+play_off,Sporting CP,Arsenal,119
+play_off,Sporting CP,Paris Saint-Germain,60
+play_off,Sporting CP,Real Madrid,53
+play_off,Sporting CP,Slavia Praha,23
+play_off,Sporting CP,Slovan Bratislava,13
+play_off,VfB Stuttgart,Real Betis,2231
+play_off,VfB Stuttgart,Atletico Madrid,2146
+play_off,VfB Stuttgart,Inter,2073
+play_off,VfB Stuttgart,Galatasaray,2041
+play_off,VfB Stuttgart,Sporting CP,2028
+play_off,VfB Stuttgart,Manchester United,2016
+play_off,VfB Stuttgart,Borussia Dortmund,1967
+play_off,VfB Stuttgart,Roma,1966
+play_off,VfB Stuttgart,Porto,1917
+play_off,VfB Stuttgart,RB Leipzig,1737
+play_off,VfB Stuttgart,Como,1661
+play_off,VfB Stuttgart,LASK,1510
+play_off,VfB Stuttgart,Club Brugge,1508
+play_off,VfB Stuttgart,Villarreal,1503
+play_off,VfB Stuttgart,Bodo/Glimt,1457
+play_off,VfB Stuttgart,Fenerbahce,1398
+play_off,VfB Stuttgart,PSV Eindhoven,1328
+play_off,VfB Stuttgart,Viking,1307
+play_off,VfB Stuttgart,Shakhtar Donetsk,1300
+play_off,VfB Stuttgart,Liverpool,1256
+play_off,VfB Stuttgart,Aston Villa,1120
+play_off,VfB Stuttgart,Napoli,1086
+play_off,VfB Stuttgart,Manchester City,957
+play_off,VfB Stuttgart,Feyenoord,539
+play_off,VfB Stuttgart,Barcelona,520
+play_off,VfB Stuttgart,Bayern Munich,361
+play_off,VfB Stuttgart,AEK Athens,277
+play_off,VfB Stuttgart,Lens,217
+play_off,VfB Stuttgart,Arsenal,185
+play_off,VfB Stuttgart,Paris Saint-Germain,110
+play_off,VfB Stuttgart,Lille,109
+play_off,VfB Stuttgart,Real Madrid,98
+play_off,VfB Stuttgart,Sabah,73
+play_off,VfB Stuttgart,Slavia Praha,20
+play_off,VfB Stuttgart,Slovan Bratislava,6
+play_off,Viking,Real Betis,1614
+play_off,Viking,Inter,1520
+play_off,Viking,Sporting CP,1511
+play_off,Viking,Borussia Dortmund,1453
+play_off,Viking,Como,1348
+play_off,Viking,VfB Stuttgart,1307
+play_off,Viking,Club Brugge,1244
+play_off,Viking,Atletico Madrid,1239
+play_off,Viking,Liverpool,1107
+play_off,Viking,Galatasaray,1073
+play_off,Viking,Roma,1070
+play_off,Viking,Aston Villa,1031
+play_off,Viking,Manchester United,1017
+play_off,Viking,Manchester City,950
+play_off,Viking,Porto,935
+play_off,Viking,RB Leipzig,750
+play_off,Viking,Fenerbahce,707
+play_off,Viking,Villarreal,668
+play_off,Viking,Bodo/Glimt,641
+play_off,Viking,LASK,564
+play_off,Viking,Barcelona,530
+play_off,Viking,Shakhtar Donetsk,472
+play_off,Viking,PSV Eindhoven,398
+play_off,Viking,Bayern Munich,373
+play_off,Viking,Napoli,251
+play_off,Viking,Arsenal,237
+play_off,Viking,Paris Saint-Germain,114
+play_off,Viking,Feyenoord,102
+play_off,Viking,Real Madrid,100
+play_off,Viking,AEK Athens,77
+play_off,Viking,Lens,66
+play_off,Viking,Lille,55
+play_off,Viking,Sabah,19
+play_off,Viking,Slavia Praha,6
+play_off,Viking,Slovan Bratislava,1
+play_off,Villarreal,Real Betis,1830
+play_off,Villarreal,Inter,1819
+play_off,Villarreal,Borussia Dortmund,1800
+play_off,Villarreal,Sporting CP,1681
+play_off,Villarreal,Como,1613
+play_off,Villarreal,VfB Stuttgart,1503
+play_off,Villarreal,Atletico Madrid,1496
+play_off,Villarreal,Club Brugge,1376
+play_off,Villarreal,Galatasaray,1269
+play_off,Villarreal,Liverpool,1259
+play_off,Villarreal,Aston Villa,1220
+play_off,Villarreal,Roma,1192
+play_off,Villarreal,Manchester United,1124
+play_off,Villarreal,Porto,1107
+play_off,Villarreal,Manchester City,1043
+play_off,Villarreal,RB Leipzig,955
+play_off,Villarreal,Bodo/Glimt,756
+play_off,Villarreal,LASK,730
+play_off,Villarreal,Viking,668
+play_off,Villarreal,PSV Eindhoven,620
+play_off,Villarreal,Barcelona,611
+play_off,Villarreal,Fenerbahce,586
+play_off,Villarreal,Shakhtar Donetsk,565
+play_off,Villarreal,Napoli,508
+play_off,Villarreal,Bayern Munich,414
+play_off,Villarreal,Arsenal,253
+play_off,Villarreal,Feyenoord,229
+play_off,Villarreal,Paris Saint-Germain,126
+play_off,Villarreal,AEK Athens,122
+play_off,Villarreal,Real Madrid,106
+play_off,Villarreal,Lens,93
+play_off,Villarreal,Lille,55
+play_off,Villarreal,Sabah,12
+play_off,Villarreal,Slovan Bratislava,3
+round_of_16,AEK Athens,Real Madrid,153
+round_of_16,AEK Athens,Arsenal,141
+round_of_16,AEK Athens,Bayern Munich,136
+round_of_16,AEK Athens,Paris Saint-Germain,136
+round_of_16,AEK Athens,Barcelona,120
+round_of_16,AEK Athens,Manchester City,115
+round_of_16,AEK Athens,Aston Villa,110
+round_of_16,AEK Athens,Liverpool,77
+round_of_16,AEK Athens,Club Brugge,69
+round_of_16,AEK Athens,Sporting CP,58
+round_of_16,AEK Athens,Inter,48
+round_of_16,AEK Athens,Como,44
+round_of_16,AEK Athens,Borussia Dortmund,33
+round_of_16,AEK Athens,Real Betis,28
+round_of_16,AEK Athens,VfB Stuttgart,26
+round_of_16,AEK Athens,Atletico Madrid,10
+round_of_16,AEK Athens,Manchester United,5
+round_of_16,AEK Athens,PSV Eindhoven,5
+round_of_16,AEK Athens,Fenerbahce,4
+round_of_16,AEK Athens,Galatasaray,3
+round_of_16,AEK Athens,LASK,3
+round_of_16,AEK Athens,Porto,3
+round_of_16,AEK Athens,Roma,3
+round_of_16,AEK Athens,RB Leipzig,2
+round_of_16,AEK Athens,Shakhtar Donetsk,2
+round_of_16,AEK Athens,Bodo/Glimt,1
+round_of_16,AEK Athens,Napoli,1
+round_of_16,AEK Athens,Viking,1
+round_of_16,Arsenal,Borussia Dortmund,3082
+round_of_16,Arsenal,Inter,3071
+round_of_16,Arsenal,Atletico Madrid,2945
+round_of_16,Arsenal,Real Betis,2789
+round_of_16,Arsenal,Roma,2703
+round_of_16,Arsenal,Sporting CP,2657
+round_of_16,Arsenal,Porto,2385
+round_of_16,Arsenal,Como,2269
+round_of_16,Arsenal,Manchester United,2230
+round_of_16,Arsenal,VfB Stuttgart,2222
+round_of_16,Arsenal,Liverpool,2028
+round_of_16,Arsenal,Club Brugge,2010
+round_of_16,Arsenal,Aston Villa,1925
+round_of_16,Arsenal,Manchester City,1844
+round_of_16,Arsenal,Galatasaray,1734
+round_of_16,Arsenal,RB Leipzig,1723
+round_of_16,Arsenal,PSV Eindhoven,1282
+round_of_16,Arsenal,Bodo/Glimt,1255
+round_of_16,Arsenal,Barcelona,1241
+round_of_16,Arsenal,Villarreal,1212
+round_of_16,Arsenal,Fenerbahce,1068
+round_of_16,Arsenal,Napoli,1029
+round_of_16,Arsenal,Viking,947
+round_of_16,Arsenal,Bayern Munich,891
+round_of_16,Arsenal,LASK,753
+round_of_16,Arsenal,Shakhtar Donetsk,701
+round_of_16,Arsenal,Paris Saint-Germain,399
+round_of_16,Arsenal,Feyenoord,301
+round_of_16,Arsenal,Real Madrid,267
+round_of_16,Arsenal,Lens,144
+round_of_16,Arsenal,AEK Athens,141
+round_of_16,Arsenal,Lille,115
+round_of_16,Arsenal,Sabah,21
+round_of_16,Arsenal,Slovan Bratislava,3
+round_of_16,Arsenal,Slavia Praha,2
+round_of_16,Aston Villa,Manchester City,2688
+round_of_16,Aston Villa,Borussia Dortmund,2598
+round_of_16,Aston Villa,Liverpool,2458
+round_of_16,Aston Villa,Inter,2439
+round_of_16,Aston Villa,Como,2344
+round_of_16,Aston Villa,Barcelona,2240
+round_of_16,Aston Villa,Club Brugge,2234
+round_of_16,Aston Villa,Bayern Munich,2113
+round_of_16,Aston Villa,Sporting CP,2033
+round_of_16,Aston Villa,Arsenal,1925
+round_of_16,Aston Villa,Real Betis,1758
+round_of_16,Aston Villa,Real Madrid,1717
+round_of_16,Aston Villa,Paris Saint-Germain,1658
+round_of_16,Aston Villa,Atletico Madrid,1608
+round_of_16,Aston Villa,VfB Stuttgart,1323
+round_of_16,Aston Villa,Roma,1284
+round_of_16,Aston Villa,Manchester United,1208
+round_of_16,Aston Villa,Porto,1199
+round_of_16,Aston Villa,RB Leipzig,900
+round_of_16,Aston Villa,Galatasaray,875
+round_of_16,Aston Villa,PSV Eindhoven,715
+round_of_16,Aston Villa,Bodo/Glimt,638
+round_of_16,Aston Villa,Villarreal,613
+round_of_16,Aston Villa,Napoli,547
+round_of_16,Aston Villa,Fenerbahce,546
+round_of_16,Aston Villa,Viking,535
+round_of_16,Aston Villa,LASK,416
+round_of_16,Aston Villa,Shakhtar Donetsk,388
+round_of_16,Aston Villa,Feyenoord,173
+round_of_16,Aston Villa,AEK Athens,110
+round_of_16,Aston Villa,Lens,87
+round_of_16,Aston Villa,Lille,76
+round_of_16,Aston Villa,Sabah,23
+round_of_16,Aston Villa,Slavia Praha,2
+round_of_16,Atletico Madrid,Paris Saint-Germain,3217
+round_of_16,Atletico Madrid,Real Madrid,3213
+round_of_16,Atletico Madrid,Arsenal,2945
+round_of_16,Atletico Madrid,Bayern Munich,2881
+round_of_16,Atletico Madrid,Barcelona,2609
+round_of_16,Atletico Madrid,Manchester City,1873
+round_of_16,Atletico Madrid,Aston Villa,1608
+round_of_16,Atletico Madrid,Liverpool,1554
+round_of_16,Atletico Madrid,Club Brugge,1230
+round_of_16,Atletico Madrid,Como,1189
+round_of_16,Atletico Madrid,Inter,825
+round_of_16,Atletico Madrid,Borussia Dortmund,824
+round_of_16,Atletico Madrid,Sporting CP,631
+round_of_16,Atletico Madrid,Real Betis,496
+round_of_16,Atletico Madrid,VfB Stuttgart,275
+round_of_16,Atletico Madrid,Manchester United,164
+round_of_16,Atletico Madrid,Roma,129
+round_of_16,Atletico Madrid,Galatasaray,111
+round_of_16,Atletico Madrid,Porto,75
+round_of_16,Atletico Madrid,RB Leipzig,61
+round_of_16,Atletico Madrid,Villarreal,53
+round_of_16,Atletico Madrid,Napoli,51
+round_of_16,Atletico Madrid,Bodo/Glimt,48
+round_of_16,Atletico Madrid,Fenerbahce,44
+round_of_16,Atletico Madrid,PSV Eindhoven,44
+round_of_16,Atletico Madrid,LASK,34
+round_of_16,Atletico Madrid,Shakhtar Donetsk,33
+round_of_16,Atletico Madrid,Viking,31
+round_of_16,Atletico Madrid,Feyenoord,15
+round_of_16,Atletico Madrid,Lens,14
+round_of_16,Atletico Madrid,AEK Athens,10
+round_of_16,Atletico Madrid,Lille,9
+round_of_16,Atletico Madrid,Sabah,3
+round_of_16,Barcelona,Inter,3011
+round_of_16,Barcelona,Sporting CP,2863
+round_of_16,Barcelona,Como,2749
+round_of_16,Barcelona,Borussia Dortmund,2613
+round_of_16,Barcelona,Atletico Madrid,2609
+round_of_16,Barcelona,Manchester City,2466
+round_of_16,Barcelona,Liverpool,2346
+round_of_16,Barcelona,Club Brugge,2309
+round_of_16,Barcelona,Roma,2257
+round_of_16,Barcelona,Aston Villa,2240
+round_of_16,Barcelona,Real Betis,2093
+round_of_16,Barcelona,Porto,1905
+round_of_16,Barcelona,Manchester United,1901
+round_of_16,Barcelona,VfB Stuttgart,1883
+round_of_16,Barcelona,Bayern Munich,1530
+round_of_16,Barcelona,RB Leipzig,1411
+round_of_16,Barcelona,Galatasaray,1381
+round_of_16,Barcelona,Arsenal,1241
+round_of_16,Barcelona,Bodo/Glimt,1109
+round_of_16,Barcelona,PSV Eindhoven,1087
+round_of_16,Barcelona,Villarreal,982
+round_of_16,Barcelona,Fenerbahce,895
+round_of_16,Barcelona,Napoli,889
+round_of_16,Barcelona,Real Madrid,879
+round_of_16,Barcelona,Paris Saint-Germain,869
+round_of_16,Barcelona,Viking,855
+round_of_16,Barcelona,Shakhtar Donetsk,592
+round_of_16,Barcelona,LASK,591
+round_of_16,Barcelona,Feyenoord,242
+round_of_16,Barcelona,AEK Athens,120
+round_of_16,Barcelona,Lille,109
+round_of_16,Barcelona,Lens,96
+round_of_16,Barcelona,Sabah,23
+round_of_16,Barcelona,Slavia Praha,4
+round_of_16,Barcelona,Slovan Bratislava,2
+round_of_16,Bayern Munich,Inter,3173
+round_of_16,Bayern Munich,Atletico Madrid,2881
+round_of_16,Bayern Munich,Borussia Dortmund,2773
+round_of_16,Bayern Munich,Sporting CP,2736
+round_of_16,Bayern Munich,Como,2515
+round_of_16,Bayern Munich,Roma,2451
+round_of_16,Bayern Munich,Real Betis,2432
+round_of_16,Bayern Munich,Club Brugge,2324
+round_of_16,Bayern Munich,Liverpool,2240
+round_of_16,Bayern Munich,Manchester City,2139
+round_of_16,Bayern Munich,Porto,2114
+round_of_16,Bayern Munich,Aston Villa,2113
+round_of_16,Bayern Munich,Manchester United,2096
+round_of_16,Bayern Munich,VfB Stuttgart,1990
+round_of_16,Bayern Munich,Galatasaray,1611
+round_of_16,Bayern Munich,RB Leipzig,1577
+round_of_16,Bayern Munich,Barcelona,1530
+round_of_16,Bayern Munich,PSV Eindhoven,1287
+round_of_16,Bayern Munich,Bodo/Glimt,1177
+round_of_16,Bayern Munich,Villarreal,1141
+round_of_16,Bayern Munich,Fenerbahce,925
+round_of_16,Bayern Munich,Arsenal,891
+round_of_16,Bayern Munich,Napoli,871
+round_of_16,Bayern Munich,Viking,870
+round_of_16,Bayern Munich,Shakhtar Donetsk,694
+round_of_16,Bayern Munich,LASK,671
+round_of_16,Bayern Munich,Paris Saint-Germain,574
+round_of_16,Bayern Munich,Real Madrid,536
+round_of_16,Bayern Munich,Feyenoord,244
+round_of_16,Bayern Munich,AEK Athens,136
+round_of_16,Bayern Munich,Lens,119
+round_of_16,Bayern Munich,Lille,99
+round_of_16,Bayern Munich,Sabah,22
+round_of_16,Bayern Munich,Slavia Praha,5
+round_of_16,Bodo/Glimt,Real Madrid,1361
+round_of_16,Bodo/Glimt,Paris Saint-Germain,1337
+round_of_16,Bodo/Glimt,Arsenal,1255
+round_of_16,Bodo/Glimt,Bayern Munich,1177
+round_of_16,Bodo/Glimt,Barcelona,1109
+round_of_16,Bodo/Glimt,Manchester City,808
+round_of_16,Bodo/Glimt,Liverpool,673
+round_of_16,Bodo/Glimt,Aston Villa,638
+round_of_16,Bodo/Glimt,Como,479
+round_of_16,Bodo/Glimt,Club Brugge,368
+round_of_16,Bodo/Glimt,Borussia Dortmund,333
+round_of_16,Bodo/Glimt,Inter,304
+round_of_16,Bodo/Glimt,Sporting CP,293
+round_of_16,Bodo/Glimt,Real Betis,221
+round_of_16,Bodo/Glimt,VfB Stuttgart,110
+round_of_16,Bodo/Glimt,Manchester United,56
+round_of_16,Bodo/Glimt,Atletico Madrid,48
+round_of_16,Bodo/Glimt,Galatasaray,45
+round_of_16,Bodo/Glimt,Roma,43
+round_of_16,Bodo/Glimt,Porto,16
+round_of_16,Bodo/Glimt,Fenerbahce,14
+round_of_16,Bodo/Glimt,PSV Eindhoven,14
+round_of_16,Bodo/Glimt,RB Leipzig,12
+round_of_16,Bodo/Glimt,Viking,11
+round_of_16,Bodo/Glimt,Villarreal,11
+round_of_16,Bodo/Glimt,Shakhtar Donetsk,10
+round_of_16,Bodo/Glimt,LASK,9
+round_of_16,Bodo/Glimt,Napoli,9
+round_of_16,Bodo/Glimt,Feyenoord,4
+round_of_16,Bodo/Glimt,Lens,4
+round_of_16,Bodo/Glimt,AEK Athens,1
+round_of_16,Bodo/Glimt,Sabah,1
+round_of_16,Borussia Dortmund,Arsenal,3082
+round_of_16,Borussia Dortmund,Paris Saint-Germain,2825
+round_of_16,Borussia Dortmund,Bayern Munich,2773
+round_of_16,Borussia Dortmund,Real Madrid,2751
+round_of_16,Borussia Dortmund,Barcelona,2613
+round_of_16,Borussia Dortmund,Aston Villa,2598
+round_of_16,Borussia Dortmund,Manchester City,2432
+round_of_16,Borussia Dortmund,Liverpool,2268
+round_of_16,Borussia Dortmund,Club Brugge,1921
+round_of_16,Borussia Dortmund,Como,1871
+round_of_16,Borussia Dortmund,Inter,1599
+round_of_16,Borussia Dortmund,Sporting CP,1380
+round_of_16,Borussia Dortmund,Real Betis,1126
+round_of_16,Borussia Dortmund,Atletico Madrid,824
+round_of_16,Borussia Dortmund,VfB Stuttgart,819
+round_of_16,Borussia Dortmund,Roma,708
+round_of_16,Borussia Dortmund,Manchester United,671
+round_of_16,Borussia Dortmund,Porto,644
+round_of_16,Borussia Dortmund,Galatasaray,522
+round_of_16,Borussia Dortmund,RB Leipzig,444
+round_of_16,Borussia Dortmund,Villarreal,347
+round_of_16,Borussia Dortmund,PSV Eindhoven,344
+round_of_16,Borussia Dortmund,Bodo/Glimt,333
+round_of_16,Borussia Dortmund,Napoli,288
+round_of_16,Borussia Dortmund,Viking,271
+round_of_16,Borussia Dortmund,Fenerbahce,247
+round_of_16,Borussia Dortmund,LASK,208
+round_of_16,Borussia Dortmund,Shakhtar Donetsk,197
+round_of_16,Borussia Dortmund,Feyenoord,83
+round_of_16,Borussia Dortmund,Lille,50
+round_of_16,Borussia Dortmund,Lens,43
+round_of_16,Borussia Dortmund,AEK Athens,33
+round_of_16,Borussia Dortmund,Sabah,12
+round_of_16,Borussia Dortmund,Slavia Praha,6
+round_of_16,Club Brugge,Liverpool,2618
+round_of_16,Club Brugge,Manchester City,2446
+round_of_16,Club Brugge,Bayern Munich,2324
+round_of_16,Club Brugge,Barcelona,2309
+round_of_16,Club Brugge,Aston Villa,2234
+round_of_16,Club Brugge,Arsenal,2010
+round_of_16,Club Brugge,Inter,1978
+round_of_16,Club Brugge,Como,1947
+round_of_16,Club Brugge,Borussia Dortmund,1921
+round_of_16,Club Brugge,Real Madrid,1893
+round_of_16,Club Brugge,Paris Saint-Germain,1880
+round_of_16,Club Brugge,Sporting CP,1688
+round_of_16,Club Brugge,Real Betis,1357
+round_of_16,Club Brugge,Atletico Madrid,1230
+round_of_16,Club Brugge,Roma,1043
+round_of_16,Club Brugge,VfB Stuttgart,962
+round_of_16,Club Brugge,Porto,953
+round_of_16,Club Brugge,Manchester United,942
+round_of_16,Club Brugge,Galatasaray,752
+round_of_16,Club Brugge,RB Leipzig,605
+round_of_16,Club Brugge,PSV Eindhoven,533
+round_of_16,Club Brugge,Villarreal,444
+round_of_16,Club Brugge,Fenerbahce,405
+round_of_16,Club Brugge,Viking,385
+round_of_16,Club Brugge,Bodo/Glimt,368
+round_of_16,Club Brugge,Napoli,308
+round_of_16,Club Brugge,LASK,294
+round_of_16,Club Brugge,Shakhtar Donetsk,284
+round_of_16,Club Brugge,Feyenoord,126
+round_of_16,Club Brugge,Lens,81
+round_of_16,Club Brugge,AEK Athens,69
+round_of_16,Club Brugge,Lille,53
+round_of_16,Club Brugge,Sabah,23
+round_of_16,Club Brugge,Slavia Praha,1
+round_of_16,Club Brugge,Slovan Bratislava,1
+round_of_16,Como,Barcelona,2749
+round_of_16,Como,Manchester City,2574
+round_of_16,Como,Bayern Munich,2515
+round_of_16,Como,Paris Saint-Germain,2379
+round_of_16,Como,Aston Villa,2344
+round_of_16,Como,Liverpool,2294
+round_of_16,Como,Arsenal,2269
+round_of_16,Como,Real Madrid,2212
+round_of_16,Como,Inter,1964
+round_of_16,Como,Club Brugge,1947
+round_of_16,Como,Borussia Dortmund,1871
+round_of_16,Como,Sporting CP,1663
+round_of_16,Como,Real Betis,1264
+round_of_16,Como,Atletico Madrid,1189
+round_of_16,Como,VfB Stuttgart,989
+round_of_16,Como,Roma,916
+round_of_16,Como,Manchester United,895
+round_of_16,Como,Porto,854
+round_of_16,Como,Galatasaray,664
+round_of_16,Como,RB Leipzig,535
+round_of_16,Como,Bodo/Glimt,479
+round_of_16,Como,PSV Eindhoven,434
+round_of_16,Como,Villarreal,423
+round_of_16,Como,Napoli,389
+round_of_16,Como,Viking,348
+round_of_16,Como,Fenerbahce,345
+round_of_16,Como,Shakhtar Donetsk,257
+round_of_16,Como,LASK,255
+round_of_16,Como,Feyenoord,110
+round_of_16,Como,Lens,66
+round_of_16,Como,AEK Athens,44
+round_of_16,Como,Lille,41
+round_of_16,Como,Sabah,8
+round_of_16,Como,Slavia Praha,4
+round_of_16,Como,Slovan Bratislava,1
+round_of_16,Fenerbahce,Paris Saint-Germain,1115
+round_of_16,Fenerbahce,Real Madrid,1094
+round_of_16,Fenerbahce,Arsenal,1068
+round_of_16,Fenerbahce,Bayern Munich,925
+round_of_16,Fenerbahce,Barcelona,895
+round_of_16,Fenerbahce,Manchester City,598
+round_of_16,Fenerbahce,Liverpool,578
+round_of_16,Fenerbahce,Aston Villa,546
+round_of_16,Fenerbahce,Club Brugge,405
+round_of_16,Fenerbahce,Como,345
+round_of_16,Fenerbahce,Borussia Dortmund,247
+round_of_16,Fenerbahce,Inter,244
+round_of_16,Fenerbahce,Sporting CP,235
+round_of_16,Fenerbahce,Real Betis,142
+round_of_16,Fenerbahce,VfB Stuttgart,96
+round_of_16,Fenerbahce,Manchester United,48
+round_of_16,Fenerbahce,Atletico Madrid,44
+round_of_16,Fenerbahce,Roma,35
+round_of_16,Fenerbahce,Porto,33
+round_of_16,Fenerbahce,Galatasaray,30
+round_of_16,Fenerbahce,PSV Eindhoven,22
+round_of_16,Fenerbahce,Viking,15
+round_of_16,Fenerbahce,Bodo/Glimt,14
+round_of_16,Fenerbahce,Napoli,14
+round_of_16,Fenerbahce,RB Leipzig,14
+round_of_16,Fenerbahce,Villarreal,9
+round_of_16,Fenerbahce,Shakhtar Donetsk,7
+round_of_16,Fenerbahce,LASK,6
+round_of_16,Fenerbahce,Feyenoord,5
+round_of_16,Fenerbahce,AEK Athens,4
+round_of_16,Fenerbahce,Lille,2
+round_of_16,Fenerbahce,Lens,1
+round_of_16,Fenerbahce,Sabah,1
+round_of_16,Feyenoord,Paris Saint-Germain,326
+round_of_16,Feyenoord,Arsenal,301
+round_of_16,Feyenoord,Real Madrid,278
+round_of_16,Feyenoord,Bayern Munich,244
+round_of_16,Feyenoord,Barcelona,242
+round_of_16,Feyenoord,Manchester City,224
+round_of_16,Feyenoord,Aston Villa,173
+round_of_16,Feyenoord,Liverpool,154
+round_of_16,Feyenoord,Club Brugge,126
+round_of_16,Feyenoord,Como,110
+round_of_16,Feyenoord,Sporting CP,85
+round_of_16,Feyenoord,Borussia Dortmund,83
+round_of_16,Feyenoord,Inter,83
+round_of_16,Feyenoord,Real Betis,45
+round_of_16,Feyenoord,VfB Stuttgart,21
+round_of_16,Feyenoord,Manchester United,16
+round_of_16,Feyenoord,Atletico Madrid,15
+round_of_16,Feyenoord,Galatasaray,7
+round_of_16,Feyenoord,Fenerbahce,5
+round_of_16,Feyenoord,Bodo/Glimt,4
+round_of_16,Feyenoord,LASK,4
+round_of_16,Feyenoord,Roma,4
+round_of_16,Feyenoord,PSV Eindhoven,3
+round_of_16,Feyenoord,Porto,2
+round_of_16,Feyenoord,Shakhtar Donetsk,1
+round_of_16,Galatasaray,Paris Saint-Germain,2053
+round_of_16,Galatasaray,Real Madrid,1946
+round_of_16,Galatasaray,Arsenal,1734
+round_of_16,Galatasaray,Bayern Munich,1611
+round_of_16,Galatasaray,Barcelona,1381
+round_of_16,Galatasaray,Manchester City,1058
+round_of_16,Galatasaray,Liverpool,902
+round_of_16,Galatasaray,Aston Villa,875
+round_of_16,Galatasaray,Club Brugge,752
+round_of_16,Galatasaray,Como,664
+round_of_16,Galatasaray,Borussia Dortmund,522
+round_of_16,Galatasaray,Inter,462
+round_of_16,Galatasaray,Sporting CP,434
+round_of_16,Galatasaray,Real Betis,312
+round_of_16,Galatasaray,VfB Stuttgart,156
+round_of_16,Galatasaray,Atletico Madrid,111
+round_of_16,Galatasaray,Roma,102
+round_of_16,Galatasaray,Manchester United,77
+round_of_16,Galatasaray,Porto,59
+round_of_16,Galatasaray,Bodo/Glimt,45
+round_of_16,Galatasaray,Viking,36
+round_of_16,Galatasaray,RB Leipzig,35
+round_of_16,Galatasaray,Villarreal,32
+round_of_16,Galatasaray,PSV Eindhoven,31
+round_of_16,Galatasaray,Fenerbahce,30
+round_of_16,Galatasaray,Napoli,23
+round_of_16,Galatasaray,LASK,20
+round_of_16,Galatasaray,Shakhtar Donetsk,13
+round_of_16,Galatasaray,Feyenoord,7
+round_of_16,Galatasaray,Lens,7
+round_of_16,Galatasaray,AEK Athens,3
+round_of_16,Galatasaray,Lille,1
+round_of_16,Inter,Bayern Munich,3173
+round_of_16,Inter,Real Madrid,3099
+round_of_16,Inter,Arsenal,3071
+round_of_16,Inter,Paris Saint-Germain,3055
+round_of_16,Inter,Barcelona,3011
+round_of_16,Inter,Manchester City,2760
+round_of_16,Inter,Liverpool,2731
+round_of_16,Inter,Aston Villa,2439
+round_of_16,Inter,Club Brugge,1978
+round_of_16,Inter,Como,1964
+round_of_16,Inter,Borussia Dortmund,1599
+round_of_16,Inter,Sporting CP,1480
+round_of_16,Inter,Real Betis,1143
+round_of_16,Inter,Atletico Madrid,825
+round_of_16,Inter,VfB Stuttgart,667
+round_of_16,Inter,Manchester United,628
+round_of_16,Inter,Roma,596
+round_of_16,Inter,Porto,507
+round_of_16,Inter,Galatasaray,462
+round_of_16,Inter,RB Leipzig,383
+round_of_16,Inter,Bodo/Glimt,304
+round_of_16,Inter,PSV Eindhoven,303
+round_of_16,Inter,Villarreal,273
+round_of_16,Inter,Napoli,266
+round_of_16,Inter,Fenerbahce,244
+round_of_16,Inter,Viking,205
+round_of_16,Inter,LASK,189
+round_of_16,Inter,Shakhtar Donetsk,164
+round_of_16,Inter,Feyenoord,83
+round_of_16,Inter,AEK Athens,48
+round_of_16,Inter,Lens,48
+round_of_16,Inter,Lille,41
+round_of_16,Inter,Sabah,9
+round_of_16,Inter,Slavia Praha,1
+round_of_16,LASK,Real Madrid,803
+round_of_16,LASK,Paris Saint-Germain,802
+round_of_16,LASK,Arsenal,753
+round_of_16,LASK,Bayern Munich,671
+round_of_16,LASK,Barcelona,591
+round_of_16,LASK,Manchester City,466
+round_of_16,LASK,Aston Villa,416
+round_of_16,LASK,Liverpool,407
+round_of_16,LASK,Club Brugge,294
+round_of_16,LASK,Como,255
+round_of_16,LASK,Borussia Dortmund,208
+round_of_16,LASK,Inter,189
+round_of_16,LASK,Sporting CP,184
+round_of_16,LASK,Real Betis,106
+round_of_16,LASK,VfB Stuttgart,74
+round_of_16,LASK,Atletico Madrid,34
+round_of_16,LASK,Manchester United,30
+round_of_16,LASK,Galatasaray,20
+round_of_16,LASK,Roma,18
+round_of_16,LASK,Porto,15
+round_of_16,LASK,RB Leipzig,10
+round_of_16,LASK,Bodo/Glimt,9
+round_of_16,LASK,PSV Eindhoven,9
+round_of_16,LASK,Viking,9
+round_of_16,LASK,Villarreal,8
+round_of_16,LASK,Shakhtar Donetsk,7
+round_of_16,LASK,Fenerbahce,6
+round_of_16,LASK,Napoli,6
+round_of_16,LASK,Feyenoord,4
+round_of_16,LASK,AEK Athens,3
+round_of_16,LASK,Lens,2
+round_of_16,LASK,Lille,1
+round_of_16,Lens,Arsenal,144
+round_of_16,Lens,Paris Saint-Germain,134
+round_of_16,Lens,Real Madrid,126
+round_of_16,Lens,Bayern Munich,119
+round_of_16,Lens,Barcelona,96
+round_of_16,Lens,Aston Villa,87
+round_of_16,Lens,Club Brugge,81
+round_of_16,Lens,Liverpool,74
+round_of_16,Lens,Manchester City,71
+round_of_16,Lens,Como,66
+round_of_16,Lens,Sporting CP,49
+round_of_16,Lens,Inter,48
+round_of_16,Lens,Borussia Dortmund,43
+round_of_16,Lens,Real Betis,38
+round_of_16,Lens,VfB Stuttgart,24
+round_of_16,Lens,Atletico Madrid,14
+round_of_16,Lens,Manchester United,10
+round_of_16,Lens,Galatasaray,7
+round_of_16,Lens,Porto,7
+round_of_16,Lens,Roma,5
+round_of_16,Lens,Bodo/Glimt,4
+round_of_16,Lens,PSV Eindhoven,4
+round_of_16,Lens,LASK,2
+round_of_16,Lens,Viking,2
+round_of_16,Lens,Fenerbahce,1
+round_of_16,Lens,RB Leipzig,1
+round_of_16,Lens,Shakhtar Donetsk,1
+round_of_16,Lille,Arsenal,115
+round_of_16,Lille,Barcelona,109
+round_of_16,Lille,Manchester City,103
+round_of_16,Lille,Bayern Munich,99
+round_of_16,Lille,Real Madrid,97
+round_of_16,Lille,Paris Saint-Germain,94
+round_of_16,Lille,Liverpool,86
+round_of_16,Lille,Aston Villa,76
+round_of_16,Lille,Club Brugge,53
+round_of_16,Lille,Borussia Dortmund,50
+round_of_16,Lille,Como,41
+round_of_16,Lille,Inter,41
+round_of_16,Lille,Sporting CP,39
+round_of_16,Lille,Real Betis,31
+round_of_16,Lille,Atletico Madrid,9
+round_of_16,Lille,Manchester United,8
+round_of_16,Lille,Fenerbahce,2
+round_of_16,Lille,Porto,2
+round_of_16,Lille,Galatasaray,1
+round_of_16,Lille,LASK,1
+round_of_16,Lille,Napoli,1
+round_of_16,Lille,PSV Eindhoven,1
+round_of_16,Lille,Roma,1
+round_of_16,Lille,Shakhtar Donetsk,1
+round_of_16,Lille,VfB Stuttgart,1
+round_of_16,Lille,Villarreal,1
+round_of_16,Liverpool,Inter,2731
+round_of_16,Liverpool,Manchester City,2719
+round_of_16,Liverpool,Club Brugge,2618
+round_of_16,Liverpool,Aston Villa,2458
+round_of_16,Liverpool,Barcelona,2346
+round_of_16,Liverpool,Como,2294
+round_of_16,Liverpool,Borussia Dortmund,2268
+round_of_16,Liverpool,Bayern Munich,2240
+round_of_16,Liverpool,Sporting CP,2034
+round_of_16,Liverpool,Arsenal,2028
+round_of_16,Liverpool,Paris Saint-Germain,1844
+round_of_16,Liverpool,Real Madrid,1787
+round_of_16,Liverpool,Real Betis,1618
+round_of_16,Liverpool,Atletico Madrid,1554
+round_of_16,Liverpool,VfB Stuttgart,1341
+round_of_16,Liverpool,Roma,1331
+round_of_16,Liverpool,Manchester United,1226
+round_of_16,Liverpool,Porto,980
+round_of_16,Liverpool,Galatasaray,902
+round_of_16,Liverpool,RB Leipzig,863
+round_of_16,Liverpool,PSV Eindhoven,701
+round_of_16,Liverpool,Bodo/Glimt,673
+round_of_16,Liverpool,Villarreal,594
+round_of_16,Liverpool,Napoli,580
+round_of_16,Liverpool,Fenerbahce,578
+round_of_16,Liverpool,Viking,483
+round_of_16,Liverpool,LASK,407
+round_of_16,Liverpool,Shakhtar Donetsk,388
+round_of_16,Liverpool,Feyenoord,154
+round_of_16,Liverpool,Lille,86
+round_of_16,Liverpool,AEK Athens,77
+round_of_16,Liverpool,Lens,74
+round_of_16,Liverpool,Sabah,21
+round_of_16,Liverpool,Slavia Praha,5
+round_of_16,Manchester City,Inter,2760
+round_of_16,Manchester City,Liverpool,2719
+round_of_16,Manchester City,Aston Villa,2688
+round_of_16,Manchester City,Sporting CP,2629
+round_of_16,Manchester City,Como,2574
+round_of_16,Manchester City,Barcelona,2466
+round_of_16,Manchester City,Club Brugge,2446
+round_of_16,Manchester City,Borussia Dortmund,2432
+round_of_16,Manchester City,Bayern Munich,2139
+round_of_16,Manchester City,Real Betis,1895
+round_of_16,Manchester City,Atletico Madrid,1873
+round_of_16,Manchester City,Arsenal,1844
+round_of_16,Manchester City,Roma,1610
+round_of_16,Manchester City,Real Madrid,1574
+round_of_16,Manchester City,Paris Saint-Germain,1503
+round_of_16,Manchester City,VfB Stuttgart,1484
+round_of_16,Manchester City,Manchester United,1363
+round_of_16,Manchester City,Porto,1282
+round_of_16,Manchester City,Galatasaray,1058
+round_of_16,Manchester City,RB Leipzig,1029
+round_of_16,Manchester City,PSV Eindhoven,832
+round_of_16,Manchester City,Bodo/Glimt,808
+round_of_16,Manchester City,Villarreal,709
+round_of_16,Manchester City,Viking,642
+round_of_16,Manchester City,Fenerbahce,598
+round_of_16,Manchester City,Napoli,582
+round_of_16,Manchester City,LASK,466
+round_of_16,Manchester City,Shakhtar Donetsk,421
+round_of_16,Manchester City,Feyenoord,224
+round_of_16,Manchester City,AEK Athens,115
+round_of_16,Manchester City,Lille,103
+round_of_16,Manchester City,Lens,71
+round_of_16,Manchester City,Sabah,18
+round_of_16,Manchester City,Slavia Praha,1
+round_of_16,Manchester United,Real Madrid,2531
+round_of_16,Manchester United,Paris Saint-Germain,2478
+round_of_16,Manchester United,Arsenal,2230
+round_of_16,Manchester United,Bayern Munich,2096
+round_of_16,Manchester United,Barcelona,1901
+round_of_16,Manchester United,Manchester City,1363
+round_of_16,Manchester United,Liverpool,1226
+round_of_16,Manchester United,Aston Villa,1208
+round_of_16,Manchester United,Club Brugge,942
+round_of_16,Manchester United,Como,895
+round_of_16,Manchester United,Borussia Dortmund,671
+round_of_16,Manchester United,Inter,628
+round_of_16,Manchester United,Sporting CP,485
+round_of_16,Manchester United,Real Betis,402
+round_of_16,Manchester United,VfB Stuttgart,225
+round_of_16,Manchester United,Atletico Madrid,164
+round_of_16,Manchester United,Roma,137
+round_of_16,Manchester United,Porto,79
+round_of_16,Manchester United,Galatasaray,77
+round_of_16,Manchester United,Bodo/Glimt,56
+round_of_16,Manchester United,PSV Eindhoven,51
+round_of_16,Manchester United,Fenerbahce,48
+round_of_16,Manchester United,RB Leipzig,41
+round_of_16,Manchester United,Shakhtar Donetsk,40
+round_of_16,Manchester United,Napoli,37
+round_of_16,Manchester United,Viking,32
+round_of_16,Manchester United,Villarreal,32
+round_of_16,Manchester United,LASK,30
+round_of_16,Manchester United,Feyenoord,16
+round_of_16,Manchester United,Lens,10
+round_of_16,Manchester United,Lille,8
+round_of_16,Manchester United,AEK Athens,5
+round_of_16,Manchester United,Sabah,2
+round_of_16,Napoli,Real Madrid,1185
+round_of_16,Napoli,Paris Saint-Germain,1099
+round_of_16,Napoli,Arsenal,1029
+round_of_16,Napoli,Barcelona,889
+round_of_16,Napoli,Bayern Munich,871
+round_of_16,Napoli,Manchester City,582
+round_of_16,Napoli,Liverpool,580
+round_of_16,Napoli,Aston Villa,547
+round_of_16,Napoli,Como,389
+round_of_16,Napoli,Club Brugge,308
+round_of_16,Napoli,Borussia Dortmund,288
+round_of_16,Napoli,Inter,266
+round_of_16,Napoli,Sporting CP,251
+round_of_16,Napoli,Real Betis,166
+round_of_16,Napoli,VfB Stuttgart,102
+round_of_16,Napoli,Atletico Madrid,51
+round_of_16,Napoli,Manchester United,37
+round_of_16,Napoli,Roma,24
+round_of_16,Napoli,Galatasaray,23
+round_of_16,Napoli,Fenerbahce,14
+round_of_16,Napoli,Porto,14
+round_of_16,Napoli,Bodo/Glimt,9
+round_of_16,Napoli,Villarreal,9
+round_of_16,Napoli,PSV Eindhoven,7
+round_of_16,Napoli,Shakhtar Donetsk,7
+round_of_16,Napoli,LASK,6
+round_of_16,Napoli,RB Leipzig,6
+round_of_16,Napoli,Viking,3
+round_of_16,Napoli,AEK Athens,1
+round_of_16,Napoli,Lille,1
+round_of_16,PSV Eindhoven,Paris Saint-Germain,1360
+round_of_16,PSV Eindhoven,Real Madrid,1341
+round_of_16,PSV Eindhoven,Bayern Munich,1287
+round_of_16,PSV Eindhoven,Arsenal,1282
+round_of_16,PSV Eindhoven,Barcelona,1087
+round_of_16,PSV Eindhoven,Manchester City,832
+round_of_16,PSV Eindhoven,Aston Villa,715
+round_of_16,PSV Eindhoven,Liverpool,701
+round_of_16,PSV Eindhoven,Club Brugge,533
+round_of_16,PSV Eindhoven,Como,434
+round_of_16,PSV Eindhoven,Borussia Dortmund,344
+round_of_16,PSV Eindhoven,Inter,303
+round_of_16,PSV Eindhoven,Sporting CP,284
+round_of_16,PSV Eindhoven,Real Betis,218
+round_of_16,PSV Eindhoven,VfB Stuttgart,67
+round_of_16,PSV Eindhoven,Manchester United,51
+round_of_16,PSV Eindhoven,Atletico Madrid,44
+round_of_16,PSV Eindhoven,Roma,42
+round_of_16,PSV Eindhoven,Porto,34
+round_of_16,PSV Eindhoven,Galatasaray,31
+round_of_16,PSV Eindhoven,Fenerbahce,22
+round_of_16,PSV Eindhoven,Bodo/Glimt,14
+round_of_16,PSV Eindhoven,RB Leipzig,13
+round_of_16,PSV Eindhoven,LASK,9
+round_of_16,PSV Eindhoven,Shakhtar Donetsk,8
+round_of_16,PSV Eindhoven,Napoli,7
+round_of_16,PSV Eindhoven,Villarreal,7
+round_of_16,PSV Eindhoven,AEK Athens,5
+round_of_16,PSV Eindhoven,Lens,4
+round_of_16,PSV Eindhoven,Feyenoord,3
+round_of_16,PSV Eindhoven,Viking,2
+round_of_16,PSV Eindhoven,Lille,1
+round_of_16,PSV Eindhoven,Sabah,1
+round_of_16,Paris Saint-Germain,Atletico Madrid,3217
+round_of_16,Paris Saint-Germain,Inter,3055
+round_of_16,Paris Saint-Germain,Sporting CP,2829
+round_of_16,Paris Saint-Germain,Borussia Dortmund,2825
+round_of_16,Paris Saint-Germain,Roma,2713
+round_of_16,Paris Saint-Germain,Porto,2645
+round_of_16,Paris Saint-Germain,Real Betis,2599
+round_of_16,Paris Saint-Germain,Manchester United,2478
+round_of_16,Paris Saint-Germain,Como,2379
+round_of_16,Paris Saint-Germain,VfB Stuttgart,2238
+round_of_16,Paris Saint-Germain,Galatasaray,2053
+round_of_16,Paris Saint-Germain,RB Leipzig,2053
+round_of_16,Paris Saint-Germain,Club Brugge,1880
+round_of_16,Paris Saint-Germain,Liverpool,1844
+round_of_16,Paris Saint-Germain,Aston Villa,1658
+round_of_16,Paris Saint-Germain,Manchester City,1503
+round_of_16,Paris Saint-Germain,Villarreal,1456
+round_of_16,Paris Saint-Germain,PSV Eindhoven,1360
+round_of_16,Paris Saint-Germain,Bodo/Glimt,1337
+round_of_16,Paris Saint-Germain,Fenerbahce,1115
+round_of_16,Paris Saint-Germain,Napoli,1099
+round_of_16,Paris Saint-Germain,Viking,977
+round_of_16,Paris Saint-Germain,Barcelona,869
+round_of_16,Paris Saint-Germain,LASK,802
+round_of_16,Paris Saint-Germain,Shakhtar Donetsk,709
+round_of_16,Paris Saint-Germain,Bayern Munich,574
+round_of_16,Paris Saint-Germain,Arsenal,399
+round_of_16,Paris Saint-Germain,Feyenoord,326
+round_of_16,Paris Saint-Germain,Real Madrid,190
+round_of_16,Paris Saint-Germain,AEK Athens,136
+round_of_16,Paris Saint-Germain,Lens,134
+round_of_16,Paris Saint-Germain,Lille,94
+round_of_16,Paris Saint-Germain,Sabah,19
+round_of_16,Paris Saint-Germain,Slavia Praha,3
+round_of_16,Porto,Paris Saint-Germain,2645
+round_of_16,Porto,Real Madrid,2577
+round_of_16,Porto,Arsenal,2385
+round_of_16,Porto,Bayern Munich,2114
+round_of_16,Porto,Barcelona,1905
+round_of_16,Porto,Manchester City,1282
+round_of_16,Porto,Aston Villa,1199
+round_of_16,Porto,Liverpool,980
+round_of_16,Porto,Club Brugge,953
+round_of_16,Porto,Como,854
+round_of_16,Porto,Borussia Dortmund,644
+round_of_16,Porto,Inter,507
+round_of_16,Porto,Sporting CP,483
+round_of_16,Porto,Real Betis,330
+round_of_16,Porto,VfB Stuttgart,184
+round_of_16,Porto,Manchester United,79
+round_of_16,Porto,Atletico Madrid,75
+round_of_16,Porto,Galatasaray,59
+round_of_16,Porto,Roma,57
+round_of_16,Porto,PSV Eindhoven,34
+round_of_16,Porto,Fenerbahce,33
+round_of_16,Porto,Bodo/Glimt,16
+round_of_16,Porto,Villarreal,16
+round_of_16,Porto,LASK,15
+round_of_16,Porto,Napoli,14
+round_of_16,Porto,Shakhtar Donetsk,13
+round_of_16,Porto,RB Leipzig,11
+round_of_16,Porto,Viking,11
+round_of_16,Porto,Lens,7
+round_of_16,Porto,AEK Athens,3
+round_of_16,Porto,Feyenoord,2
+round_of_16,Porto,Lille,2
+round_of_16,Porto,Sabah,1
+round_of_16,RB Leipzig,Real Madrid,2103
+round_of_16,RB Leipzig,Paris Saint-Germain,2053
+round_of_16,RB Leipzig,Arsenal,1723
+round_of_16,RB Leipzig,Bayern Munich,1577
+round_of_16,RB Leipzig,Barcelona,1411
+round_of_16,RB Leipzig,Manchester City,1029
+round_of_16,RB Leipzig,Aston Villa,900
+round_of_16,RB Leipzig,Liverpool,863
+round_of_16,RB Leipzig,Club Brugge,605
+round_of_16,RB Leipzig,Como,535
+round_of_16,RB Leipzig,Borussia Dortmund,444
+round_of_16,RB Leipzig,Inter,383
+round_of_16,RB Leipzig,Sporting CP,331
+round_of_16,RB Leipzig,Real Betis,263
+round_of_16,RB Leipzig,VfB Stuttgart,120
+round_of_16,RB Leipzig,Atletico Madrid,61
+round_of_16,RB Leipzig,Roma,42
+round_of_16,RB Leipzig,Manchester United,41
+round_of_16,RB Leipzig,Galatasaray,35
+round_of_16,RB Leipzig,Fenerbahce,14
+round_of_16,RB Leipzig,PSV Eindhoven,13
+round_of_16,RB Leipzig,Bodo/Glimt,12
+round_of_16,RB Leipzig,Porto,11
+round_of_16,RB Leipzig,LASK,10
+round_of_16,RB Leipzig,Viking,9
+round_of_16,RB Leipzig,Napoli,6
+round_of_16,RB Leipzig,Villarreal,6
+round_of_16,RB Leipzig,Shakhtar Donetsk,5
+round_of_16,RB Leipzig,AEK Athens,2
+round_of_16,RB Leipzig,Lens,1
+round_of_16,Real Betis,Arsenal,2789
+round_of_16,Real Betis,Paris Saint-Germain,2599
+round_of_16,Real Betis,Real Madrid,2588
+round_of_16,Real Betis,Bayern Munich,2432
+round_of_16,Real Betis,Barcelona,2093
+round_of_16,Real Betis,Manchester City,1895
+round_of_16,Real Betis,Aston Villa,1758
+round_of_16,Real Betis,Liverpool,1618
+round_of_16,Real Betis,Club Brugge,1357
+round_of_16,Real Betis,Como,1264
+round_of_16,Real Betis,Inter,1143
+round_of_16,Real Betis,Borussia Dortmund,1126
+round_of_16,Real Betis,Sporting CP,1012
+round_of_16,Real Betis,VfB Stuttgart,499
+round_of_16,Real Betis,Atletico Madrid,496
+round_of_16,Real Betis,Roma,413
+round_of_16,Real Betis,Manchester United,402
+round_of_16,Real Betis,Porto,330
+round_of_16,Real Betis,Galatasaray,312
+round_of_16,Real Betis,RB Leipzig,263
+round_of_16,Real Betis,Bodo/Glimt,221
+round_of_16,Real Betis,PSV Eindhoven,218
+round_of_16,Real Betis,Villarreal,209
+round_of_16,Real Betis,Napoli,166
+round_of_16,Real Betis,Viking,143
+round_of_16,Real Betis,Fenerbahce,142
+round_of_16,Real Betis,Shakhtar Donetsk,115
+round_of_16,Real Betis,LASK,106
+round_of_16,Real Betis,Feyenoord,45
+round_of_16,Real Betis,Lens,38
+round_of_16,Real Betis,Lille,31
+round_of_16,Real Betis,AEK Athens,28
+round_of_16,Real Betis,Sabah,8
+round_of_16,Real Madrid,Atletico Madrid,3213
+round_of_16,Real Madrid,Inter,3099
+round_of_16,Real Madrid,Roma,2966
+round_of_16,Real Madrid,Sporting CP,2793
+round_of_16,Real Madrid,Borussia Dortmund,2751
+round_of_16,Real Madrid,Real Betis,2588
+round_of_16,Real Madrid,Porto,2577
+round_of_16,Real Madrid,Manchester United,2531
+round_of_16,Real Madrid,VfB Stuttgart,2299
+round_of_16,Real Madrid,Como,2212
+round_of_16,Real Madrid,RB Leipzig,2103
+round_of_16,Real Madrid,Galatasaray,1946
+round_of_16,Real Madrid,Club Brugge,1893
+round_of_16,Real Madrid,Liverpool,1787
+round_of_16,Real Madrid,Aston Villa,1717
+round_of_16,Real Madrid,Manchester City,1574
+round_of_16,Real Madrid,Villarreal,1408
+round_of_16,Real Madrid,Bodo/Glimt,1361
+round_of_16,Real Madrid,PSV Eindhoven,1341
+round_of_16,Real Madrid,Napoli,1185
+round_of_16,Real Madrid,Fenerbahce,1094
+round_of_16,Real Madrid,Viking,1092
+round_of_16,Real Madrid,Barcelona,879
+round_of_16,Real Madrid,LASK,803
+round_of_16,Real Madrid,Shakhtar Donetsk,723
+round_of_16,Real Madrid,Bayern Munich,536
+round_of_16,Real Madrid,Feyenoord,278
+round_of_16,Real Madrid,Arsenal,267
+round_of_16,Real Madrid,Paris Saint-Germain,190
+round_of_16,Real Madrid,AEK Athens,153
+round_of_16,Real Madrid,Lens,126
+round_of_16,Real Madrid,Lille,97
+round_of_16,Real Madrid,Sabah,21
+round_of_16,Real Madrid,Slavia Praha,8
+round_of_16,Real Madrid,Slovan Bratislava,1
+round_of_16,Roma,Real Madrid,2966
+round_of_16,Roma,Paris Saint-Germain,2713
+round_of_16,Roma,Arsenal,2703
+round_of_16,Roma,Bayern Munich,2451
+round_of_16,Roma,Barcelona,2257
+round_of_16,Roma,Manchester City,1610
+round_of_16,Roma,Liverpool,1331
+round_of_16,Roma,Aston Villa,1284
+round_of_16,Roma,Club Brugge,1043
+round_of_16,Roma,Como,916
+round_of_16,Roma,Borussia Dortmund,708
+round_of_16,Roma,Inter,596
+round_of_16,Roma,Sporting CP,467
+round_of_16,Roma,Real Betis,413
+round_of_16,Roma,VfB Stuttgart,208
+round_of_16,Roma,Manchester United,137
+round_of_16,Roma,Atletico Madrid,129
+round_of_16,Roma,Galatasaray,102
+round_of_16,Roma,Porto,57
+round_of_16,Roma,Bodo/Glimt,43
+round_of_16,Roma,PSV Eindhoven,42
+round_of_16,Roma,RB Leipzig,42
+round_of_16,Roma,Fenerbahce,35
+round_of_16,Roma,Villarreal,28
+round_of_16,Roma,Napoli,24
+round_of_16,Roma,Viking,22
+round_of_16,Roma,LASK,18
+round_of_16,Roma,Shakhtar Donetsk,16
+round_of_16,Roma,Lens,5
+round_of_16,Roma,Feyenoord,4
+round_of_16,Roma,AEK Athens,3
+round_of_16,Roma,Lille,1
+round_of_16,Roma,Sabah,1
+round_of_16,Sabah,Aston Villa,23
+round_of_16,Sabah,Barcelona,23
+round_of_16,Sabah,Club Brugge,23
+round_of_16,Sabah,Bayern Munich,22
+round_of_16,Sabah,Arsenal,21
+round_of_16,Sabah,Liverpool,21
+round_of_16,Sabah,Real Madrid,21
+round_of_16,Sabah,Paris Saint-Germain,19
+round_of_16,Sabah,Manchester City,18
+round_of_16,Sabah,Borussia Dortmund,12
+round_of_16,Sabah,Inter,9
+round_of_16,Sabah,Como,8
+round_of_16,Sabah,Real Betis,8
+round_of_16,Sabah,Sporting CP,8
+round_of_16,Sabah,VfB Stuttgart,6
+round_of_16,Sabah,Atletico Madrid,3
+round_of_16,Sabah,Manchester United,2
+round_of_16,Sabah,Bodo/Glimt,1
+round_of_16,Sabah,Fenerbahce,1
+round_of_16,Sabah,PSV Eindhoven,1
+round_of_16,Sabah,Porto,1
+round_of_16,Sabah,Roma,1
+round_of_16,Shakhtar Donetsk,Real Madrid,723
+round_of_16,Shakhtar Donetsk,Paris Saint-Germain,709
+round_of_16,Shakhtar Donetsk,Arsenal,701
+round_of_16,Shakhtar Donetsk,Bayern Munich,694
+round_of_16,Shakhtar Donetsk,Barcelona,592
+round_of_16,Shakhtar Donetsk,Manchester City,421
+round_of_16,Shakhtar Donetsk,Aston Villa,388
+round_of_16,Shakhtar Donetsk,Liverpool,388
+round_of_16,Shakhtar Donetsk,Club Brugge,284
+round_of_16,Shakhtar Donetsk,Como,257
+round_of_16,Shakhtar Donetsk,Borussia Dortmund,197
+round_of_16,Shakhtar Donetsk,Inter,164
+round_of_16,Shakhtar Donetsk,Sporting CP,149
+round_of_16,Shakhtar Donetsk,Real Betis,115
+round_of_16,Shakhtar Donetsk,VfB Stuttgart,55
+round_of_16,Shakhtar Donetsk,Manchester United,40
+round_of_16,Shakhtar Donetsk,Atletico Madrid,33
+round_of_16,Shakhtar Donetsk,Roma,16
+round_of_16,Shakhtar Donetsk,Galatasaray,13
+round_of_16,Shakhtar Donetsk,Porto,13
+round_of_16,Shakhtar Donetsk,Bodo/Glimt,10
+round_of_16,Shakhtar Donetsk,Viking,9
+round_of_16,Shakhtar Donetsk,PSV Eindhoven,8
+round_of_16,Shakhtar Donetsk,Fenerbahce,7
+round_of_16,Shakhtar Donetsk,LASK,7
+round_of_16,Shakhtar Donetsk,Napoli,7
+round_of_16,Shakhtar Donetsk,RB Leipzig,5
+round_of_16,Shakhtar Donetsk,Villarreal,5
+round_of_16,Shakhtar Donetsk,AEK Athens,2
+round_of_16,Shakhtar Donetsk,Feyenoord,1
+round_of_16,Shakhtar Donetsk,Lens,1
+round_of_16,Shakhtar Donetsk,Lille,1
+round_of_16,Slavia Praha,Real Madrid,8
+round_of_16,Slavia Praha,Borussia Dortmund,6
+round_of_16,Slavia Praha,Bayern Munich,5
+round_of_16,Slavia Praha,Liverpool,5
+round_of_16,Slavia Praha,Barcelona,4
+round_of_16,Slavia Praha,Como,4
+round_of_16,Slavia Praha,Paris Saint-Germain,3
+round_of_16,Slavia Praha,Arsenal,2
+round_of_16,Slavia Praha,Aston Villa,2
+round_of_16,Slavia Praha,Club Brugge,1
+round_of_16,Slavia Praha,Inter,1
+round_of_16,Slavia Praha,Manchester City,1
+round_of_16,Slavia Praha,Sporting CP,1
+round_of_16,Slovan Bratislava,Arsenal,3
+round_of_16,Slovan Bratislava,Barcelona,2
+round_of_16,Slovan Bratislava,Club Brugge,1
+round_of_16,Slovan Bratislava,Como,1
+round_of_16,Slovan Bratislava,Real Madrid,1
+round_of_16,Slovan Bratislava,Sporting CP,1
+round_of_16,Sporting CP,Barcelona,2863
+round_of_16,Sporting CP,Paris Saint-Germain,2829
+round_of_16,Sporting CP,Real Madrid,2793
+round_of_16,Sporting CP,Bayern Munich,2736
+round_of_16,Sporting CP,Arsenal,2657
+round_of_16,Sporting CP,Manchester City,2629
+round_of_16,Sporting CP,Liverpool,2034
+round_of_16,Sporting CP,Aston Villa,2033
+round_of_16,Sporting CP,Club Brugge,1688
+round_of_16,Sporting CP,Como,1663
+round_of_16,Sporting CP,Inter,1480
+round_of_16,Sporting CP,Borussia Dortmund,1380
+round_of_16,Sporting CP,Real Betis,1012
+round_of_16,Sporting CP,VfB Stuttgart,676
+round_of_16,Sporting CP,Atletico Madrid,631
+round_of_16,Sporting CP,Manchester United,485
+round_of_16,Sporting CP,Porto,483
+round_of_16,Sporting CP,Roma,467
+round_of_16,Sporting CP,Galatasaray,434
+round_of_16,Sporting CP,RB Leipzig,331
+round_of_16,Sporting CP,Bodo/Glimt,293
+round_of_16,Sporting CP,PSV Eindhoven,284
+round_of_16,Sporting CP,Napoli,251
+round_of_16,Sporting CP,Villarreal,240
+round_of_16,Sporting CP,Fenerbahce,235
+round_of_16,Sporting CP,Viking,230
+round_of_16,Sporting CP,LASK,184
+round_of_16,Sporting CP,Shakhtar Donetsk,149
+round_of_16,Sporting CP,Feyenoord,85
+round_of_16,Sporting CP,AEK Athens,58
+round_of_16,Sporting CP,Lens,49
+round_of_16,Sporting CP,Lille,39
+round_of_16,Sporting CP,Sabah,8
+round_of_16,Sporting CP,Slavia Praha,1
+round_of_16,Sporting CP,Slovan Bratislava,1
+round_of_16,VfB Stuttgart,Real Madrid,2299
+round_of_16,VfB Stuttgart,Paris Saint-Germain,2238
+round_of_16,VfB Stuttgart,Arsenal,2222
+round_of_16,VfB Stuttgart,Bayern Munich,1990
+round_of_16,VfB Stuttgart,Barcelona,1883
+round_of_16,VfB Stuttgart,Manchester City,1484
+round_of_16,VfB Stuttgart,Liverpool,1341
+round_of_16,VfB Stuttgart,Aston Villa,1323
+round_of_16,VfB Stuttgart,Como,989
+round_of_16,VfB Stuttgart,Club Brugge,962
+round_of_16,VfB Stuttgart,Borussia Dortmund,819
+round_of_16,VfB Stuttgart,Sporting CP,676
+round_of_16,VfB Stuttgart,Inter,667
+round_of_16,VfB Stuttgart,Real Betis,499
+round_of_16,VfB Stuttgart,Atletico Madrid,275
+round_of_16,VfB Stuttgart,Manchester United,225
+round_of_16,VfB Stuttgart,Roma,208
+round_of_16,VfB Stuttgart,Porto,184
+round_of_16,VfB Stuttgart,Galatasaray,156
+round_of_16,VfB Stuttgart,RB Leipzig,120
+round_of_16,VfB Stuttgart,Bodo/Glimt,110
+round_of_16,VfB Stuttgart,Napoli,102
+round_of_16,VfB Stuttgart,Fenerbahce,96
+round_of_16,VfB Stuttgart,Villarreal,93
+round_of_16,VfB Stuttgart,Viking,89
+round_of_16,VfB Stuttgart,LASK,74
+round_of_16,VfB Stuttgart,PSV Eindhoven,67
+round_of_16,VfB Stuttgart,Shakhtar Donetsk,55
+round_of_16,VfB Stuttgart,AEK Athens,26
+round_of_16,VfB Stuttgart,Lens,24
+round_of_16,VfB Stuttgart,Feyenoord,21
+round_of_16,VfB Stuttgart,Sabah,6
+round_of_16,VfB Stuttgart,Lille,1
+round_of_16,Viking,Real Madrid,1092
+round_of_16,Viking,Paris Saint-Germain,977
+round_of_16,Viking,Arsenal,947
+round_of_16,Viking,Bayern Munich,870
+round_of_16,Viking,Barcelona,855
+round_of_16,Viking,Manchester City,642
+round_of_16,Viking,Aston Villa,535
+round_of_16,Viking,Liverpool,483
+round_of_16,Viking,Club Brugge,385
+round_of_16,Viking,Como,348
+round_of_16,Viking,Borussia Dortmund,271
+round_of_16,Viking,Sporting CP,230
+round_of_16,Viking,Inter,205
+round_of_16,Viking,Real Betis,143
+round_of_16,Viking,VfB Stuttgart,89
+round_of_16,Viking,Galatasaray,36
+round_of_16,Viking,Manchester United,32
+round_of_16,Viking,Atletico Madrid,31
+round_of_16,Viking,Roma,22
+round_of_16,Viking,Fenerbahce,15
+round_of_16,Viking,Bodo/Glimt,11
+round_of_16,Viking,Porto,11
+round_of_16,Viking,LASK,9
+round_of_16,Viking,RB Leipzig,9
+round_of_16,Viking,Shakhtar Donetsk,9
+round_of_16,Viking,Villarreal,7
+round_of_16,Viking,Napoli,3
+round_of_16,Viking,Lens,2
+round_of_16,Viking,PSV Eindhoven,2
+round_of_16,Viking,AEK Athens,1
+round_of_16,Villarreal,Paris Saint-Germain,1456
+round_of_16,Villarreal,Real Madrid,1408
+round_of_16,Villarreal,Arsenal,1212
+round_of_16,Villarreal,Bayern Munich,1141
+round_of_16,Villarreal,Barcelona,982
+round_of_16,Villarreal,Manchester City,709
+round_of_16,Villarreal,Aston Villa,613
+round_of_16,Villarreal,Liverpool,594
+round_of_16,Villarreal,Club Brugge,444
+round_of_16,Villarreal,Como,423
+round_of_16,Villarreal,Borussia Dortmund,347
+round_of_16,Villarreal,Inter,273
+round_of_16,Villarreal,Sporting CP,240
+round_of_16,Villarreal,Real Betis,209
+round_of_16,Villarreal,VfB Stuttgart,93
+round_of_16,Villarreal,Atletico Madrid,53
+round_of_16,Villarreal,Galatasaray,32
+round_of_16,Villarreal,Manchester United,32
+round_of_16,Villarreal,Roma,28
+round_of_16,Villarreal,Porto,16
+round_of_16,Villarreal,Bodo/Glimt,11
+round_of_16,Villarreal,Fenerbahce,9
+round_of_16,Villarreal,Napoli,9
+round_of_16,Villarreal,LASK,8
+round_of_16,Villarreal,PSV Eindhoven,7
+round_of_16,Villarreal,Viking,7
+round_of_16,Villarreal,RB Leipzig,6
+round_of_16,Villarreal,Shakhtar Donetsk,5
+round_of_16,Villarreal,Lille,1
+quarter_finals,AEK Athens,Arsenal,22
+quarter_finals,AEK Athens,Paris Saint-Germain,21
+quarter_finals,AEK Athens,Real Madrid,20
+quarter_finals,AEK Athens,Barcelona,19
+quarter_finals,AEK Athens,Bayern Munich,18
+quarter_finals,AEK Athens,Borussia Dortmund,7
+quarter_finals,AEK Athens,Manchester City,7
+quarter_finals,AEK Athens,Sporting CP,7
+quarter_finals,AEK Athens,Aston Villa,6
+quarter_finals,AEK Athens,Atletico Madrid,5
+quarter_finals,AEK Athens,Como,5
+quarter_finals,AEK Athens,Inter,5
+quarter_finals,AEK Athens,Liverpool,4
+quarter_finals,AEK Athens,Porto,4
+quarter_finals,AEK Athens,Real Betis,3
+quarter_finals,AEK Athens,Bodo/Glimt,2
+quarter_finals,AEK Athens,Club Brugge,2
+quarter_finals,AEK Athens,Galatasaray,1
+quarter_finals,AEK Athens,PSV Eindhoven,1
+quarter_finals,AEK Athens,RB Leipzig,1
+quarter_finals,AEK Athens,Villarreal,1
+quarter_finals,Arsenal,Bayern Munich,4542
+quarter_finals,Arsenal,Barcelona,4119
+quarter_finals,Arsenal,Real Madrid,3497
+quarter_finals,Arsenal,Manchester City,3476
+quarter_finals,Arsenal,Paris Saint-Germain,2955
+quarter_finals,Arsenal,Liverpool,2895
+quarter_finals,Arsenal,Aston Villa,2603
+quarter_finals,Arsenal,Inter,2305
+quarter_finals,Arsenal,Borussia Dortmund,1899
+quarter_finals,Arsenal,Como,1885
+quarter_finals,Arsenal,Club Brugge,1767
+quarter_finals,Arsenal,Sporting CP,1653
+quarter_finals,Arsenal,Atletico Madrid,1077
+quarter_finals,Arsenal,Real Betis,879
+quarter_finals,Arsenal,Roma,761
+quarter_finals,Arsenal,Manchester United,688
+quarter_finals,Arsenal,Porto,628
+quarter_finals,Arsenal,VfB Stuttgart,620
+quarter_finals,Arsenal,RB Leipzig,396
+quarter_finals,Arsenal,Galatasaray,384
+quarter_finals,Arsenal,PSV Eindhoven,280
+quarter_finals,Arsenal,Bodo/Glimt,262
+quarter_finals,Arsenal,Villarreal,214
+quarter_finals,Arsenal,Napoli,203
+quarter_finals,Arsenal,Viking,195
+quarter_finals,Arsenal,Fenerbahce,171
+quarter_finals,Arsenal,LASK,98
+quarter_finals,Arsenal,Shakhtar Donetsk,83
+quarter_finals,Arsenal,Lens,35
+quarter_finals,Arsenal,Feyenoord,29
+quarter_finals,Arsenal,Lille,26
+quarter_finals,Arsenal,AEK Athens,22
+quarter_finals,Arsenal,Sabah,2
+quarter_finals,Arsenal,Slavia Praha,1
+quarter_finals,Aston Villa,Paris Saint-Germain,2678
+quarter_finals,Aston Villa,Arsenal,2603
+quarter_finals,Aston Villa,Real Madrid,2480
+quarter_finals,Aston Villa,Bayern Munich,2180
+quarter_finals,Aston Villa,Barcelona,2013
+quarter_finals,Aston Villa,Manchester City,1259
+quarter_finals,Aston Villa,Liverpool,1035
+quarter_finals,Aston Villa,Inter,785
+quarter_finals,Aston Villa,Como,649
+quarter_finals,Aston Villa,Borussia Dortmund,580
+quarter_finals,Aston Villa,Club Brugge,574
+quarter_finals,Aston Villa,Sporting CP,553
+quarter_finals,Aston Villa,Atletico Madrid,407
+quarter_finals,Aston Villa,Roma,382
+quarter_finals,Aston Villa,Real Betis,326
+quarter_finals,Aston Villa,Porto,283
+quarter_finals,Aston Villa,Manchester United,268
+quarter_finals,Aston Villa,VfB Stuttgart,194
+quarter_finals,Aston Villa,RB Leipzig,175
+quarter_finals,Aston Villa,Galatasaray,137
+quarter_finals,Aston Villa,PSV Eindhoven,122
+quarter_finals,Aston Villa,Bodo/Glimt,95
+quarter_finals,Aston Villa,Napoli,81
+quarter_finals,Aston Villa,Villarreal,69
+quarter_finals,Aston Villa,Fenerbahce,68
+quarter_finals,Aston Villa,Viking,66
+quarter_finals,Aston Villa,LASK,30
+quarter_finals,Aston Villa,Shakhtar Donetsk,25
+quarter_finals,Aston Villa,Feyenoord,15
+quarter_finals,Aston Villa,Lens,12
+quarter_finals,Aston Villa,Lille,8
+quarter_finals,Aston Villa,AEK Athens,6
+quarter_finals,Atletico Madrid,Arsenal,1077
+quarter_finals,Atletico Madrid,Paris Saint-Germain,1071
+quarter_finals,Atletico Madrid,Bayern Munich,931
+quarter_finals,Atletico Madrid,Barcelona,925
+quarter_finals,Atletico Madrid,Real Madrid,925
+quarter_finals,Atletico Madrid,Manchester City,639
+quarter_finals,Atletico Madrid,Liverpool,527
+quarter_finals,Atletico Madrid,Inter,440
+quarter_finals,Atletico Madrid,Aston Villa,407
+quarter_finals,Atletico Madrid,Como,346
+quarter_finals,Atletico Madrid,Borussia Dortmund,323
+quarter_finals,Atletico Madrid,Club Brugge,277
+quarter_finals,Atletico Madrid,Sporting CP,269
+quarter_finals,Atletico Madrid,Real Betis,189
+quarter_finals,Atletico Madrid,Roma,178
+quarter_finals,Atletico Madrid,Porto,157
+quarter_finals,Atletico Madrid,Manchester United,148
+quarter_finals,Atletico Madrid,VfB Stuttgart,116
+quarter_finals,Atletico Madrid,RB Leipzig,87
+quarter_finals,Atletico Madrid,Galatasaray,66
+quarter_finals,Atletico Madrid,Villarreal,54
+quarter_finals,Atletico Madrid,PSV Eindhoven,52
+quarter_finals,Atletico Madrid,Bodo/Glimt,45
+quarter_finals,Atletico Madrid,Napoli,44
+quarter_finals,Atletico Madrid,Fenerbahce,35
+quarter_finals,Atletico Madrid,Viking,26
+quarter_finals,Atletico Madrid,Shakhtar Donetsk,19
+quarter_finals,Atletico Madrid,LASK,15
+quarter_finals,Atletico Madrid,Lens,9
+quarter_finals,Atletico Madrid,Feyenoord,8
+quarter_finals,Atletico Madrid,AEK Athens,5
+quarter_finals,Atletico Madrid,Lille,5
+quarter_finals,Atletico Madrid,Sabah,1
+quarter_finals,Barcelona,Bayern Munich,4530
+quarter_finals,Barcelona,Arsenal,4119
+quarter_finals,Barcelona,Real Madrid,3692
+quarter_finals,Barcelona,Paris Saint-Germain,3437
+quarter_finals,Barcelona,Manchester City,2899
+quarter_finals,Barcelona,Liverpool,2300
+quarter_finals,Barcelona,Aston Villa,2013
+quarter_finals,Barcelona,Inter,1713
+quarter_finals,Barcelona,Como,1554
+quarter_finals,Barcelona,Club Brugge,1482
+quarter_finals,Barcelona,Borussia Dortmund,1443
+quarter_finals,Barcelona,Sporting CP,1134
+quarter_finals,Barcelona,Atletico Madrid,925
+quarter_finals,Barcelona,Real Betis,745
+quarter_finals,Barcelona,Roma,717
+quarter_finals,Barcelona,Porto,566
+quarter_finals,Barcelona,Manchester United,524
+quarter_finals,Barcelona,VfB Stuttgart,466
+quarter_finals,Barcelona,RB Leipzig,337
+quarter_finals,Barcelona,Galatasaray,282
+quarter_finals,Barcelona,PSV Eindhoven,253
+quarter_finals,Barcelona,Bodo/Glimt,183
+quarter_finals,Barcelona,Napoli,173
+quarter_finals,Barcelona,Villarreal,166
+quarter_finals,Barcelona,Viking,145
+quarter_finals,Barcelona,Fenerbahce,139
+quarter_finals,Barcelona,Shakhtar Donetsk,82
+quarter_finals,Barcelona,LASK,54
+quarter_finals,Barcelona,Lens,32
+quarter_finals,Barcelona,Feyenoord,31
+quarter_finals,Barcelona,AEK Athens,19
+quarter_finals,Barcelona,Lille,17
+quarter_finals,Barcelona,Sabah,2
+quarter_finals,Bayern Munich,Arsenal,4542
+quarter_finals,Bayern Munich,Barcelona,4530
+quarter_finals,Bayern Munich,Real Madrid,4060
+quarter_finals,Bayern Munich,Paris Saint-Germain,3765
+quarter_finals,Bayern Munich,Manchester City,3182
+quarter_finals,Bayern Munich,Liverpool,2414
+quarter_finals,Bayern Munich,Aston Villa,2180
+quarter_finals,Bayern Munich,Inter,1828
+quarter_finals,Bayern Munich,Borussia Dortmund,1696
+quarter_finals,Bayern Munich,Como,1693
+quarter_finals,Bayern Munich,Club Brugge,1575
+quarter_finals,Bayern Munich,Sporting CP,1443
+quarter_finals,Bayern Munich,Atletico Madrid,931
+quarter_finals,Bayern Munich,Roma,808
+quarter_finals,Bayern Munich,Real Betis,685
+quarter_finals,Bayern Munich,Porto,655
+quarter_finals,Bayern Munich,VfB Stuttgart,515
+quarter_finals,Bayern Munich,Manchester United,489
+quarter_finals,Bayern Munich,RB Leipzig,368
+quarter_finals,Bayern Munich,PSV Eindhoven,309
+quarter_finals,Bayern Munich,Galatasaray,285
+quarter_finals,Bayern Munich,Villarreal,209
+quarter_finals,Bayern Munich,Bodo/Glimt,206
+quarter_finals,Bayern Munich,Napoli,190
+quarter_finals,Bayern Munich,Fenerbahce,160
+quarter_finals,Bayern Munich,Viking,133
+quarter_finals,Bayern Munich,LASK,105
+quarter_finals,Bayern Munich,Shakhtar Donetsk,82
+quarter_finals,Bayern Munich,Feyenoord,40
+quarter_finals,Bayern Munich,AEK Athens,18
+quarter_finals,Bayern Munich,Lens,16
+quarter_finals,Bayern Munich,Lille,14
+quarter_finals,Bayern Munich,Sabah,1
+quarter_finals,Bodo/Glimt,Arsenal,262
+quarter_finals,Bodo/Glimt,Paris Saint-Germain,238
+quarter_finals,Bodo/Glimt,Real Madrid,233
+quarter_finals,Bodo/Glimt,Bayern Munich,206
+quarter_finals,Bodo/Glimt,Barcelona,183
+quarter_finals,Bodo/Glimt,Manchester City,144
+quarter_finals,Bodo/Glimt,Liverpool,120
+quarter_finals,Bodo/Glimt,Aston Villa,95
+quarter_finals,Bodo/Glimt,Como,90
+quarter_finals,Bodo/Glimt,Inter,76
+quarter_finals,Bodo/Glimt,Sporting CP,74
+quarter_finals,Bodo/Glimt,Borussia Dortmund,65
+quarter_finals,Bodo/Glimt,Club Brugge,54
+quarter_finals,Bodo/Glimt,Atletico Madrid,45
+quarter_finals,Bodo/Glimt,Real Betis,39
+quarter_finals,Bodo/Glimt,Roma,37
+quarter_finals,Bodo/Glimt,Porto,31
+quarter_finals,Bodo/Glimt,Manchester United,29
+quarter_finals,Bodo/Glimt,VfB Stuttgart,18
+quarter_finals,Bodo/Glimt,RB Leipzig,16
+quarter_finals,Bodo/Glimt,Galatasaray,14
+quarter_finals,Bodo/Glimt,PSV Eindhoven,13
+quarter_finals,Bodo/Glimt,LASK,9
+quarter_finals,Bodo/Glimt,Napoli,8
+quarter_finals,Bodo/Glimt,Villarreal,8
+quarter_finals,Bodo/Glimt,Viking,6
+quarter_finals,Bodo/Glimt,Fenerbahce,5
+quarter_finals,Bodo/Glimt,Feyenoord,3
+quarter_finals,Bodo/Glimt,Lille,3
+quarter_finals,Bodo/Glimt,Shakhtar Donetsk,3
+quarter_finals,Bodo/Glimt,AEK Athens,2
+quarter_finals,Bodo/Glimt,Sabah,1
+quarter_finals,Borussia Dortmund,Paris Saint-Germain,2040
+quarter_finals,Borussia Dortmund,Arsenal,1899
+quarter_finals,Borussia Dortmund,Real Madrid,1848
+quarter_finals,Borussia Dortmund,Bayern Munich,1696
+quarter_finals,Borussia Dortmund,Barcelona,1443
+quarter_finals,Borussia Dortmund,Manchester City,921
+quarter_finals,Borussia Dortmund,Liverpool,755
+quarter_finals,Borussia Dortmund,Aston Villa,580
+quarter_finals,Borussia Dortmund,Inter,570
+quarter_finals,Borussia Dortmund,Como,509
+quarter_finals,Borussia Dortmund,Club Brugge,441
+quarter_finals,Borussia Dortmund,Sporting CP,417
+quarter_finals,Borussia Dortmund,Atletico Madrid,323
+quarter_finals,Borussia Dortmund,Roma,293
+quarter_finals,Borussia Dortmund,Real Betis,249
+quarter_finals,Borussia Dortmund,Porto,240
+quarter_finals,Borussia Dortmund,Manchester United,200
+quarter_finals,Borussia Dortmund,VfB Stuttgart,149
+quarter_finals,Borussia Dortmund,RB Leipzig,136
+quarter_finals,Borussia Dortmund,Galatasaray,120
+quarter_finals,Borussia Dortmund,PSV Eindhoven,103
+quarter_finals,Borussia Dortmund,Napoli,82
+quarter_finals,Borussia Dortmund,Villarreal,66
+quarter_finals,Borussia Dortmund,Bodo/Glimt,65
+quarter_finals,Borussia Dortmund,Viking,49
+quarter_finals,Borussia Dortmund,Fenerbahce,48
+quarter_finals,Borussia Dortmund,Shakhtar Donetsk,28
+quarter_finals,Borussia Dortmund,LASK,23
+quarter_finals,Borussia Dortmund,Feyenoord,11
+quarter_finals,Borussia Dortmund,Lens,8
+quarter_finals,Borussia Dortmund,AEK Athens,7
+quarter_finals,Borussia Dortmund,Lille,2
+quarter_finals,Borussia Dortmund,Slavia Praha,1
+quarter_finals,Club Brugge,Paris Saint-Germain,1825
+quarter_finals,Club Brugge,Arsenal,1767
+quarter_finals,Club Brugge,Real Madrid,1720
+quarter_finals,Club Brugge,Bayern Munich,1575
+quarter_finals,Club Brugge,Barcelona,1482
+quarter_finals,Club Brugge,Manchester City,895
+quarter_finals,Club Brugge,Aston Villa,574
+quarter_finals,Club Brugge,Inter,544
+quarter_finals,Club Brugge,Liverpool,542
+quarter_finals,Club Brugge,Como,460
+quarter_finals,Club Brugge,Borussia Dortmund,441
+quarter_finals,Club Brugge,Sporting CP,394
+quarter_finals,Club Brugge,Atletico Madrid,277
+quarter_finals,Club Brugge,Real Betis,245
+quarter_finals,Club Brugge,Roma,234
+quarter_finals,Club Brugge,Porto,207
+quarter_finals,Club Brugge,Manchester United,204
+quarter_finals,Club Brugge,VfB Stuttgart,129
+quarter_finals,Club Brugge,RB Leipzig,123
+quarter_finals,Club Brugge,PSV Eindhoven,91
+quarter_finals,Club Brugge,Galatasaray,72
+quarter_finals,Club Brugge,Napoli,63
+quarter_finals,Club Brugge,Bodo/Glimt,54
+quarter_finals,Club Brugge,Villarreal,52
+quarter_finals,Club Brugge,Viking,43
+quarter_finals,Club Brugge,Fenerbahce,33
+quarter_finals,Club Brugge,LASK,21
+quarter_finals,Club Brugge,Shakhtar Donetsk,20
+quarter_finals,Club Brugge,Feyenoord,11
+quarter_finals,Club Brugge,Lille,4
+quarter_finals,Club Brugge,AEK Athens,2
+quarter_finals,Club Brugge,Lens,2
+quarter_finals,Club Brugge,Sabah,1
+quarter_finals,Como,Paris Saint-Germain,2012
+quarter_finals,Como,Real Madrid,1890
+quarter_finals,Como,Arsenal,1885
+quarter_finals,Como,Bayern Munich,1693
+quarter_finals,Como,Barcelona,1554
+quarter_finals,Como,Manchester City,953
+quarter_finals,Como,Liverpool,754
+quarter_finals,Como,Aston Villa,649
+quarter_finals,Como,Inter,573
+quarter_finals,Como,Borussia Dortmund,509
+quarter_finals,Como,Club Brugge,460
+quarter_finals,Como,Sporting CP,434
+quarter_finals,Como,Atletico Madrid,346
+quarter_finals,Como,Roma,279
+quarter_finals,Como,Real Betis,231
+quarter_finals,Como,Manchester United,224
+quarter_finals,Como,Porto,221
+quarter_finals,Como,VfB Stuttgart,170
+quarter_finals,Como,RB Leipzig,139
+quarter_finals,Como,Galatasaray,112
+quarter_finals,Como,Bodo/Glimt,90
+quarter_finals,Como,PSV Eindhoven,84
+quarter_finals,Como,Napoli,77
+quarter_finals,Como,Villarreal,69
+quarter_finals,Como,Viking,58
+quarter_finals,Como,Fenerbahce,51
+quarter_finals,Como,Shakhtar Donetsk,24
+quarter_finals,Como,LASK,16
+quarter_finals,Como,Feyenoord,10
+quarter_finals,Como,Lens,8
+quarter_finals,Como,Lille,6
+quarter_finals,Como,AEK Athens,5
+quarter_finals,Como,Sabah,1
+quarter_finals,Fenerbahce,Arsenal,171
+quarter_finals,Fenerbahce,Bayern Munich,160
+quarter_finals,Fenerbahce,Paris Saint-Germain,143
+quarter_finals,Fenerbahce,Barcelona,139
+quarter_finals,Fenerbahce,Real Madrid,133
+quarter_finals,Fenerbahce,Manchester City,87
+quarter_finals,Fenerbahce,Liverpool,74
+quarter_finals,Fenerbahce,Aston Villa,68
+quarter_finals,Fenerbahce,Inter,64
+quarter_finals,Fenerbahce,Como,51
+quarter_finals,Fenerbahce,Borussia Dortmund,48
+quarter_finals,Fenerbahce,Sporting CP,43
+quarter_finals,Fenerbahce,Atletico Madrid,35
+quarter_finals,Fenerbahce,Club Brugge,33
+quarter_finals,Fenerbahce,Roma,30
+quarter_finals,Fenerbahce,Manchester United,25
+quarter_finals,Fenerbahce,Real Betis,24
+quarter_finals,Fenerbahce,VfB Stuttgart,19
+quarter_finals,Fenerbahce,Porto,11
+quarter_finals,Fenerbahce,Napoli,10
+quarter_finals,Fenerbahce,Galatasaray,8
+quarter_finals,Fenerbahce,RB Leipzig,7
+quarter_finals,Fenerbahce,Viking,6
+quarter_finals,Fenerbahce,Bodo/Glimt,5
+quarter_finals,Fenerbahce,PSV Eindhoven,5
+quarter_finals,Fenerbahce,Villarreal,4
+quarter_finals,Fenerbahce,LASK,2
+quarter_finals,Fenerbahce,Lens,2
+quarter_finals,Fenerbahce,Feyenoord,1
+quarter_finals,Fenerbahce,Lille,1
+quarter_finals,Fenerbahce,Shakhtar Donetsk,1
+quarter_finals,Feyenoord,Paris Saint-Germain,49
+quarter_finals,Feyenoord,Real Madrid,47
+quarter_finals,Feyenoord,Bayern Munich,40
+quarter_finals,Feyenoord,Barcelona,31
+quarter_finals,Feyenoord,Arsenal,29
+quarter_finals,Feyenoord,Manchester City,19
+quarter_finals,Feyenoord,Aston Villa,15
+quarter_finals,Feyenoord,Liverpool,14
+quarter_finals,Feyenoord,Inter,13
+quarter_finals,Feyenoord,Borussia Dortmund,11
+quarter_finals,Feyenoord,Club Brugge,11
+quarter_finals,Feyenoord,Como,10
+quarter_finals,Feyenoord,Atletico Madrid,8
+quarter_finals,Feyenoord,Real Betis,6
+quarter_finals,Feyenoord,Roma,6
+quarter_finals,Feyenoord,Sporting CP,6
+quarter_finals,Feyenoord,Bodo/Glimt,3
+quarter_finals,Feyenoord,Manchester United,3
+quarter_finals,Feyenoord,Porto,3
+quarter_finals,Feyenoord,Villarreal,3
+quarter_finals,Feyenoord,Shakhtar Donetsk,2
+quarter_finals,Feyenoord,VfB Stuttgart,2
+quarter_finals,Feyenoord,Fenerbahce,1
+quarter_finals,Feyenoord,Galatasaray,1
+quarter_finals,Feyenoord,Napoli,1
+quarter_finals,Feyenoord,PSV Eindhoven,1
+quarter_finals,Feyenoord,Viking,1
+quarter_finals,Galatasaray,Arsenal,384
+quarter_finals,Galatasaray,Real Madrid,340
+quarter_finals,Galatasaray,Paris Saint-Germain,336
+quarter_finals,Galatasaray,Bayern Munich,285
+quarter_finals,Galatasaray,Barcelona,282
+quarter_finals,Galatasaray,Manchester City,208
+quarter_finals,Galatasaray,Liverpool,168
+quarter_finals,Galatasaray,Aston Villa,137
+quarter_finals,Galatasaray,Inter,134
+quarter_finals,Galatasaray,Borussia Dortmund,120
+quarter_finals,Galatasaray,Como,112
+quarter_finals,Galatasaray,Sporting CP,93
+quarter_finals,Galatasaray,Club Brugge,72
+quarter_finals,Galatasaray,Atletico Madrid,66
+quarter_finals,Galatasaray,Roma,66
+quarter_finals,Galatasaray,Real Betis,55
+quarter_finals,Galatasaray,Manchester United,48
+quarter_finals,Galatasaray,Porto,38
+quarter_finals,Galatasaray,VfB Stuttgart,33
+quarter_finals,Galatasaray,RB Leipzig,29
+quarter_finals,Galatasaray,PSV Eindhoven,26
+quarter_finals,Galatasaray,Villarreal,19
+quarter_finals,Galatasaray,Bodo/Glimt,14
+quarter_finals,Galatasaray,Napoli,11
+quarter_finals,Galatasaray,Fenerbahce,8
+quarter_finals,Galatasaray,Viking,8
+quarter_finals,Galatasaray,LASK,5
+quarter_finals,Galatasaray,Shakhtar Donetsk,4
+quarter_finals,Galatasaray,AEK Athens,1
+quarter_finals,Galatasaray,Feyenoord,1
+quarter_finals,Galatasaray,Lens,1
+quarter_finals,Galatasaray,Lille,1
+quarter_finals,Galatasaray,Sabah,1
+quarter_finals,Inter,Paris Saint-Germain,2536
+quarter_finals,Inter,Arsenal,2305
+quarter_finals,Inter,Real Madrid,2305
+quarter_finals,Inter,Bayern Munich,1828
+quarter_finals,Inter,Barcelona,1713
+quarter_finals,Inter,Manchester City,1131
+quarter_finals,Inter,Aston Villa,785
+quarter_finals,Inter,Liverpool,715
+quarter_finals,Inter,Como,573
+quarter_finals,Inter,Borussia Dortmund,570
+quarter_finals,Inter,Club Brugge,544
+quarter_finals,Inter,Sporting CP,489
+quarter_finals,Inter,Atletico Madrid,440
+quarter_finals,Inter,Roma,361
+quarter_finals,Inter,Porto,274
+quarter_finals,Inter,Real Betis,267
+quarter_finals,Inter,Manchester United,238
+quarter_finals,Inter,VfB Stuttgart,201
+quarter_finals,Inter,RB Leipzig,153
+quarter_finals,Inter,Galatasaray,134
+quarter_finals,Inter,PSV Eindhoven,102
+quarter_finals,Inter,Napoli,95
+quarter_finals,Inter,Villarreal,84
+quarter_finals,Inter,Bodo/Glimt,76
+quarter_finals,Inter,Fenerbahce,64
+quarter_finals,Inter,Viking,51
+quarter_finals,Inter,Shakhtar Donetsk,34
+quarter_finals,Inter,LASK,30
+quarter_finals,Inter,Feyenoord,13
+quarter_finals,Inter,Lille,6
+quarter_finals,Inter,AEK Athens,5
+quarter_finals,Inter,Lens,5
+quarter_finals,Inter,Sabah,2
+quarter_finals,LASK,Bayern Munich,105
+quarter_finals,LASK,Arsenal,98
+quarter_finals,LASK,Paris Saint-Germain,87
+quarter_finals,LASK,Real Madrid,67
+quarter_finals,LASK,Barcelona,54
+quarter_finals,LASK,Manchester City,51
+quarter_finals,LASK,Aston Villa,30
+quarter_finals,LASK,Inter,30
+quarter_finals,LASK,Liverpool,27
+quarter_finals,LASK,Borussia Dortmund,23
+quarter_finals,LASK,Sporting CP,22
+quarter_finals,LASK,Club Brugge,21
+quarter_finals,LASK,Como,16
+quarter_finals,LASK,Atletico Madrid,15
+quarter_finals,LASK,Roma,13
+quarter_finals,LASK,Porto,10
+quarter_finals,LASK,Bodo/Glimt,9
+quarter_finals,LASK,VfB Stuttgart,9
+quarter_finals,LASK,Real Betis,8
+quarter_finals,LASK,Manchester United,7
+quarter_finals,LASK,PSV Eindhoven,7
+quarter_finals,LASK,RB Leipzig,6
+quarter_finals,LASK,Galatasaray,5
+quarter_finals,LASK,Napoli,4
+quarter_finals,LASK,Viking,4
+quarter_finals,LASK,Villarreal,4
+quarter_finals,LASK,Fenerbahce,2
+quarter_finals,LASK,Shakhtar Donetsk,2
+quarter_finals,LASK,Lens,1
+quarter_finals,Lens,Paris Saint-Germain,38
+quarter_finals,Lens,Arsenal,35
+quarter_finals,Lens,Real Madrid,33
+quarter_finals,Lens,Barcelona,32
+quarter_finals,Lens,Bayern Munich,16
+quarter_finals,Lens,Aston Villa,12
+quarter_finals,Lens,Atletico Madrid,9
+quarter_finals,Lens,Borussia Dortmund,8
+quarter_finals,Lens,Como,8
+quarter_finals,Lens,Manchester City,6
+quarter_finals,Lens,RB Leipzig,6
+quarter_finals,Lens,Inter,5
+quarter_finals,Lens,Liverpool,5
+quarter_finals,Lens,Manchester United,4
+quarter_finals,Lens,Real Betis,4
+quarter_finals,Lens,Roma,4
+quarter_finals,Lens,Porto,3
+quarter_finals,Lens,Villarreal,3
+quarter_finals,Lens,Club Brugge,2
+quarter_finals,Lens,Fenerbahce,2
+quarter_finals,Lens,Sporting CP,2
+quarter_finals,Lens,Galatasaray,1
+quarter_finals,Lens,LASK,1
+quarter_finals,Lens,Napoli,1
+quarter_finals,Lens,Shakhtar Donetsk,1
+quarter_finals,Lens,VfB Stuttgart,1
+quarter_finals,Lens,Viking,1
+quarter_finals,Lille,Arsenal,26
+quarter_finals,Lille,Real Madrid,22
+quarter_finals,Lille,Paris Saint-Germain,20
+quarter_finals,Lille,Manchester City,19
+quarter_finals,Lille,Barcelona,17
+quarter_finals,Lille,Bayern Munich,14
+quarter_finals,Lille,Aston Villa,8
+quarter_finals,Lille,Sporting CP,7
+quarter_finals,Lille,Como,6
+quarter_finals,Lille,Inter,6
+quarter_finals,Lille,Liverpool,6
+quarter_finals,Lille,RB Leipzig,6
+quarter_finals,Lille,Atletico Madrid,5
+quarter_finals,Lille,Club Brugge,4
+quarter_finals,Lille,Bodo/Glimt,3
+quarter_finals,Lille,Manchester United,3
+quarter_finals,Lille,Borussia Dortmund,2
+quarter_finals,Lille,Napoli,2
+quarter_finals,Lille,Porto,2
+quarter_finals,Lille,Fenerbahce,1
+quarter_finals,Lille,Galatasaray,1
+quarter_finals,Lille,PSV Eindhoven,1
+quarter_finals,Lille,Real Betis,1
+quarter_finals,Lille,Roma,1
+quarter_finals,Lille,VfB Stuttgart,1
+quarter_finals,Liverpool,Arsenal,2895
+quarter_finals,Liverpool,Paris Saint-Germain,2883
+quarter_finals,Liverpool,Real Madrid,2729
+quarter_finals,Liverpool,Bayern Munich,2414
+quarter_finals,Liverpool,Barcelona,2300
+quarter_finals,Liverpool,Manchester City,1392
+quarter_finals,Liverpool,Aston Villa,1035
+quarter_finals,Liverpool,Borussia Dortmund,755
+quarter_finals,Liverpool,Como,754
+quarter_finals,Liverpool,Inter,715
+quarter_finals,Liverpool,Sporting CP,624
+quarter_finals,Liverpool,Club Brugge,542
+quarter_finals,Liverpool,Atletico Madrid,527
+quarter_finals,Liverpool,Roma,438
+quarter_finals,Liverpool,Real Betis,334
+quarter_finals,Liverpool,Manchester United,308
+quarter_finals,Liverpool,Porto,282
+quarter_finals,Liverpool,VfB Stuttgart,241
+quarter_finals,Liverpool,RB Leipzig,203
+quarter_finals,Liverpool,Galatasaray,168
+quarter_finals,Liverpool,PSV Eindhoven,132
+quarter_finals,Liverpool,Napoli,131
+quarter_finals,Liverpool,Bodo/Glimt,120
+quarter_finals,Liverpool,Villarreal,96
+quarter_finals,Liverpool,Viking,83
+quarter_finals,Liverpool,Fenerbahce,74
+quarter_finals,Liverpool,Shakhtar Donetsk,31
+quarter_finals,Liverpool,LASK,27
+quarter_finals,Liverpool,Feyenoord,14
+quarter_finals,Liverpool,Lille,6
+quarter_finals,Liverpool,Lens,5
+quarter_finals,Liverpool,AEK Athens,4
+quarter_finals,Liverpool,Sabah,1
+quarter_finals,Manchester City,Arsenal,3476
+quarter_finals,Manchester City,Paris Saint-Germain,3459
+quarter_finals,Manchester City,Real Madrid,3391
+quarter_finals,Manchester City,Bayern Munich,3182
+quarter_finals,Manchester City,Barcelona,2899
+quarter_finals,Manchester City,Liverpool,1392
+quarter_finals,Manchester City,Aston Villa,1259
+quarter_finals,Manchester City,Inter,1131
+quarter_finals,Manchester City,Como,953
+quarter_finals,Manchester City,Borussia Dortmund,921
+quarter_finals,Manchester City,Club Brugge,895
+quarter_finals,Manchester City,Sporting CP,648
+quarter_finals,Manchester City,Atletico Madrid,639
+quarter_finals,Manchester City,Roma,520
+quarter_finals,Manchester City,Real Betis,452
+quarter_finals,Manchester City,Porto,390
+quarter_finals,Manchester City,Manchester United,380
+quarter_finals,Manchester City,VfB Stuttgart,301
+quarter_finals,Manchester City,RB Leipzig,239
+quarter_finals,Manchester City,Galatasaray,208
+quarter_finals,Manchester City,PSV Eindhoven,171
+quarter_finals,Manchester City,Bodo/Glimt,144
+quarter_finals,Manchester City,Napoli,119
+quarter_finals,Manchester City,Viking,117
+quarter_finals,Manchester City,Villarreal,113
+quarter_finals,Manchester City,Fenerbahce,87
+quarter_finals,Manchester City,LASK,51
+quarter_finals,Manchester City,Shakhtar Donetsk,45
+quarter_finals,Manchester City,Feyenoord,19
+quarter_finals,Manchester City,Lille,19
+quarter_finals,Manchester City,AEK Athens,7
+quarter_finals,Manchester City,Lens,6
+quarter_finals,Manchester City,Slavia Praha,2
+quarter_finals,Manchester City,Sabah,1
+quarter_finals,Manchester United,Paris Saint-Germain,690
+quarter_finals,Manchester United,Arsenal,688
+quarter_finals,Manchester United,Real Madrid,600
+quarter_finals,Manchester United,Barcelona,524
+quarter_finals,Manchester United,Bayern Munich,489
+quarter_finals,Manchester United,Manchester City,380
+quarter_finals,Manchester United,Liverpool,308
+quarter_finals,Manchester United,Aston Villa,268
+quarter_finals,Manchester United,Inter,238
+quarter_finals,Manchester United,Como,224
+quarter_finals,Manchester United,Club Brugge,204
+quarter_finals,Manchester United,Borussia Dortmund,200
+quarter_finals,Manchester United,Sporting CP,168
+quarter_finals,Manchester United,Atletico Madrid,148
+quarter_finals,Manchester United,Roma,126
+quarter_finals,Manchester United,Real Betis,104
+quarter_finals,Manchester United,Porto,90
+quarter_finals,Manchester United,VfB Stuttgart,60
+quarter_finals,Manchester United,Galatasaray,48
+quarter_finals,Manchester United,RB Leipzig,37
+quarter_finals,Manchester United,PSV Eindhoven,36
+quarter_finals,Manchester United,Bodo/Glimt,29
+quarter_finals,Manchester United,Fenerbahce,25
+quarter_finals,Manchester United,Viking,23
+quarter_finals,Manchester United,Napoli,22
+quarter_finals,Manchester United,Villarreal,21
+quarter_finals,Manchester United,Shakhtar Donetsk,9
+quarter_finals,Manchester United,LASK,7
+quarter_finals,Manchester United,Lens,4
+quarter_finals,Manchester United,Feyenoord,3
+quarter_finals,Manchester United,Lille,3
+quarter_finals,Napoli,Real Madrid,233
+quarter_finals,Napoli,Paris Saint-Germain,227
+quarter_finals,Napoli,Arsenal,203
+quarter_finals,Napoli,Bayern Munich,190
+quarter_finals,Napoli,Barcelona,173
+quarter_finals,Napoli,Liverpool,131
+quarter_finals,Napoli,Manchester City,119
+quarter_finals,Napoli,Inter,95
+quarter_finals,Napoli,Borussia Dortmund,82
+quarter_finals,Napoli,Aston Villa,81
+quarter_finals,Napoli,Como,77
+quarter_finals,Napoli,Sporting CP,66
+quarter_finals,Napoli,Club Brugge,63
+quarter_finals,Napoli,Atletico Madrid,44
+quarter_finals,Napoli,Real Betis,32
+quarter_finals,Napoli,Roma,28
+quarter_finals,Napoli,Porto,26
+quarter_finals,Napoli,VfB Stuttgart,24
+quarter_finals,Napoli,Manchester United,22
+quarter_finals,Napoli,RB Leipzig,18
+quarter_finals,Napoli,Galatasaray,11
+quarter_finals,Napoli,Fenerbahce,10
+quarter_finals,Napoli,PSV Eindhoven,9
+quarter_finals,Napoli,Bodo/Glimt,8
+quarter_finals,Napoli,Villarreal,7
+quarter_finals,Napoli,LASK,4
+quarter_finals,Napoli,Lille,2
+quarter_finals,Napoli,Shakhtar Donetsk,2
+quarter_finals,Napoli,Feyenoord,1
+quarter_finals,Napoli,Lens,1
+quarter_finals,Napoli,Viking,1
+quarter_finals,PSV Eindhoven,Bayern Munich,309
+quarter_finals,PSV Eindhoven,Paris Saint-Germain,289
+quarter_finals,PSV Eindhoven,Arsenal,280
+quarter_finals,PSV Eindhoven,Barcelona,253
+quarter_finals,PSV Eindhoven,Real Madrid,239
+quarter_finals,PSV Eindhoven,Manchester City,171
+quarter_finals,PSV Eindhoven,Liverpool,132
+quarter_finals,PSV Eindhoven,Aston Villa,122
+quarter_finals,PSV Eindhoven,Borussia Dortmund,103
+quarter_finals,PSV Eindhoven,Inter,102
+quarter_finals,PSV Eindhoven,Club Brugge,91
+quarter_finals,PSV Eindhoven,Como,84
+quarter_finals,PSV Eindhoven,Sporting CP,67
+quarter_finals,PSV Eindhoven,Atletico Madrid,52
+quarter_finals,PSV Eindhoven,Manchester United,36
+quarter_finals,PSV Eindhoven,Real Betis,32
+quarter_finals,PSV Eindhoven,Roma,32
+quarter_finals,PSV Eindhoven,Porto,31
+quarter_finals,PSV Eindhoven,VfB Stuttgart,29
+quarter_finals,PSV Eindhoven,Galatasaray,26
+quarter_finals,PSV Eindhoven,RB Leipzig,20
+quarter_finals,PSV Eindhoven,Villarreal,14
+quarter_finals,PSV Eindhoven,Bodo/Glimt,13
+quarter_finals,PSV Eindhoven,Viking,12
+quarter_finals,PSV Eindhoven,Napoli,9
+quarter_finals,PSV Eindhoven,Shakhtar Donetsk,8
+quarter_finals,PSV Eindhoven,LASK,7
+quarter_finals,PSV Eindhoven,Fenerbahce,5
+quarter_finals,PSV Eindhoven,AEK Athens,1
+quarter_finals,PSV Eindhoven,Feyenoord,1
+quarter_finals,PSV Eindhoven,Lille,1
+quarter_finals,Paris Saint-Germain,Bayern Munich,3765
+quarter_finals,Paris Saint-Germain,Manchester City,3459
+quarter_finals,Paris Saint-Germain,Barcelona,3437
+quarter_finals,Paris Saint-Germain,Arsenal,2955
+quarter_finals,Paris Saint-Germain,Liverpool,2883
+quarter_finals,Paris Saint-Germain,Aston Villa,2678
+quarter_finals,Paris Saint-Germain,Inter,2536
+quarter_finals,Paris Saint-Germain,Borussia Dortmund,2040
+quarter_finals,Paris Saint-Germain,Como,2012
+quarter_finals,Paris Saint-Germain,Real Madrid,1990
+quarter_finals,Paris Saint-Germain,Club Brugge,1825
+quarter_finals,Paris Saint-Germain,Sporting CP,1706
+quarter_finals,Paris Saint-Germain,Real Betis,1094
+quarter_finals,Paris Saint-Germain,Atletico Madrid,1071
+quarter_finals,Paris Saint-Germain,Manchester United,690
+quarter_finals,Paris Saint-Germain,VfB Stuttgart,663
+quarter_finals,Paris Saint-Germain,Porto,626
+quarter_finals,Paris Saint-Germain,Roma,626
+quarter_finals,Paris Saint-Germain,RB Leipzig,389
+quarter_finals,Paris Saint-Germain,Galatasaray,336
+quarter_finals,Paris Saint-Germain,PSV Eindhoven,289
+quarter_finals,Paris Saint-Germain,Bodo/Glimt,238
+quarter_finals,Paris Saint-Germain,Napoli,227
+quarter_finals,Paris Saint-Germain,Villarreal,192
+quarter_finals,Paris Saint-Germain,Viking,178
+quarter_finals,Paris Saint-Germain,Fenerbahce,143
+quarter_finals,Paris Saint-Germain,LASK,87
+quarter_finals,Paris Saint-Germain,Shakhtar Donetsk,77
+quarter_finals,Paris Saint-Germain,Feyenoord,49
+quarter_finals,Paris Saint-Germain,Lens,38
+quarter_finals,Paris Saint-Germain,AEK Athens,21
+quarter_finals,Paris Saint-Germain,Lille,20
+quarter_finals,Paris Saint-Germain,Sabah,8
+quarter_finals,Porto,Bayern Munich,655
+quarter_finals,Porto,Arsenal,628
+quarter_finals,Porto,Paris Saint-Germain,626
+quarter_finals,Porto,Real Madrid,590
+quarter_finals,Porto,Barcelona,566
+quarter_finals,Porto,Manchester City,390
+quarter_finals,Porto,Aston Villa,283
+quarter_finals,Porto,Liverpool,282
+quarter_finals,Porto,Inter,274
+quarter_finals,Porto,Borussia Dortmund,240
+quarter_finals,Porto,Como,221
+quarter_finals,Porto,Club Brugge,207
+quarter_finals,Porto,Sporting CP,194
+quarter_finals,Porto,Atletico Madrid,157
+quarter_finals,Porto,Real Betis,110
+quarter_finals,Porto,Roma,108
+quarter_finals,Porto,Manchester United,90
+quarter_finals,Porto,VfB Stuttgart,68
+quarter_finals,Porto,Galatasaray,38
+quarter_finals,Porto,RB Leipzig,36
+quarter_finals,Porto,Bodo/Glimt,31
+quarter_finals,Porto,PSV Eindhoven,31
+quarter_finals,Porto,Villarreal,28
+quarter_finals,Porto,Napoli,26
+quarter_finals,Porto,Viking,20
+quarter_finals,Porto,Fenerbahce,11
+quarter_finals,Porto,LASK,10
+quarter_finals,Porto,Shakhtar Donetsk,7
+quarter_finals,Porto,AEK Athens,4
+quarter_finals,Porto,Feyenoord,3
+quarter_finals,Porto,Lens,3
+quarter_finals,Porto,Lille,2
+quarter_finals,Porto,Sabah,1
+quarter_finals,RB Leipzig,Arsenal,396
+quarter_finals,RB Leipzig,Paris Saint-Germain,389
+quarter_finals,RB Leipzig,Bayern Munich,368
+quarter_finals,RB Leipzig,Barcelona,337
+quarter_finals,RB Leipzig,Real Madrid,328
+quarter_finals,RB Leipzig,Manchester City,239
+quarter_finals,RB Leipzig,Liverpool,203
+quarter_finals,RB Leipzig,Aston Villa,175
+quarter_finals,RB Leipzig,Inter,153
+quarter_finals,RB Leipzig,Como,139
+quarter_finals,RB Leipzig,Borussia Dortmund,136
+quarter_finals,RB Leipzig,Club Brugge,123
+quarter_finals,RB Leipzig,Sporting CP,105
+quarter_finals,RB Leipzig,Atletico Madrid,87
+quarter_finals,RB Leipzig,Roma,66
+quarter_finals,RB Leipzig,Real Betis,57
+quarter_finals,RB Leipzig,VfB Stuttgart,46
+quarter_finals,RB Leipzig,Manchester United,37
+quarter_finals,RB Leipzig,Porto,36
+quarter_finals,RB Leipzig,Galatasaray,29
+quarter_finals,RB Leipzig,PSV Eindhoven,20
+quarter_finals,RB Leipzig,Napoli,18
+quarter_finals,RB Leipzig,Bodo/Glimt,16
+quarter_finals,RB Leipzig,Viking,15
+quarter_finals,RB Leipzig,Shakhtar Donetsk,12
+quarter_finals,RB Leipzig,Fenerbahce,7
+quarter_finals,RB Leipzig,LASK,6
+quarter_finals,RB Leipzig,Lens,6
+quarter_finals,RB Leipzig,Lille,6
+quarter_finals,RB Leipzig,Villarreal,6
+quarter_finals,RB Leipzig,AEK Athens,1
+quarter_finals,RB Leipzig,Sabah,1
+quarter_finals,Real Betis,Paris Saint-Germain,1094
+quarter_finals,Real Betis,Real Madrid,919
+quarter_finals,Real Betis,Arsenal,879
+quarter_finals,Real Betis,Barcelona,745
+quarter_finals,Real Betis,Bayern Munich,685
+quarter_finals,Real Betis,Manchester City,452
+quarter_finals,Real Betis,Liverpool,334
+quarter_finals,Real Betis,Aston Villa,326
+quarter_finals,Real Betis,Inter,267
+quarter_finals,Real Betis,Borussia Dortmund,249
+quarter_finals,Real Betis,Club Brugge,245
+quarter_finals,Real Betis,Como,231
+quarter_finals,Real Betis,Sporting CP,212
+quarter_finals,Real Betis,Atletico Madrid,189
+quarter_finals,Real Betis,Roma,162
+quarter_finals,Real Betis,Porto,110
+quarter_finals,Real Betis,Manchester United,104
+quarter_finals,Real Betis,VfB Stuttgart,82
+quarter_finals,Real Betis,RB Leipzig,57
+quarter_finals,Real Betis,Galatasaray,55
+quarter_finals,Real Betis,Bodo/Glimt,39
+quarter_finals,Real Betis,Viking,36
+quarter_finals,Real Betis,Villarreal,35
+quarter_finals,Real Betis,Napoli,32
+quarter_finals,Real Betis,PSV Eindhoven,32
+quarter_finals,Real Betis,Fenerbahce,24
+quarter_finals,Real Betis,LASK,8
+quarter_finals,Real Betis,Shakhtar Donetsk,7
+quarter_finals,Real Betis,Feyenoord,6
+quarter_finals,Real Betis,Lens,4
+quarter_finals,Real Betis,AEK Athens,3
+quarter_finals,Real Betis,Sabah,2
+quarter_finals,Real Betis,Lille,1
+quarter_finals,Real Madrid,Bayern Munich,4060
+quarter_finals,Real Madrid,Barcelona,3692
+quarter_finals,Real Madrid,Arsenal,3497
+quarter_finals,Real Madrid,Manchester City,3391
+quarter_finals,Real Madrid,Liverpool,2729
+quarter_finals,Real Madrid,Aston Villa,2480
+quarter_finals,Real Madrid,Inter,2305
+quarter_finals,Real Madrid,Paris Saint-Germain,1990
+quarter_finals,Real Madrid,Como,1890
+quarter_finals,Real Madrid,Borussia Dortmund,1848
+quarter_finals,Real Madrid,Club Brugge,1720
+quarter_finals,Real Madrid,Sporting CP,1575
+quarter_finals,Real Madrid,Atletico Madrid,925
+quarter_finals,Real Madrid,Real Betis,919
+quarter_finals,Real Madrid,Roma,711
+quarter_finals,Real Madrid,VfB Stuttgart,633
+quarter_finals,Real Madrid,Manchester United,600
+quarter_finals,Real Madrid,Porto,590
+quarter_finals,Real Madrid,Galatasaray,340
+quarter_finals,Real Madrid,RB Leipzig,328
+quarter_finals,Real Madrid,PSV Eindhoven,239
+quarter_finals,Real Madrid,Bodo/Glimt,233
+quarter_finals,Real Madrid,Napoli,233
+quarter_finals,Real Madrid,Villarreal,196
+quarter_finals,Real Madrid,Viking,159
+quarter_finals,Real Madrid,Fenerbahce,133
+quarter_finals,Real Madrid,Shakhtar Donetsk,77
+quarter_finals,Real Madrid,LASK,67
+quarter_finals,Real Madrid,Feyenoord,47
+quarter_finals,Real Madrid,Lens,33
+quarter_finals,Real Madrid,Lille,22
+quarter_finals,Real Madrid,AEK Athens,20
+quarter_finals,Real Madrid,Sabah,2
+quarter_finals,Roma,Bayern Munich,808
+quarter_finals,Roma,Arsenal,761
+quarter_finals,Roma,Barcelona,717
+quarter_finals,Roma,Real Madrid,711
+quarter_finals,Roma,Paris Saint-Germain,626
+quarter_finals,Roma,Manchester City,520
+quarter_finals,Roma,Liverpool,438
+quarter_finals,Roma,Aston Villa,382
+quarter_finals,Roma,Inter,361
+quarter_finals,Roma,Borussia Dortmund,293
+quarter_finals,Roma,Como,279
+quarter_finals,Roma,Sporting CP,249
+quarter_finals,Roma,Club Brugge,234
+quarter_finals,Roma,Atletico Madrid,178
+quarter_finals,Roma,Real Betis,162
+quarter_finals,Roma,Manchester United,126
+quarter_finals,Roma,Porto,108
+quarter_finals,Roma,VfB Stuttgart,100
+quarter_finals,Roma,Galatasaray,66
+quarter_finals,Roma,RB Leipzig,66
+quarter_finals,Roma,Villarreal,40
+quarter_finals,Roma,Bodo/Glimt,37
+quarter_finals,Roma,PSV Eindhoven,32
+quarter_finals,Roma,Fenerbahce,30
+quarter_finals,Roma,Napoli,28
+quarter_finals,Roma,Viking,25
+quarter_finals,Roma,LASK,13
+quarter_finals,Roma,Shakhtar Donetsk,13
+quarter_finals,Roma,Feyenoord,6
+quarter_finals,Roma,Lens,4
+quarter_finals,Roma,Lille,1
+quarter_finals,Roma,Sabah,1
+quarter_finals,Sabah,Paris Saint-Germain,8
+quarter_finals,Sabah,Arsenal,2
+quarter_finals,Sabah,Barcelona,2
+quarter_finals,Sabah,Inter,2
+quarter_finals,Sabah,Real Betis,2
+quarter_finals,Sabah,Real Madrid,2
+quarter_finals,Sabah,Atletico Madrid,1
+quarter_finals,Sabah,Bayern Munich,1
+quarter_finals,Sabah,Bodo/Glimt,1
+quarter_finals,Sabah,Club Brugge,1
+quarter_finals,Sabah,Como,1
+quarter_finals,Sabah,Galatasaray,1
+quarter_finals,Sabah,Liverpool,1
+quarter_finals,Sabah,Manchester City,1
+quarter_finals,Sabah,Porto,1
+quarter_finals,Sabah,RB Leipzig,1
+quarter_finals,Sabah,Roma,1
+quarter_finals,Sabah,Sporting CP,1
+quarter_finals,Shakhtar Donetsk,Arsenal,83
+quarter_finals,Shakhtar Donetsk,Barcelona,82
+quarter_finals,Shakhtar Donetsk,Bayern Munich,82
+quarter_finals,Shakhtar Donetsk,Paris Saint-Germain,77
+quarter_finals,Shakhtar Donetsk,Real Madrid,77
+quarter_finals,Shakhtar Donetsk,Manchester City,45
+quarter_finals,Shakhtar Donetsk,Inter,34
+quarter_finals,Shakhtar Donetsk,Liverpool,31
+quarter_finals,Shakhtar Donetsk,Sporting CP,29
+quarter_finals,Shakhtar Donetsk,Borussia Dortmund,28
+quarter_finals,Shakhtar Donetsk,Aston Villa,25
+quarter_finals,Shakhtar Donetsk,Como,24
+quarter_finals,Shakhtar Donetsk,Club Brugge,20
+quarter_finals,Shakhtar Donetsk,Atletico Madrid,19
+quarter_finals,Shakhtar Donetsk,VfB Stuttgart,14
+quarter_finals,Shakhtar Donetsk,Roma,13
+quarter_finals,Shakhtar Donetsk,RB Leipzig,12
+quarter_finals,Shakhtar Donetsk,Manchester United,9
+quarter_finals,Shakhtar Donetsk,PSV Eindhoven,8
+quarter_finals,Shakhtar Donetsk,Porto,7
+quarter_finals,Shakhtar Donetsk,Real Betis,7
+quarter_finals,Shakhtar Donetsk,Galatasaray,4
+quarter_finals,Shakhtar Donetsk,Bodo/Glimt,3
+quarter_finals,Shakhtar Donetsk,Viking,3
+quarter_finals,Shakhtar Donetsk,Villarreal,3
+quarter_finals,Shakhtar Donetsk,Feyenoord,2
+quarter_finals,Shakhtar Donetsk,LASK,2
+quarter_finals,Shakhtar Donetsk,Napoli,2
+quarter_finals,Shakhtar Donetsk,Fenerbahce,1
+quarter_finals,Shakhtar Donetsk,Lens,1
+quarter_finals,Slavia Praha,Manchester City,2
+quarter_finals,Slavia Praha,Arsenal,1
+quarter_finals,Slavia Praha,Borussia Dortmund,1
+quarter_finals,Sporting CP,Paris Saint-Germain,1706
+quarter_finals,Sporting CP,Arsenal,1653
+quarter_finals,Sporting CP,Real Madrid,1575
+quarter_finals,Sporting CP,Bayern Munich,1443
+quarter_finals,Sporting CP,Barcelona,1134
+quarter_finals,Sporting CP,Manchester City,648
+quarter_finals,Sporting CP,Liverpool,624
+quarter_finals,Sporting CP,Aston Villa,553
+quarter_finals,Sporting CP,Inter,489
+quarter_finals,Sporting CP,Como,434
+quarter_finals,Sporting CP,Borussia Dortmund,417
+quarter_finals,Sporting CP,Club Brugge,394
+quarter_finals,Sporting CP,Atletico Madrid,269
+quarter_finals,Sporting CP,Roma,249
+quarter_finals,Sporting CP,Real Betis,212
+quarter_finals,Sporting CP,Porto,194
+quarter_finals,Sporting CP,Manchester United,168
+quarter_finals,Sporting CP,VfB Stuttgart,158
+quarter_finals,Sporting CP,RB Leipzig,105
+quarter_finals,Sporting CP,Galatasaray,93
+quarter_finals,Sporting CP,Bodo/Glimt,74
+quarter_finals,Sporting CP,PSV Eindhoven,67
+quarter_finals,Sporting CP,Napoli,66
+quarter_finals,Sporting CP,Villarreal,51
+quarter_finals,Sporting CP,Viking,47
+quarter_finals,Sporting CP,Fenerbahce,43
+quarter_finals,Sporting CP,Shakhtar Donetsk,29
+quarter_finals,Sporting CP,LASK,22
+quarter_finals,Sporting CP,AEK Athens,7
+quarter_finals,Sporting CP,Lille,7
+quarter_finals,Sporting CP,Feyenoord,6
+quarter_finals,Sporting CP,Lens,2
+quarter_finals,Sporting CP,Sabah,1
+quarter_finals,VfB Stuttgart,Paris Saint-Germain,663
+quarter_finals,VfB Stuttgart,Real Madrid,633
+quarter_finals,VfB Stuttgart,Arsenal,620
+quarter_finals,VfB Stuttgart,Bayern Munich,515
+quarter_finals,VfB Stuttgart,Barcelona,466
+quarter_finals,VfB Stuttgart,Manchester City,301
+quarter_finals,VfB Stuttgart,Liverpool,241
+quarter_finals,VfB Stuttgart,Inter,201
+quarter_finals,VfB Stuttgart,Aston Villa,194
+quarter_finals,VfB Stuttgart,Como,170
+quarter_finals,VfB Stuttgart,Sporting CP,158
+quarter_finals,VfB Stuttgart,Borussia Dortmund,149
+quarter_finals,VfB Stuttgart,Club Brugge,129
+quarter_finals,VfB Stuttgart,Atletico Madrid,116
+quarter_finals,VfB Stuttgart,Roma,100
+quarter_finals,VfB Stuttgart,Real Betis,82
+quarter_finals,VfB Stuttgart,Porto,68
+quarter_finals,VfB Stuttgart,Manchester United,60
+quarter_finals,VfB Stuttgart,RB Leipzig,46
+quarter_finals,VfB Stuttgart,Galatasaray,33
+quarter_finals,VfB Stuttgart,PSV Eindhoven,29
+quarter_finals,VfB Stuttgart,Napoli,24
+quarter_finals,VfB Stuttgart,Villarreal,24
+quarter_finals,VfB Stuttgart,Fenerbahce,19
+quarter_finals,VfB Stuttgart,Bodo/Glimt,18
+quarter_finals,VfB Stuttgart,Viking,17
+quarter_finals,VfB Stuttgart,Shakhtar Donetsk,14
+quarter_finals,VfB Stuttgart,LASK,9
+quarter_finals,VfB Stuttgart,Feyenoord,2
+quarter_finals,VfB Stuttgart,Lens,1
+quarter_finals,VfB Stuttgart,Lille,1
+quarter_finals,Viking,Arsenal,195
+quarter_finals,Viking,Paris Saint-Germain,178
+quarter_finals,Viking,Real Madrid,159
+quarter_finals,Viking,Barcelona,145
+quarter_finals,Viking,Bayern Munich,133
+quarter_finals,Viking,Manchester City,117
+quarter_finals,Viking,Liverpool,83
+quarter_finals,Viking,Aston Villa,66
+quarter_finals,Viking,Como,58
+quarter_finals,Viking,Inter,51
+quarter_finals,Viking,Borussia Dortmund,49
+quarter_finals,Viking,Sporting CP,47
+quarter_finals,Viking,Club Brugge,43
+quarter_finals,Viking,Real Betis,36
+quarter_finals,Viking,Atletico Madrid,26
+quarter_finals,Viking,Roma,25
+quarter_finals,Viking,Manchester United,23
+quarter_finals,Viking,Porto,20
+quarter_finals,Viking,VfB Stuttgart,17
+quarter_finals,Viking,RB Leipzig,15
+quarter_finals,Viking,PSV Eindhoven,12
+quarter_finals,Viking,Galatasaray,8
+quarter_finals,Viking,Bodo/Glimt,6
+quarter_finals,Viking,Fenerbahce,6
+quarter_finals,Viking,LASK,4
+quarter_finals,Viking,Villarreal,4
+quarter_finals,Viking,Shakhtar Donetsk,3
+quarter_finals,Viking,Feyenoord,1
+quarter_finals,Viking,Lens,1
+quarter_finals,Viking,Napoli,1
+quarter_finals,Villarreal,Arsenal,214
+quarter_finals,Villarreal,Bayern Munich,209
+quarter_finals,Villarreal,Real Madrid,196
+quarter_finals,Villarreal,Paris Saint-Germain,192
+quarter_finals,Villarreal,Barcelona,166
+quarter_finals,Villarreal,Manchester City,113
+quarter_finals,Villarreal,Liverpool,96
+quarter_finals,Villarreal,Inter,84
+quarter_finals,Villarreal,Aston Villa,69
+quarter_finals,Villarreal,Como,69
+quarter_finals,Villarreal,Borussia Dortmund,66
+quarter_finals,Villarreal,Atletico Madrid,54
+quarter_finals,Villarreal,Club Brugge,52
+quarter_finals,Villarreal,Sporting CP,51
+quarter_finals,Villarreal,Roma,40
+quarter_finals,Villarreal,Real Betis,35
+quarter_finals,Villarreal,Porto,28
+quarter_finals,Villarreal,VfB Stuttgart,24
+quarter_finals,Villarreal,Manchester United,21
+quarter_finals,Villarreal,Galatasaray,19
+quarter_finals,Villarreal,PSV Eindhoven,14
+quarter_finals,Villarreal,Bodo/Glimt,8
+quarter_finals,Villarreal,Napoli,7
+quarter_finals,Villarreal,RB Leipzig,6
+quarter_finals,Villarreal,Fenerbahce,4
+quarter_finals,Villarreal,LASK,4
+quarter_finals,Villarreal,Viking,4
+quarter_finals,Villarreal,Feyenoord,3
+quarter_finals,Villarreal,Lens,3
+quarter_finals,Villarreal,Shakhtar Donetsk,3
+quarter_finals,Villarreal,AEK Athens,1
+semi_finals,AEK Athens,Arsenal,5
+semi_finals,AEK Athens,Paris Saint-Germain,5
+semi_finals,AEK Athens,Real Madrid,3
+semi_finals,AEK Athens,Barcelona,2
+semi_finals,AEK Athens,Bayern Munich,2
+semi_finals,AEK Athens,Sporting CP,2
+semi_finals,AEK Athens,Inter,1
+semi_finals,AEK Athens,Liverpool,1
+semi_finals,AEK Athens,Manchester City,1
+semi_finals,AEK Athens,Manchester United,1
+semi_finals,AEK Athens,Porto,1
+semi_finals,AEK Athens,Real Betis,1
+semi_finals,Arsenal,Real Madrid,4346
+semi_finals,Arsenal,Bayern Munich,4280
+semi_finals,Arsenal,Paris Saint-Germain,4017
+semi_finals,Arsenal,Barcelona,3717
+semi_finals,Arsenal,Manchester City,2143
+semi_finals,Arsenal,Liverpool,1454
+semi_finals,Arsenal,Inter,1214
+semi_finals,Arsenal,Aston Villa,1144
+semi_finals,Arsenal,Como,859
+semi_finals,Arsenal,Borussia Dortmund,832
+semi_finals,Arsenal,Sporting CP,714
+semi_finals,Arsenal,Club Brugge,680
+semi_finals,Arsenal,Atletico Madrid,564
+semi_finals,Arsenal,Roma,464
+semi_finals,Arsenal,Manchester United,327
+semi_finals,Arsenal,Porto,316
+semi_finals,Arsenal,Real Betis,272
+semi_finals,Arsenal,VfB Stuttgart,169
+semi_finals,Arsenal,RB Leipzig,161
+semi_finals,Arsenal,PSV Eindhoven,117
+semi_finals,Arsenal,Galatasaray,109
+semi_finals,Arsenal,Napoli,90
+semi_finals,Arsenal,Bodo/Glimt,77
+semi_finals,Arsenal,Viking,54
+semi_finals,Arsenal,Villarreal,50
+semi_finals,Arsenal,Fenerbahce,40
+semi_finals,Arsenal,Shakhtar Donetsk,15
+semi_finals,Arsenal,LASK,14
+semi_finals,Arsenal,Feyenoord,9
+semi_finals,Arsenal,AEK Athens,5
+semi_finals,Arsenal,Lens,5
+semi_finals,Arsenal,Lille,4
+semi_finals,Aston Villa,Arsenal,1144
+semi_finals,Aston Villa,Bayern Munich,1074
+semi_finals,Aston Villa,Paris Saint-Germain,938
+semi_finals,Aston Villa,Barcelona,891
+semi_finals,Aston Villa,Real Madrid,889
+semi_finals,Aston Villa,Manchester City,515
+semi_finals,Aston Villa,Liverpool,358
+semi_finals,Aston Villa,Inter,299
+semi_finals,Aston Villa,Como,223
+semi_finals,Aston Villa,Borussia Dortmund,166
+semi_finals,Aston Villa,Atletico Madrid,134
+semi_finals,Aston Villa,Sporting CP,133
+semi_finals,Aston Villa,Club Brugge,132
+semi_finals,Aston Villa,Roma,100
+semi_finals,Aston Villa,Porto,80
+semi_finals,Aston Villa,Real Betis,71
+semi_finals,Aston Villa,Manchester United,69
+semi_finals,Aston Villa,VfB Stuttgart,41
+semi_finals,Aston Villa,RB Leipzig,32
+semi_finals,Aston Villa,PSV Eindhoven,26
+semi_finals,Aston Villa,Bodo/Glimt,24
+semi_finals,Aston Villa,Galatasaray,24
+semi_finals,Aston Villa,Napoli,16
+semi_finals,Aston Villa,Villarreal,13
+semi_finals,Aston Villa,Fenerbahce,8
+semi_finals,Aston Villa,Viking,7
+semi_finals,Aston Villa,Shakhtar Donetsk,5
+semi_finals,Aston Villa,Feyenoord,2
+semi_finals,Aston Villa,LASK,2
+semi_finals,Aston Villa,Lille,2
+semi_finals,Aston Villa,Lens,1
+semi_finals,Aston Villa,Sabah,1
+semi_finals,Atletico Madrid,Arsenal,564
+semi_finals,Atletico Madrid,Bayern Munich,510
+semi_finals,Atletico Madrid,Paris Saint-Germain,452
+semi_finals,Atletico Madrid,Real Madrid,451
+semi_finals,Atletico Madrid,Barcelona,399
+semi_finals,Atletico Madrid,Manchester City,242
+semi_finals,Atletico Madrid,Liverpool,167
+semi_finals,Atletico Madrid,Inter,151
+semi_finals,Atletico Madrid,Aston Villa,134
+semi_finals,Atletico Madrid,Como,104
+semi_finals,Atletico Madrid,Borussia Dortmund,102
+semi_finals,Atletico Madrid,Sporting CP,95
+semi_finals,Atletico Madrid,Club Brugge,61
+semi_finals,Atletico Madrid,Porto,53
+semi_finals,Atletico Madrid,Roma,47
+semi_finals,Atletico Madrid,Manchester United,40
+semi_finals,Atletico Madrid,Real Betis,38
+semi_finals,Atletico Madrid,RB Leipzig,22
+semi_finals,Atletico Madrid,VfB Stuttgart,19
+semi_finals,Atletico Madrid,Galatasaray,18
+semi_finals,Atletico Madrid,Napoli,10
+semi_finals,Atletico Madrid,Villarreal,8
+semi_finals,Atletico Madrid,Bodo/Glimt,6
+semi_finals,Atletico Madrid,PSV Eindhoven,6
+semi_finals,Atletico Madrid,Fenerbahce,5
+semi_finals,Atletico Madrid,Feyenoord,2
+semi_finals,Atletico Madrid,Lens,2
+semi_finals,Atletico Madrid,Shakhtar Donetsk,2
+semi_finals,Atletico Madrid,Viking,2
+semi_finals,Atletico Madrid,LASK,1
+semi_finals,Atletico Madrid,Lille,1
+semi_finals,Barcelona,Arsenal,3717
+semi_finals,Barcelona,Paris Saint-Germain,3533
+semi_finals,Barcelona,Real Madrid,3107
+semi_finals,Barcelona,Bayern Munich,3067
+semi_finals,Barcelona,Manchester City,1510
+semi_finals,Barcelona,Liverpool,1035
+semi_finals,Barcelona,Inter,901
+semi_finals,Barcelona,Aston Villa,891
+semi_finals,Barcelona,Borussia Dortmund,686
+semi_finals,Barcelona,Como,579
+semi_finals,Barcelona,Sporting CP,523
+semi_finals,Barcelona,Club Brugge,466
+semi_finals,Barcelona,Atletico Madrid,399
+semi_finals,Barcelona,Roma,338
+semi_finals,Barcelona,Real Betis,270
+semi_finals,Barcelona,Manchester United,205
+semi_finals,Barcelona,Porto,205
+semi_finals,Barcelona,VfB Stuttgart,136
+semi_finals,Barcelona,RB Leipzig,127
+semi_finals,Barcelona,Galatasaray,102
+semi_finals,Barcelona,PSV Eindhoven,80
+semi_finals,Barcelona,Napoli,72
+semi_finals,Barcelona,Villarreal,56
+semi_finals,Barcelona,Bodo/Glimt,52
+semi_finals,Barcelona,Viking,51
+semi_finals,Barcelona,Fenerbahce,29
+semi_finals,Barcelona,Shakhtar Donetsk,16
+semi_finals,Barcelona,LASK,10
+semi_finals,Barcelona,Lille,5
+semi_finals,Barcelona,Lens,4
+semi_finals,Barcelona,AEK Athens,2
+semi_finals,Barcelona,Feyenoord,2
+semi_finals,Barcelona,Slavia Praha,1
+semi_finals,Bayern Munich,Arsenal,4280
+semi_finals,Bayern Munich,Paris Saint-Germain,4137
+semi_finals,Bayern Munich,Real Madrid,3600
+semi_finals,Bayern Munich,Barcelona,3067
+semi_finals,Bayern Munich,Manchester City,1919
+semi_finals,Bayern Munich,Liverpool,1261
+semi_finals,Bayern Munich,Inter,1139
+semi_finals,Bayern Munich,Aston Villa,1074
+semi_finals,Bayern Munich,Como,782
+semi_finals,Bayern Munich,Borussia Dortmund,734
+semi_finals,Bayern Munich,Sporting CP,670
+semi_finals,Bayern Munich,Club Brugge,592
+semi_finals,Bayern Munich,Atletico Madrid,510
+semi_finals,Bayern Munich,Roma,363
+semi_finals,Bayern Munich,Porto,309
+semi_finals,Bayern Munich,Manchester United,257
+semi_finals,Bayern Munich,Real Betis,250
+semi_finals,Bayern Munich,VfB Stuttgart,164
+semi_finals,Bayern Munich,RB Leipzig,147
+semi_finals,Bayern Munich,PSV Eindhoven,97
+semi_finals,Bayern Munich,Galatasaray,85
+semi_finals,Bayern Munich,Napoli,76
+semi_finals,Bayern Munich,Viking,63
+semi_finals,Bayern Munich,Bodo/Glimt,61
+semi_finals,Bayern Munich,Villarreal,53
+semi_finals,Bayern Munich,Fenerbahce,36
+semi_finals,Bayern Munich,LASK,17
+semi_finals,Bayern Munich,Feyenoord,11
+semi_finals,Bayern Munich,Shakhtar Donetsk,10
+semi_finals,Bayern Munich,Lens,9
+semi_finals,Bayern Munich,Lille,4
+semi_finals,Bayern Munich,AEK Athens,2
+semi_finals,Bodo/Glimt,Arsenal,77
+semi_finals,Bodo/Glimt,Bayern Munich,61
+semi_finals,Bodo/Glimt,Paris Saint-Germain,56
+semi_finals,Bodo/Glimt,Barcelona,52
+semi_finals,Bodo/Glimt,Real Madrid,51
+semi_finals,Bodo/Glimt,Manchester City,36
+semi_finals,Bodo/Glimt,Aston Villa,24
+semi_finals,Bodo/Glimt,Inter,22
+semi_finals,Bodo/Glimt,Liverpool,18
+semi_finals,Bodo/Glimt,Sporting CP,18
+semi_finals,Bodo/Glimt,Borussia Dortmund,15
+semi_finals,Bodo/Glimt,Como,13
+semi_finals,Bodo/Glimt,Club Brugge,9
+semi_finals,Bodo/Glimt,Atletico Madrid,6
+semi_finals,Bodo/Glimt,Manchester United,6
+semi_finals,Bodo/Glimt,Porto,5
+semi_finals,Bodo/Glimt,Real Betis,5
+semi_finals,Bodo/Glimt,Roma,4
+semi_finals,Bodo/Glimt,Galatasaray,3
+semi_finals,Bodo/Glimt,Napoli,2
+semi_finals,Bodo/Glimt,PSV Eindhoven,1
+semi_finals,Bodo/Glimt,Shakhtar Donetsk,1
+semi_finals,Bodo/Glimt,VfB Stuttgart,1
+semi_finals,Borussia Dortmund,Arsenal,832
+semi_finals,Borussia Dortmund,Bayern Munich,734
+semi_finals,Borussia Dortmund,Paris Saint-Germain,701
+semi_finals,Borussia Dortmund,Barcelona,686
+semi_finals,Borussia Dortmund,Real Madrid,669
+semi_finals,Borussia Dortmund,Manchester City,371
+semi_finals,Borussia Dortmund,Liverpool,235
+semi_finals,Borussia Dortmund,Inter,225
+semi_finals,Borussia Dortmund,Aston Villa,166
+semi_finals,Borussia Dortmund,Como,149
+semi_finals,Borussia Dortmund,Sporting CP,128
+semi_finals,Borussia Dortmund,Club Brugge,115
+semi_finals,Borussia Dortmund,Atletico Madrid,102
+semi_finals,Borussia Dortmund,Roma,81
+semi_finals,Borussia Dortmund,Porto,67
+semi_finals,Borussia Dortmund,Real Betis,56
+semi_finals,Borussia Dortmund,Manchester United,43
+semi_finals,Borussia Dortmund,VfB Stuttgart,35
+semi_finals,Borussia Dortmund,RB Leipzig,31
+semi_finals,Borussia Dortmund,Galatasaray,20
+semi_finals,Borussia Dortmund,PSV Eindhoven,17
+semi_finals,Borussia Dortmund,Bodo/Glimt,15
+semi_finals,Borussia Dortmund,Fenerbahce,15
+semi_finals,Borussia Dortmund,Napoli,14
+semi_finals,Borussia Dortmund,Viking,8
+semi_finals,Borussia Dortmund,Villarreal,7
+semi_finals,Borussia Dortmund,Lens,3
+semi_finals,Borussia Dortmund,Feyenoord,2
+semi_finals,Borussia Dortmund,LASK,2
+semi_finals,Borussia Dortmund,Lille,2
+semi_finals,Borussia Dortmund,Shakhtar Donetsk,2
+semi_finals,Club Brugge,Arsenal,680
+semi_finals,Club Brugge,Bayern Munich,592
+semi_finals,Club Brugge,Paris Saint-Germain,580
+semi_finals,Club Brugge,Real Madrid,511
+semi_finals,Club Brugge,Barcelona,466
+semi_finals,Club Brugge,Manchester City,279
+semi_finals,Club Brugge,Liverpool,159
+semi_finals,Club Brugge,Inter,148
+semi_finals,Club Brugge,Aston Villa,132
+semi_finals,Club Brugge,Borussia Dortmund,115
+semi_finals,Club Brugge,Como,115
+semi_finals,Club Brugge,Sporting CP,81
+semi_finals,Club Brugge,Atletico Madrid,61
+semi_finals,Club Brugge,Roma,60
+semi_finals,Club Brugge,Porto,44
+semi_finals,Club Brugge,Real Betis,30
+semi_finals,Club Brugge,Manchester United,28
+semi_finals,Club Brugge,RB Leipzig,21
+semi_finals,Club Brugge,VfB Stuttgart,19
+semi_finals,Club Brugge,Galatasaray,15
+semi_finals,Club Brugge,PSV Eindhoven,11
+semi_finals,Club Brugge,Bodo/Glimt,9
+semi_finals,Club Brugge,Villarreal,9
+semi_finals,Club Brugge,Fenerbahce,8
+semi_finals,Club Brugge,Napoli,6
+semi_finals,Club Brugge,Viking,5
+semi_finals,Club Brugge,LASK,3
+semi_finals,Club Brugge,Shakhtar Donetsk,2
+semi_finals,Club Brugge,Feyenoord,1
+semi_finals,Como,Arsenal,859
+semi_finals,Como,Bayern Munich,782
+semi_finals,Como,Real Madrid,690
+semi_finals,Como,Paris Saint-Germain,610
+semi_finals,Como,Barcelona,579
+semi_finals,Como,Manchester City,335
+semi_finals,Como,Liverpool,266
+semi_finals,Como,Aston Villa,223
+semi_finals,Como,Inter,200
+semi_finals,Como,Borussia Dortmund,149
+semi_finals,Como,Sporting CP,130
+semi_finals,Como,Club Brugge,115
+semi_finals,Como,Atletico Madrid,104
+semi_finals,Como,Roma,76
+semi_finals,Como,Manchester United,50
+semi_finals,Como,Porto,50
+semi_finals,Como,Real Betis,46
+semi_finals,Como,VfB Stuttgart,27
+semi_finals,Como,RB Leipzig,25
+semi_finals,Como,PSV Eindhoven,17
+semi_finals,Como,Bodo/Glimt,13
+semi_finals,Como,Galatasaray,11
+semi_finals,Como,Villarreal,9
+semi_finals,Como,Napoli,8
+semi_finals,Como,Fenerbahce,6
+semi_finals,Como,Viking,6
+semi_finals,Como,Feyenoord,4
+semi_finals,Como,LASK,4
+semi_finals,Fenerbahce,Arsenal,40
+semi_finals,Fenerbahce,Bayern Munich,36
+semi_finals,Fenerbahce,Real Madrid,35
+semi_finals,Fenerbahce,Paris Saint-Germain,33
+semi_finals,Fenerbahce,Barcelona,29
+semi_finals,Fenerbahce,Manchester City,21
+semi_finals,Fenerbahce,Borussia Dortmund,15
+semi_finals,Fenerbahce,Aston Villa,8
+semi_finals,Fenerbahce,Club Brugge,8
+semi_finals,Fenerbahce,Como,6
+semi_finals,Fenerbahce,Inter,6
+semi_finals,Fenerbahce,Roma,6
+semi_finals,Fenerbahce,Sporting CP,6
+semi_finals,Fenerbahce,Atletico Madrid,5
+semi_finals,Fenerbahce,Liverpool,5
+semi_finals,Fenerbahce,Porto,2
+semi_finals,Fenerbahce,Galatasaray,1
+semi_finals,Fenerbahce,Manchester United,1
+semi_finals,Fenerbahce,RB Leipzig,1
+semi_finals,Fenerbahce,Real Betis,1
+semi_finals,Fenerbahce,Viking,1
+semi_finals,Feyenoord,Bayern Munich,11
+semi_finals,Feyenoord,Arsenal,9
+semi_finals,Feyenoord,Real Madrid,7
+semi_finals,Feyenoord,Paris Saint-Germain,5
+semi_finals,Feyenoord,Como,4
+semi_finals,Feyenoord,Aston Villa,2
+semi_finals,Feyenoord,Atletico Madrid,2
+semi_finals,Feyenoord,Barcelona,2
+semi_finals,Feyenoord,Borussia Dortmund,2
+semi_finals,Feyenoord,Inter,2
+semi_finals,Feyenoord,Liverpool,2
+semi_finals,Feyenoord,Club Brugge,1
+semi_finals,Feyenoord,Galatasaray,1
+semi_finals,Feyenoord,Manchester City,1
+semi_finals,Feyenoord,Manchester United,1
+semi_finals,Feyenoord,PSV Eindhoven,1
+semi_finals,Feyenoord,Roma,1
+semi_finals,Feyenoord,Sporting CP,1
+semi_finals,Galatasaray,Arsenal,109
+semi_finals,Galatasaray,Barcelona,102
+semi_finals,Galatasaray,Paris Saint-Germain,86
+semi_finals,Galatasaray,Bayern Munich,85
+semi_finals,Galatasaray,Real Madrid,79
+semi_finals,Galatasaray,Manchester City,47
+semi_finals,Galatasaray,Liverpool,36
+semi_finals,Galatasaray,Aston Villa,24
+semi_finals,Galatasaray,Inter,24
+semi_finals,Galatasaray,Borussia Dortmund,20
+semi_finals,Galatasaray,Atletico Madrid,18
+semi_finals,Galatasaray,Club Brugge,15
+semi_finals,Galatasaray,Roma,13
+semi_finals,Galatasaray,Sporting CP,13
+semi_finals,Galatasaray,Como,11
+semi_finals,Galatasaray,Porto,11
+semi_finals,Galatasaray,Real Betis,9
+semi_finals,Galatasaray,Manchester United,8
+semi_finals,Galatasaray,VfB Stuttgart,5
+semi_finals,Galatasaray,Bodo/Glimt,3
+semi_finals,Galatasaray,Napoli,2
+semi_finals,Galatasaray,PSV Eindhoven,2
+semi_finals,Galatasaray,RB Leipzig,2
+semi_finals,Galatasaray,Viking,2
+semi_finals,Galatasaray,Fenerbahce,1
+semi_finals,Galatasaray,Feyenoord,1
+semi_finals,Galatasaray,Villarreal,1
+semi_finals,Inter,Arsenal,1214
+semi_finals,Inter,Bayern Munich,1139
+semi_finals,Inter,Paris Saint-Germain,973
+semi_finals,Inter,Real Madrid,913
+semi_finals,Inter,Barcelona,901
+semi_finals,Inter,Manchester City,523
+semi_finals,Inter,Liverpool,344
+semi_finals,Inter,Aston Villa,299
+semi_finals,Inter,Borussia Dortmund,225
+semi_finals,Inter,Sporting CP,211
+semi_finals,Inter,Como,200
+semi_finals,Inter,Atletico Madrid,151
+semi_finals,Inter,Club Brugge,148
+semi_finals,Inter,Roma,110
+semi_finals,Inter,Real Betis,79
+semi_finals,Inter,Manchester United,78
+semi_finals,Inter,Porto,69
+semi_finals,Inter,RB Leipzig,38
+semi_finals,Inter,VfB Stuttgart,34
+semi_finals,Inter,PSV Eindhoven,29
+semi_finals,Inter,Galatasaray,24
+semi_finals,Inter,Bodo/Glimt,22
+semi_finals,Inter,Napoli,22
+semi_finals,Inter,Villarreal,17
+semi_finals,Inter,Viking,11
+semi_finals,Inter,Shakhtar Donetsk,7
+semi_finals,Inter,Fenerbahce,6
+semi_finals,Inter,LASK,3
+semi_finals,Inter,Lens,3
+semi_finals,Inter,Feyenoord,2
+semi_finals,Inter,AEK Athens,1
+semi_finals,Inter,Lille,1
+semi_finals,LASK,Bayern Munich,17
+semi_finals,LASK,Arsenal,14
+semi_finals,LASK,Barcelona,10
+semi_finals,LASK,Paris Saint-Germain,10
+semi_finals,LASK,Real Madrid,10
+semi_finals,LASK,Liverpool,8
+semi_finals,LASK,Manchester City,8
+semi_finals,LASK,Como,4
+semi_finals,LASK,Club Brugge,3
+semi_finals,LASK,Inter,3
+semi_finals,LASK,Aston Villa,2
+semi_finals,LASK,Borussia Dortmund,2
+semi_finals,LASK,Manchester United,2
+semi_finals,LASK,Real Betis,2
+semi_finals,LASK,Sporting CP,2
+semi_finals,LASK,Atletico Madrid,1
+semi_finals,LASK,RB Leipzig,1
+semi_finals,LASK,VfB Stuttgart,1
+semi_finals,LASK,Viking,1
+semi_finals,Lens,Bayern Munich,9
+semi_finals,Lens,Arsenal,5
+semi_finals,Lens,Paris Saint-Germain,5
+semi_finals,Lens,Real Madrid,5
+semi_finals,Lens,Barcelona,4
+semi_finals,Lens,Borussia Dortmund,3
+semi_finals,Lens,Inter,3
+semi_finals,Lens,Liverpool,3
+semi_finals,Lens,Atletico Madrid,2
+semi_finals,Lens,Aston Villa,1
+semi_finals,Lens,Manchester City,1
+semi_finals,Lens,Porto,1
+semi_finals,Lens,Roma,1
+semi_finals,Lille,Paris Saint-Germain,9
+semi_finals,Lille,Barcelona,5
+semi_finals,Lille,Arsenal,4
+semi_finals,Lille,Bayern Munich,4
+semi_finals,Lille,Real Madrid,3
+semi_finals,Lille,Aston Villa,2
+semi_finals,Lille,Borussia Dortmund,2
+semi_finals,Lille,Atletico Madrid,1
+semi_finals,Lille,Inter,1
+semi_finals,Lille,Liverpool,1
+semi_finals,Lille,Napoli,1
+semi_finals,Lille,Porto,1
+semi_finals,Lille,Real Betis,1
+semi_finals,Lille,Sporting CP,1
+semi_finals,Lille,VfB Stuttgart,1
+semi_finals,Liverpool,Arsenal,1454
+semi_finals,Liverpool,Paris Saint-Germain,1269
+semi_finals,Liverpool,Bayern Munich,1261
+semi_finals,Liverpool,Real Madrid,1183
+semi_finals,Liverpool,Barcelona,1035
+semi_finals,Liverpool,Manchester City,598
+semi_finals,Liverpool,Aston Villa,358
+semi_finals,Liverpool,Inter,344
+semi_finals,Liverpool,Como,266
+semi_finals,Liverpool,Borussia Dortmund,235
+semi_finals,Liverpool,Sporting CP,229
+semi_finals,Liverpool,Atletico Madrid,167
+semi_finals,Liverpool,Club Brugge,159
+semi_finals,Liverpool,Roma,139
+semi_finals,Liverpool,Real Betis,94
+semi_finals,Liverpool,Porto,80
+semi_finals,Liverpool,Manchester United,72
+semi_finals,Liverpool,RB Leipzig,56
+semi_finals,Liverpool,VfB Stuttgart,42
+semi_finals,Liverpool,Galatasaray,36
+semi_finals,Liverpool,PSV Eindhoven,35
+semi_finals,Liverpool,Napoli,21
+semi_finals,Liverpool,Bodo/Glimt,18
+semi_finals,Liverpool,Villarreal,17
+semi_finals,Liverpool,Viking,11
+semi_finals,Liverpool,LASK,8
+semi_finals,Liverpool,Fenerbahce,5
+semi_finals,Liverpool,Lens,3
+semi_finals,Liverpool,Shakhtar Donetsk,3
+semi_finals,Liverpool,Feyenoord,2
+semi_finals,Liverpool,AEK Athens,1
+semi_finals,Liverpool,Lille,1
+semi_finals,Manchester City,Arsenal,2143
+semi_finals,Manchester City,Bayern Munich,1919
+semi_finals,Manchester City,Paris Saint-Germain,1861
+semi_finals,Manchester City,Real Madrid,1642
+semi_finals,Manchester City,Barcelona,1510
+semi_finals,Manchester City,Liverpool,598
+semi_finals,Manchester City,Inter,523
+semi_finals,Manchester City,Aston Villa,515
+semi_finals,Manchester City,Borussia Dortmund,371
+semi_finals,Manchester City,Como,335
+semi_finals,Manchester City,Sporting CP,288
+semi_finals,Manchester City,Club Brugge,279
+semi_finals,Manchester City,Atletico Madrid,242
+semi_finals,Manchester City,Roma,210
+semi_finals,Manchester City,Manchester United,143
+semi_finals,Manchester City,Porto,142
+semi_finals,Manchester City,Real Betis,132
+semi_finals,Manchester City,VfB Stuttgart,86
+semi_finals,Manchester City,RB Leipzig,64
+semi_finals,Manchester City,PSV Eindhoven,54
+semi_finals,Manchester City,Galatasaray,47
+semi_finals,Manchester City,Bodo/Glimt,36
+semi_finals,Manchester City,Napoli,34
+semi_finals,Manchester City,Villarreal,32
+semi_finals,Manchester City,Fenerbahce,21
+semi_finals,Manchester City,Viking,14
+semi_finals,Manchester City,LASK,8
+semi_finals,Manchester City,Shakhtar Donetsk,5
+semi_finals,Manchester City,AEK Athens,1
+semi_finals,Manchester City,Feyenoord,1
+semi_finals,Manchester City,Lens,1
+semi_finals,Manchester United,Arsenal,327
+semi_finals,Manchester United,Paris Saint-Germain,258
+semi_finals,Manchester United,Bayern Munich,257
+semi_finals,Manchester United,Real Madrid,208
+semi_finals,Manchester United,Barcelona,205
+semi_finals,Manchester United,Manchester City,143
+semi_finals,Manchester United,Inter,78
+semi_finals,Manchester United,Liverpool,72
+semi_finals,Manchester United,Aston Villa,69
+semi_finals,Manchester United,Como,50
+semi_finals,Manchester United,Borussia Dortmund,43
+semi_finals,Manchester United,Atletico Madrid,40
+semi_finals,Manchester United,Sporting CP,34
+semi_finals,Manchester United,Porto,30
+semi_finals,Manchester United,Club Brugge,28
+semi_finals,Manchester United,Roma,28
+semi_finals,Manchester United,VfB Stuttgart,15
+semi_finals,Manchester United,Real Betis,13
+semi_finals,Manchester United,RB Leipzig,11
+semi_finals,Manchester United,Galatasaray,8
+semi_finals,Manchester United,PSV Eindhoven,8
+semi_finals,Manchester United,Bodo/Glimt,6
+semi_finals,Manchester United,Napoli,4
+semi_finals,Manchester United,Viking,3
+semi_finals,Manchester United,LASK,2
+semi_finals,Manchester United,Shakhtar Donetsk,2
+semi_finals,Manchester United,AEK Athens,1
+semi_finals,Manchester United,Fenerbahce,1
+semi_finals,Manchester United,Feyenoord,1
+semi_finals,Manchester United,Villarreal,1
+semi_finals,Napoli,Arsenal,90
+semi_finals,Napoli,Bayern Munich,76
+semi_finals,Napoli,Barcelona,72
+semi_finals,Napoli,Real Madrid,68
+semi_finals,Napoli,Paris Saint-Germain,60
+semi_finals,Napoli,Manchester City,34
+semi_finals,Napoli,Inter,22
+semi_finals,Napoli,Liverpool,21
+semi_finals,Napoli,Aston Villa,16
+semi_finals,Napoli,Borussia Dortmund,14
+semi_finals,Napoli,Sporting CP,14
+semi_finals,Napoli,Roma,13
+semi_finals,Napoli,Atletico Madrid,10
+semi_finals,Napoli,Real Betis,10
+semi_finals,Napoli,Como,8
+semi_finals,Napoli,Club Brugge,6
+semi_finals,Napoli,Porto,5
+semi_finals,Napoli,RB Leipzig,5
+semi_finals,Napoli,Manchester United,4
+semi_finals,Napoli,Bodo/Glimt,2
+semi_finals,Napoli,Galatasaray,2
+semi_finals,Napoli,Villarreal,2
+semi_finals,Napoli,Lille,1
+semi_finals,Napoli,Shakhtar Donetsk,1
+semi_finals,Napoli,VfB Stuttgart,1
+semi_finals,Napoli,Viking,1
+semi_finals,PSV Eindhoven,Arsenal,117
+semi_finals,PSV Eindhoven,Bayern Munich,97
+semi_finals,PSV Eindhoven,Paris Saint-Germain,92
+semi_finals,PSV Eindhoven,Real Madrid,90
+semi_finals,PSV Eindhoven,Barcelona,80
+semi_finals,PSV Eindhoven,Manchester City,54
+semi_finals,PSV Eindhoven,Liverpool,35
+semi_finals,PSV Eindhoven,Inter,29
+semi_finals,PSV Eindhoven,Aston Villa,26
+semi_finals,PSV Eindhoven,Borussia Dortmund,17
+semi_finals,PSV Eindhoven,Como,17
+semi_finals,PSV Eindhoven,Sporting CP,13
+semi_finals,PSV Eindhoven,Club Brugge,11
+semi_finals,PSV Eindhoven,Roma,11
+semi_finals,PSV Eindhoven,Porto,9
+semi_finals,PSV Eindhoven,Manchester United,8
+semi_finals,PSV Eindhoven,Atletico Madrid,6
+semi_finals,PSV Eindhoven,Real Betis,6
+semi_finals,PSV Eindhoven,RB Leipzig,5
+semi_finals,PSV Eindhoven,Galatasaray,2
+semi_finals,PSV Eindhoven,VfB Stuttgart,2
+semi_finals,PSV Eindhoven,Bodo/Glimt,1
+semi_finals,PSV Eindhoven,Feyenoord,1
+semi_finals,PSV Eindhoven,Viking,1
+semi_finals,PSV Eindhoven,Villarreal,1
+semi_finals,Paris Saint-Germain,Bayern Munich,4137
+semi_finals,Paris Saint-Germain,Arsenal,4017
+semi_finals,Paris Saint-Germain,Barcelona,3533
+semi_finals,Paris Saint-Germain,Real Madrid,2910
+semi_finals,Paris Saint-Germain,Manchester City,1861
+semi_finals,Paris Saint-Germain,Liverpool,1269
+semi_finals,Paris Saint-Germain,Inter,973
+semi_finals,Paris Saint-Germain,Aston Villa,938
+semi_finals,Paris Saint-Germain,Borussia Dortmund,701
+semi_finals,Paris Saint-Germain,Como,610
+semi_finals,Paris Saint-Germain,Club Brugge,580
+semi_finals,Paris Saint-Germain,Sporting CP,563
+semi_finals,Paris Saint-Germain,Atletico Madrid,452
+semi_finals,Paris Saint-Germain,Roma,344
+semi_finals,Paris Saint-Germain,Porto,281
+semi_finals,Paris Saint-Germain,Manchester United,258
+semi_finals,Paris Saint-Germain,Real Betis,243
+semi_finals,Paris Saint-Germain,VfB Stuttgart,163
+semi_finals,Paris Saint-Germain,RB Leipzig,143
+semi_finals,Paris Saint-Germain,PSV Eindhoven,92
+semi_finals,Paris Saint-Germain,Galatasaray,86
+semi_finals,Paris Saint-Germain,Napoli,60
+semi_finals,Paris Saint-Germain,Villarreal,60
+semi_finals,Paris Saint-Germain,Bodo/Glimt,56
+semi_finals,Paris Saint-Germain,Viking,52
+semi_finals,Paris Saint-Germain,Fenerbahce,33
+semi_finals,Paris Saint-Germain,Shakhtar Donetsk,16
+semi_finals,Paris Saint-Germain,LASK,10
+semi_finals,Paris Saint-Germain,Lille,9
+semi_finals,Paris Saint-Germain,AEK Athens,5
+semi_finals,Paris Saint-Germain,Feyenoord,5
+semi_finals,Paris Saint-Germain,Lens,5
+semi_finals,Porto,Arsenal,316
+semi_finals,Porto,Bayern Munich,309
+semi_finals,Porto,Paris Saint-Germain,281
+semi_finals,Porto,Real Madrid,238
+semi_finals,Porto,Barcelona,205
+semi_finals,Porto,Manchester City,142
+semi_finals,Porto,Aston Villa,80
+semi_finals,Porto,Liverpool,80
+semi_finals,Porto,Inter,69
+semi_finals,Porto,Borussia Dortmund,67
+semi_finals,Porto,Atletico Madrid,53
+semi_finals,Porto,Como,50
+semi_finals,Porto,Sporting CP,48
+semi_finals,Porto,Club Brugge,44
+semi_finals,Porto,Roma,33
+semi_finals,Porto,Manchester United,30
+semi_finals,Porto,Real Betis,18
+semi_finals,Porto,VfB Stuttgart,12
+semi_finals,Porto,Galatasaray,11
+semi_finals,Porto,RB Leipzig,10
+semi_finals,Porto,PSV Eindhoven,9
+semi_finals,Porto,Bodo/Glimt,5
+semi_finals,Porto,Napoli,5
+semi_finals,Porto,Viking,3
+semi_finals,Porto,Fenerbahce,2
+semi_finals,Porto,Villarreal,2
+semi_finals,Porto,AEK Athens,1
+semi_finals,Porto,Lens,1
+semi_finals,Porto,Lille,1
+semi_finals,Porto,Shakhtar Donetsk,1
+semi_finals,RB Leipzig,Arsenal,161
+semi_finals,RB Leipzig,Bayern Munich,147
+semi_finals,RB Leipzig,Paris Saint-Germain,143
+semi_finals,RB Leipzig,Barcelona,127
+semi_finals,RB Leipzig,Real Madrid,114
+semi_finals,RB Leipzig,Manchester City,64
+semi_finals,RB Leipzig,Liverpool,56
+semi_finals,RB Leipzig,Inter,38
+semi_finals,RB Leipzig,Aston Villa,32
+semi_finals,RB Leipzig,Borussia Dortmund,31
+semi_finals,RB Leipzig,Como,25
+semi_finals,RB Leipzig,Atletico Madrid,22
+semi_finals,RB Leipzig,Club Brugge,21
+semi_finals,RB Leipzig,Sporting CP,21
+semi_finals,RB Leipzig,Roma,14
+semi_finals,RB Leipzig,Manchester United,11
+semi_finals,RB Leipzig,Porto,10
+semi_finals,RB Leipzig,Real Betis,6
+semi_finals,RB Leipzig,Napoli,5
+semi_finals,RB Leipzig,PSV Eindhoven,5
+semi_finals,RB Leipzig,VfB Stuttgart,5
+semi_finals,RB Leipzig,Galatasaray,2
+semi_finals,RB Leipzig,Viking,2
+semi_finals,RB Leipzig,Fenerbahce,1
+semi_finals,RB Leipzig,LASK,1
+semi_finals,RB Leipzig,Villarreal,1
+semi_finals,Real Betis,Arsenal,272
+semi_finals,Real Betis,Barcelona,270
+semi_finals,Real Betis,Bayern Munich,250
+semi_finals,Real Betis,Paris Saint-Germain,243
+semi_finals,Real Betis,Real Madrid,237
+semi_finals,Real Betis,Manchester City,132
+semi_finals,Real Betis,Liverpool,94
+semi_finals,Real Betis,Inter,79
+semi_finals,Real Betis,Aston Villa,71
+semi_finals,Real Betis,Borussia Dortmund,56
+semi_finals,Real Betis,Como,46
+semi_finals,Real Betis,Sporting CP,44
+semi_finals,Real Betis,Atletico Madrid,38
+semi_finals,Real Betis,Club Brugge,30
+semi_finals,Real Betis,Roma,23
+semi_finals,Real Betis,Porto,18
+semi_finals,Real Betis,Manchester United,13
+semi_finals,Real Betis,VfB Stuttgart,12
+semi_finals,Real Betis,Napoli,10
+semi_finals,Real Betis,Galatasaray,9
+semi_finals,Real Betis,PSV Eindhoven,6
+semi_finals,Real Betis,RB Leipzig,6
+semi_finals,Real Betis,Bodo/Glimt,5
+semi_finals,Real Betis,Viking,5
+semi_finals,Real Betis,LASK,2
+semi_finals,Real Betis,Shakhtar Donetsk,2
+semi_finals,Real Betis,Villarreal,2
+semi_finals,Real Betis,AEK Athens,1
+semi_finals,Real Betis,Fenerbahce,1
+semi_finals,Real Betis,Lille,1
+semi_finals,Real Madrid,Arsenal,4346
+semi_finals,Real Madrid,Bayern Munich,3600
+semi_finals,Real Madrid,Barcelona,3107
+semi_finals,Real Madrid,Paris Saint-Germain,2910
+semi_finals,Real Madrid,Manchester City,1642
+semi_finals,Real Madrid,Liverpool,1183
+semi_finals,Real Madrid,Inter,913
+semi_finals,Real Madrid,Aston Villa,889
+semi_finals,Real Madrid,Como,690
+semi_finals,Real Madrid,Borussia Dortmund,669
+semi_finals,Real Madrid,Sporting CP,523
+semi_finals,Real Madrid,Club Brugge,511
+semi_finals,Real Madrid,Atletico Madrid,451
+semi_finals,Real Madrid,Roma,331
+semi_finals,Real Madrid,Porto,238
+semi_finals,Real Madrid,Real Betis,237
+semi_finals,Real Madrid,Manchester United,208
+semi_finals,Real Madrid,VfB Stuttgart,134
+semi_finals,Real Madrid,RB Leipzig,114
+semi_finals,Real Madrid,PSV Eindhoven,90
+semi_finals,Real Madrid,Galatasaray,79
+semi_finals,Real Madrid,Napoli,68
+semi_finals,Real Madrid,Bodo/Glimt,51
+semi_finals,Real Madrid,Villarreal,45
+semi_finals,Real Madrid,Viking,43
+semi_finals,Real Madrid,Fenerbahce,35
+semi_finals,Real Madrid,LASK,10
+semi_finals,Real Madrid,Shakhtar Donetsk,9
+semi_finals,Real Madrid,Feyenoord,7
+semi_finals,Real Madrid,Lens,5
+semi_finals,Real Madrid,AEK Athens,3
+semi_finals,Real Madrid,Lille,3
+semi_finals,Roma,Arsenal,464
+semi_finals,Roma,Bayern Munich,363
+semi_finals,Roma,Paris Saint-Germain,344
+semi_finals,Roma,Barcelona,338
+semi_finals,Roma,Real Madrid,331
+semi_finals,Roma,Manchester City,210
+semi_finals,Roma,Liverpool,139
+semi_finals,Roma,Inter,110
+semi_finals,Roma,Aston Villa,100
+semi_finals,Roma,Borussia Dortmund,81
+semi_finals,Roma,Como,76
+semi_finals,Roma,Club Brugge,60
+semi_finals,Roma,Sporting CP,55
+semi_finals,Roma,Atletico Madrid,47
+semi_finals,Roma,Porto,33
+semi_finals,Roma,Manchester United,28
+semi_finals,Roma,Real Betis,23
+semi_finals,Roma,RB Leipzig,14
+semi_finals,Roma,VfB Stuttgart,14
+semi_finals,Roma,Galatasaray,13
+semi_finals,Roma,Napoli,13
+semi_finals,Roma,PSV Eindhoven,11
+semi_finals,Roma,Villarreal,9
+semi_finals,Roma,Fenerbahce,6
+semi_finals,Roma,Bodo/Glimt,4
+semi_finals,Roma,Viking,4
+semi_finals,Roma,Shakhtar Donetsk,2
+semi_finals,Roma,Feyenoord,1
+semi_finals,Roma,Lens,1
+semi_finals,Sabah,Aston Villa,1
+semi_finals,Shakhtar Donetsk,Barcelona,16
+semi_finals,Shakhtar Donetsk,Paris Saint-Germain,16
+semi_finals,Shakhtar Donetsk,Arsenal,15
+semi_finals,Shakhtar Donetsk,Bayern Munich,10
+semi_finals,Shakhtar Donetsk,Real Madrid,9
+semi_finals,Shakhtar Donetsk,Inter,7
+semi_finals,Shakhtar Donetsk,Aston Villa,5
+semi_finals,Shakhtar Donetsk,Manchester City,5
+semi_finals,Shakhtar Donetsk,Liverpool,3
+semi_finals,Shakhtar Donetsk,Atletico Madrid,2
+semi_finals,Shakhtar Donetsk,Borussia Dortmund,2
+semi_finals,Shakhtar Donetsk,Club Brugge,2
+semi_finals,Shakhtar Donetsk,Manchester United,2
+semi_finals,Shakhtar Donetsk,Real Betis,2
+semi_finals,Shakhtar Donetsk,Roma,2
+semi_finals,Shakhtar Donetsk,Bodo/Glimt,1
+semi_finals,Shakhtar Donetsk,Napoli,1
+semi_finals,Shakhtar Donetsk,Porto,1
+semi_finals,Shakhtar Donetsk,Sporting CP,1
+semi_finals,Shakhtar Donetsk,Villarreal,1
+semi_finals,Slavia Praha,Barcelona,1
+semi_finals,Sporting CP,Arsenal,714
+semi_finals,Sporting CP,Bayern Munich,670
+semi_finals,Sporting CP,Paris Saint-Germain,563
+semi_finals,Sporting CP,Barcelona,523
+semi_finals,Sporting CP,Real Madrid,523
+semi_finals,Sporting CP,Manchester City,288
+semi_finals,Sporting CP,Liverpool,229
+semi_finals,Sporting CP,Inter,211
+semi_finals,Sporting CP,Aston Villa,133
+semi_finals,Sporting CP,Como,130
+semi_finals,Sporting CP,Borussia Dortmund,128
+semi_finals,Sporting CP,Atletico Madrid,95
+semi_finals,Sporting CP,Club Brugge,81
+semi_finals,Sporting CP,Roma,55
+semi_finals,Sporting CP,Porto,48
+semi_finals,Sporting CP,Real Betis,44
+semi_finals,Sporting CP,Manchester United,34
+semi_finals,Sporting CP,RB Leipzig,21
+semi_finals,Sporting CP,VfB Stuttgart,19
+semi_finals,Sporting CP,Bodo/Glimt,18
+semi_finals,Sporting CP,Napoli,14
+semi_finals,Sporting CP,Galatasaray,13
+semi_finals,Sporting CP,PSV Eindhoven,13
+semi_finals,Sporting CP,Villarreal,9
+semi_finals,Sporting CP,Fenerbahce,6
+semi_finals,Sporting CP,Viking,5
+semi_finals,Sporting CP,AEK Athens,2
+semi_finals,Sporting CP,LASK,2
+semi_finals,Sporting CP,Feyenoord,1
+semi_finals,Sporting CP,Lille,1
+semi_finals,Sporting CP,Shakhtar Donetsk,1
+semi_finals,VfB Stuttgart,Arsenal,169
+semi_finals,VfB Stuttgart,Bayern Munich,164
+semi_finals,VfB Stuttgart,Paris Saint-Germain,163
+semi_finals,VfB Stuttgart,Barcelona,136
+semi_finals,VfB Stuttgart,Real Madrid,134
+semi_finals,VfB Stuttgart,Manchester City,86
+semi_finals,VfB Stuttgart,Liverpool,42
+semi_finals,VfB Stuttgart,Aston Villa,41
+semi_finals,VfB Stuttgart,Borussia Dortmund,35
+semi_finals,VfB Stuttgart,Inter,34
+semi_finals,VfB Stuttgart,Como,27
+semi_finals,VfB Stuttgart,Atletico Madrid,19
+semi_finals,VfB Stuttgart,Club Brugge,19
+semi_finals,VfB Stuttgart,Sporting CP,19
+semi_finals,VfB Stuttgart,Manchester United,15
+semi_finals,VfB Stuttgart,Roma,14
+semi_finals,VfB Stuttgart,Porto,12
+semi_finals,VfB Stuttgart,Real Betis,12
+semi_finals,VfB Stuttgart,Galatasaray,5
+semi_finals,VfB Stuttgart,RB Leipzig,5
+semi_finals,VfB Stuttgart,Viking,4
+semi_finals,VfB Stuttgart,PSV Eindhoven,2
+semi_finals,VfB Stuttgart,Bodo/Glimt,1
+semi_finals,VfB Stuttgart,LASK,1
+semi_finals,VfB Stuttgart,Lille,1
+semi_finals,VfB Stuttgart,Napoli,1
+semi_finals,VfB Stuttgart,Villarreal,1
+semi_finals,Viking,Bayern Munich,63
+semi_finals,Viking,Arsenal,54
+semi_finals,Viking,Paris Saint-Germain,52
+semi_finals,Viking,Barcelona,51
+semi_finals,Viking,Real Madrid,43
+semi_finals,Viking,Manchester City,14
+semi_finals,Viking,Inter,11
+semi_finals,Viking,Liverpool,11
+semi_finals,Viking,Borussia Dortmund,8
+semi_finals,Viking,Aston Villa,7
+semi_finals,Viking,Como,6
+semi_finals,Viking,Club Brugge,5
+semi_finals,Viking,Real Betis,5
+semi_finals,Viking,Sporting CP,5
+semi_finals,Viking,Roma,4
+semi_finals,Viking,VfB Stuttgart,4
+semi_finals,Viking,Manchester United,3
+semi_finals,Viking,Porto,3
+semi_finals,Viking,Atletico Madrid,2
+semi_finals,Viking,Galatasaray,2
+semi_finals,Viking,RB Leipzig,2
+semi_finals,Viking,Fenerbahce,1
+semi_finals,Viking,LASK,1
+semi_finals,Viking,Napoli,1
+semi_finals,Viking,PSV Eindhoven,1
+semi_finals,Villarreal,Paris Saint-Germain,60
+semi_finals,Villarreal,Barcelona,56
+semi_finals,Villarreal,Bayern Munich,53
+semi_finals,Villarreal,Arsenal,50
+semi_finals,Villarreal,Real Madrid,45
+semi_finals,Villarreal,Manchester City,32
+semi_finals,Villarreal,Inter,17
+semi_finals,Villarreal,Liverpool,17
+semi_finals,Villarreal,Aston Villa,13
+semi_finals,Villarreal,Club Brugge,9
+semi_finals,Villarreal,Como,9
+semi_finals,Villarreal,Roma,9
+semi_finals,Villarreal,Sporting CP,9
+semi_finals,Villarreal,Atletico Madrid,8
+semi_finals,Villarreal,Borussia Dortmund,7
+semi_finals,Villarreal,Napoli,2
+semi_finals,Villarreal,Porto,2
+semi_finals,Villarreal,Real Betis,2
+semi_finals,Villarreal,Galatasaray,1
+semi_finals,Villarreal,Manchester United,1
+semi_finals,Villarreal,PSV Eindhoven,1
+semi_finals,Villarreal,RB Leipzig,1
+semi_finals,Villarreal,Shakhtar Donetsk,1
+semi_finals,Villarreal,VfB Stuttgart,1
+final,AEK Athens,Barcelona,1
+final,AEK Athens,Club Brugge,1
+final,AEK Athens,Paris Saint-Germain,1
+final,Arsenal,Bayern Munich,3583
+final,Arsenal,Paris Saint-Germain,3246
+final,Arsenal,Barcelona,2786
+final,Arsenal,Real Madrid,2518
+final,Arsenal,Manchester City,1287
+final,Arsenal,Liverpool,752
+final,Arsenal,Inter,642
+final,Arsenal,Aston Villa,586
+final,Arsenal,Como,390
+final,Arsenal,Borussia Dortmund,374
+final,Arsenal,Sporting CP,343
+final,Arsenal,Atletico Madrid,306
+final,Arsenal,Club Brugge,270
+final,Arsenal,Roma,186
+final,Arsenal,Porto,144
+final,Arsenal,Manchester United,108
+final,Arsenal,Real Betis,85
+final,Arsenal,RB Leipzig,58
+final,Arsenal,VfB Stuttgart,51
+final,Arsenal,PSV Eindhoven,31
+final,Arsenal,Galatasaray,30
+final,Arsenal,Napoli,24
+final,Arsenal,Villarreal,20
+final,Arsenal,Bodo/Glimt,18
+final,Arsenal,Viking,15
+final,Arsenal,Fenerbahce,11
+final,Arsenal,Lens,4
+final,Arsenal,Lille,3
+final,Arsenal,Feyenoord,2
+final,Arsenal,LASK,2
+final,Arsenal,Shakhtar Donetsk,1
+final,Aston Villa,Arsenal,586
+final,Aston Villa,Bayern Munich,487
+final,Aston Villa,Barcelona,363
+final,Aston Villa,Paris Saint-Germain,309
+final,Aston Villa,Real Madrid,299
+final,Aston Villa,Manchester City,165
+final,Aston Villa,Liverpool,81
+final,Aston Villa,Inter,64
+final,Aston Villa,Borussia Dortmund,48
+final,Aston Villa,Atletico Madrid,36
+final,Aston Villa,Sporting CP,34
+final,Aston Villa,Como,30
+final,Aston Villa,Roma,22
+final,Aston Villa,Club Brugge,20
+final,Aston Villa,Porto,18
+final,Aston Villa,Real Betis,17
+final,Aston Villa,Manchester United,15
+final,Aston Villa,RB Leipzig,9
+final,Aston Villa,VfB Stuttgart,6
+final,Aston Villa,PSV Eindhoven,5
+final,Aston Villa,Bodo/Glimt,4
+final,Aston Villa,Galatasaray,3
+final,Aston Villa,LASK,2
+final,Aston Villa,Napoli,2
+final,Aston Villa,Villarreal,2
+final,Atletico Madrid,Arsenal,306
+final,Atletico Madrid,Bayern Munich,242
+final,Atletico Madrid,Paris Saint-Germain,185
+final,Atletico Madrid,Real Madrid,179
+final,Atletico Madrid,Barcelona,153
+final,Atletico Madrid,Manchester City,97
+final,Atletico Madrid,Liverpool,57
+final,Atletico Madrid,Inter,47
+final,Atletico Madrid,Aston Villa,36
+final,Atletico Madrid,Borussia Dortmund,29
+final,Atletico Madrid,Como,28
+final,Atletico Madrid,Sporting CP,26
+final,Atletico Madrid,Club Brugge,14
+final,Atletico Madrid,Roma,13
+final,Atletico Madrid,Porto,8
+final,Atletico Madrid,Real Betis,6
+final,Atletico Madrid,Galatasaray,5
+final,Atletico Madrid,Manchester United,5
+final,Atletico Madrid,VfB Stuttgart,2
+final,Atletico Madrid,Bodo/Glimt,1
+final,Atletico Madrid,PSV Eindhoven,1
+final,Atletico Madrid,RB Leipzig,1
+final,Atletico Madrid,Villarreal,1
+final,Barcelona,Arsenal,2786
+final,Barcelona,Bayern Munich,2443
+final,Barcelona,Paris Saint-Germain,1913
+final,Barcelona,Real Madrid,1809
+final,Barcelona,Manchester City,811
+final,Barcelona,Liverpool,481
+final,Barcelona,Inter,439
+final,Barcelona,Aston Villa,363
+final,Barcelona,Borussia Dortmund,258
+final,Barcelona,Como,244
+final,Barcelona,Sporting CP,176
+final,Barcelona,Club Brugge,166
+final,Barcelona,Atletico Madrid,153
+final,Barcelona,Roma,131
+final,Barcelona,Porto,89
+final,Barcelona,Manchester United,85
+final,Barcelona,Real Betis,71
+final,Barcelona,RB Leipzig,44
+final,Barcelona,VfB Stuttgart,42
+final,Barcelona,Galatasaray,24
+final,Barcelona,Napoli,24
+final,Barcelona,Bodo/Glimt,17
+final,Barcelona,PSV Eindhoven,17
+final,Barcelona,Villarreal,15
+final,Barcelona,Fenerbahce,7
+final,Barcelona,LASK,5
+final,Barcelona,Viking,5
+final,Barcelona,Shakhtar Donetsk,4
+final,Barcelona,AEK Athens,1
+final,Barcelona,Feyenoord,1
+final,Bayern Munich,Arsenal,3583
+final,Bayern Munich,Paris Saint-Germain,2569
+final,Bayern Munich,Barcelona,2443
+final,Bayern Munich,Real Madrid,2339
+final,Bayern Munich,Manchester City,1152
+final,Bayern Munich,Liverpool,615
+final,Bayern Munich,Inter,589
+final,Bayern Munich,Aston Villa,487
+final,Bayern Munich,Borussia Dortmund,332
+final,Bayern Munich,Como,319
+final,Bayern Munich,Sporting CP,272
+final,Bayern Munich,Atletico Madrid,242
+final,Bayern Munich,Club Brugge,204
+final,Bayern Munich,Roma,177
+final,Bayern Munich,Porto,125
+final,Bayern Munich,Manchester United,102
+final,Bayern Munich,Real Betis,95
+final,Bayern Munich,RB Leipzig,49
+final,Bayern Munich,VfB Stuttgart,46
+final,Bayern Munich,PSV Eindhoven,40
+final,Bayern Munich,Napoli,24
+final,Bayern Munich,Bodo/Glimt,20
+final,Bayern Munich,Villarreal,19
+final,Bayern Munich,Galatasaray,17
+final,Bayern Munich,Viking,12
+final,Bayern Munich,Fenerbahce,11
+final,Bayern Munich,Shakhtar Donetsk,7
+final,Bayern Munich,LASK,2
+final,Bayern Munich,Lille,2
+final,Bodo/Glimt,Bayern Munich,20
+final,Bodo/Glimt,Paris Saint-Germain,19
+final,Bodo/Glimt,Arsenal,18
+final,Bodo/Glimt,Barcelona,17
+final,Bodo/Glimt,Real Madrid,7
+final,Bodo/Glimt,Liverpool,5
+final,Bodo/Glimt,Aston Villa,4
+final,Bodo/Glimt,Manchester City,3
+final,Bodo/Glimt,Sporting CP,3
+final,Bodo/Glimt,Como,2
+final,Bodo/Glimt,Atletico Madrid,1
+final,Bodo/Glimt,Club Brugge,1
+final,Bodo/Glimt,Fenerbahce,1
+final,Bodo/Glimt,Inter,1
+final,Bodo/Glimt,Porto,1
+final,Bodo/Glimt,Real Betis,1
+final,Bodo/Glimt,Roma,1
+final,Bodo/Glimt,VfB Stuttgart,1
+final,Bodo/Glimt,Viking,1
+final,Borussia Dortmund,Arsenal,374
+final,Borussia Dortmund,Bayern Munich,332
+final,Borussia Dortmund,Barcelona,258
+final,Borussia Dortmund,Paris Saint-Germain,247
+final,Borussia Dortmund,Real Madrid,221
+final,Borussia Dortmund,Manchester City,123
+final,Borussia Dortmund,Liverpool,68
+final,Borussia Dortmund,Inter,66
+final,Borussia Dortmund,Aston Villa,48
+final,Borussia Dortmund,Sporting CP,36
+final,Borussia Dortmund,Como,30
+final,Borussia Dortmund,Atletico Madrid,29
+final,Borussia Dortmund,Club Brugge,23
+final,Borussia Dortmund,Roma,21
+final,Borussia Dortmund,Porto,11
+final,Borussia Dortmund,Real Betis,10
+final,Borussia Dortmund,VfB Stuttgart,6
+final,Borussia Dortmund,Manchester United,5
+final,Borussia Dortmund,PSV Eindhoven,4
+final,Borussia Dortmund,Villarreal,4
+final,Borussia Dortmund,Napoli,3
+final,Borussia Dortmund,RB Leipzig,3
+final,Borussia Dortmund,Viking,2
+final,Borussia Dortmund,Galatasaray,1
+final,Club Brugge,Arsenal,270
+final,Club Brugge,Bayern Munich,204
+final,Club Brugge,Barcelona,166
+final,Club Brugge,Paris Saint-Germain,158
+final,Club Brugge,Real Madrid,128
+final,Club Brugge,Manchester City,81
+final,Club Brugge,Liverpool,31
+final,Club Brugge,Inter,29
+final,Club Brugge,Borussia Dortmund,23
+final,Club Brugge,Aston Villa,20
+final,Club Brugge,Sporting CP,18
+final,Club Brugge,Como,16
+final,Club Brugge,Atletico Madrid,14
+final,Club Brugge,Roma,9
+final,Club Brugge,Porto,7
+final,Club Brugge,Real Betis,6
+final,Club Brugge,RB Leipzig,4
+final,Club Brugge,Galatasaray,3
+final,Club Brugge,PSV Eindhoven,2
+final,Club Brugge,VfB Stuttgart,2
+final,Club Brugge,AEK Athens,1
+final,Club Brugge,Bodo/Glimt,1
+final,Club Brugge,Feyenoord,1
+final,Club Brugge,Napoli,1
+final,Club Brugge,Viking,1
+final,Club Brugge,Villarreal,1
+final,Como,Arsenal,390
+final,Como,Bayern Munich,319
+final,Como,Barcelona,244
+final,Como,Paris Saint-Germain,218
+final,Como,Real Madrid,192
+final,Como,Manchester City,101
+final,Como,Inter,62
+final,Como,Liverpool,47
+final,Como,Aston Villa,30
+final,Como,Borussia Dortmund,30
+final,Como,Atletico Madrid,28
+final,Como,Sporting CP,25
+final,Como,Club Brugge,16
+final,Como,Roma,12
+final,Como,Manchester United,7
+final,Como,Porto,6
+final,Como,Real Betis,6
+final,Como,RB Leipzig,5
+final,Como,PSV Eindhoven,4
+final,Como,Fenerbahce,3
+final,Como,Bodo/Glimt,2
+final,Como,Villarreal,2
+final,Como,Feyenoord,1
+final,Como,LASK,1
+final,Como,Lens,1
+final,Como,Napoli,1
+final,Como,VfB Stuttgart,1
+final,Como,Viking,1
+final,Fenerbahce,Arsenal,11
+final,Fenerbahce,Bayern Munich,11
+final,Fenerbahce,Barcelona,7
+final,Fenerbahce,Real Madrid,5
+final,Fenerbahce,Paris Saint-Germain,4
+final,Fenerbahce,Como,3
+final,Fenerbahce,Bodo/Glimt,1
+final,Fenerbahce,Inter,1
+final,Fenerbahce,Manchester City,1
+final,Fenerbahce,PSV Eindhoven,1
+final,Fenerbahce,Porto,1
+final,Feyenoord,Arsenal,2
+final,Feyenoord,Sporting CP,2
+final,Feyenoord,Barcelona,1
+final,Feyenoord,Club Brugge,1
+final,Feyenoord,Como,1
+final,Feyenoord,Liverpool,1
+final,Feyenoord,Real Madrid,1
+final,Galatasaray,Arsenal,30
+final,Galatasaray,Paris Saint-Germain,25
+final,Galatasaray,Barcelona,24
+final,Galatasaray,Real Madrid,19
+final,Galatasaray,Bayern Munich,17
+final,Galatasaray,Manchester City,11
+final,Galatasaray,Atletico Madrid,5
+final,Galatasaray,Inter,5
+final,Galatasaray,Aston Villa,3
+final,Galatasaray,Club Brugge,3
+final,Galatasaray,Liverpool,3
+final,Galatasaray,Manchester United,3
+final,Galatasaray,Borussia Dortmund,1
+final,Galatasaray,Porto,1
+final,Galatasaray,RB Leipzig,1
+final,Galatasaray,Sporting CP,1
+final,Inter,Arsenal,642
+final,Inter,Bayern Munich,589
+final,Inter,Barcelona,439
+final,Inter,Paris Saint-Germain,422
+final,Inter,Real Madrid,409
+final,Inter,Manchester City,183
+final,Inter,Liverpool,99
+final,Inter,Borussia Dortmund,66
+final,Inter,Aston Villa,64
+final,Inter,Como,62
+final,Inter,Sporting CP,50
+final,Inter,Atletico Madrid,47
+final,Inter,Roma,34
+final,Inter,Club Brugge,29
+final,Inter,Porto,23
+final,Inter,Manchester United,21
+final,Inter,Real Betis,14
+final,Inter,VfB Stuttgart,12
+final,Inter,RB Leipzig,10
+final,Inter,PSV Eindhoven,6
+final,Inter,Galatasaray,5
+final,Inter,Shakhtar Donetsk,4
+final,Inter,Villarreal,4
+final,Inter,Napoli,3
+final,Inter,Bodo/Glimt,1
+final,Inter,Fenerbahce,1
+final,Inter,Viking,1
+final,LASK,Barcelona,5
+final,LASK,Arsenal,2
+final,LASK,Aston Villa,2
+final,LASK,Bayern Munich,2
+final,LASK,Como,1
+final,LASK,Liverpool,1
+final,LASK,Manchester City,1
+final,LASK,Porto,1
+final,LASK,Real Madrid,1
+final,Lens,Arsenal,4
+final,Lens,Como,1
+final,Lens,Paris Saint-Germain,1
+final,Lille,Arsenal,3
+final,Lille,Real Madrid,3
+final,Lille,Bayern Munich,2
+final,Liverpool,Arsenal,752
+final,Liverpool,Bayern Munich,615
+final,Liverpool,Paris Saint-Germain,503
+final,Liverpool,Real Madrid,482
+final,Liverpool,Barcelona,481
+final,Liverpool,Manchester City,224
+final,Liverpool,Inter,99
+final,Liverpool,Aston Villa,81
+final,Liverpool,Borussia Dortmund,68
+final,Liverpool,Atletico Madrid,57
+final,Liverpool,Sporting CP,49
+final,Liverpool,Como,47
+final,Liverpool,Roma,46
+final,Liverpool,Club Brugge,31
+final,Liverpool,Manchester United,22
+final,Liverpool,Porto,17
+final,Liverpool,Real Betis,16
+final,Liverpool,VfB Stuttgart,10
+final,Liverpool,Bodo/Glimt,5
+final,Liverpool,PSV Eindhoven,5
+final,Liverpool,RB Leipzig,4
+final,Liverpool,Villarreal,4
+final,Liverpool,Galatasaray,3
+final,Liverpool,Napoli,3
+final,Liverpool,Viking,2
+final,Liverpool,Feyenoord,1
+final,Liverpool,LASK,1
+final,Liverpool,Shakhtar Donetsk,1
+final,Manchester City,Arsenal,1287
+final,Manchester City,Bayern Munich,1152
+final,Manchester City,Paris Saint-Germain,842
+final,Manchester City,Barcelona,811
+final,Manchester City,Real Madrid,776
+final,Manchester City,Liverpool,224
+final,Manchester City,Inter,183
+final,Manchester City,Aston Villa,165
+final,Manchester City,Borussia Dortmund,123
+final,Manchester City,Como,101
+final,Manchester City,Atletico Madrid,97
+final,Manchester City,Club Brugge,81
+final,Manchester City,Sporting CP,81
+final,Manchester City,Roma,56
+final,Manchester City,Porto,44
+final,Manchester City,Real Betis,37
+final,Manchester City,Manchester United,27
+final,Manchester City,RB Leipzig,17
+final,Manchester City,VfB Stuttgart,17
+final,Manchester City,Galatasaray,11
+final,Manchester City,Napoli,10
+final,Manchester City,PSV Eindhoven,10
+final,Manchester City,Viking,5
+final,Manchester City,Villarreal,4
+final,Manchester City,Bodo/Glimt,3
+final,Manchester City,Shakhtar Donetsk,2
+final,Manchester City,Fenerbahce,1
+final,Manchester City,LASK,1
+final,Manchester United,Arsenal,108
+final,Manchester United,Bayern Munich,102
+final,Manchester United,Barcelona,85
+final,Manchester United,Paris Saint-Germain,79
+final,Manchester United,Real Madrid,78
+final,Manchester United,Manchester City,27
+final,Manchester United,Liverpool,22
+final,Manchester United,Inter,21
+final,Manchester United,Aston Villa,15
+final,Manchester United,Sporting CP,12
+final,Manchester United,Como,7
+final,Manchester United,Roma,6
+final,Manchester United,Atletico Madrid,5
+final,Manchester United,Borussia Dortmund,5
+final,Manchester United,Napoli,4
+final,Manchester United,PSV Eindhoven,4
+final,Manchester United,Real Betis,4
+final,Manchester United,Galatasaray,3
+final,Manchester United,VfB Stuttgart,3
+final,Manchester United,Porto,2
+final,Manchester United,RB Leipzig,2
+final,Manchester United,Viking,1
+final,Napoli,Arsenal,24
+final,Napoli,Barcelona,24
+final,Napoli,Bayern Munich,24
+final,Napoli,Paris Saint-Germain,21
+final,Napoli,Real Madrid,11
+final,Napoli,Manchester City,10
+final,Napoli,Manchester United,4
+final,Napoli,Borussia Dortmund,3
+final,Napoli,Inter,3
+final,Napoli,Liverpool,3
+final,Napoli,Aston Villa,2
+final,Napoli,RB Leipzig,2
+final,Napoli,Real Betis,2
+final,Napoli,Club Brugge,1
+final,Napoli,Como,1
+final,Napoli,Porto,1
+final,Napoli,Roma,1
+final,Napoli,Sporting CP,1
+final,Napoli,VfB Stuttgart,1
+final,PSV Eindhoven,Bayern Munich,40
+final,PSV Eindhoven,Arsenal,31
+final,PSV Eindhoven,Paris Saint-Germain,25
+final,PSV Eindhoven,Real Madrid,24
+final,PSV Eindhoven,Barcelona,17
+final,PSV Eindhoven,Manchester City,10
+final,PSV Eindhoven,Inter,6
+final,PSV Eindhoven,Aston Villa,5
+final,PSV Eindhoven,Liverpool,5
+final,PSV Eindhoven,Borussia Dortmund,4
+final,PSV Eindhoven,Como,4
+final,PSV Eindhoven,Manchester United,4
+final,PSV Eindhoven,Roma,4
+final,PSV Eindhoven,Club Brugge,2
+final,PSV Eindhoven,Porto,2
+final,PSV Eindhoven,Real Betis,2
+final,PSV Eindhoven,Atletico Madrid,1
+final,PSV Eindhoven,Fenerbahce,1
+final,PSV Eindhoven,Sporting CP,1
+final,Paris Saint-Germain,Arsenal,3246
+final,Paris Saint-Germain,Bayern Munich,2569
+final,Paris Saint-Germain,Real Madrid,2199
+final,Paris Saint-Germain,Barcelona,1913
+final,Paris Saint-Germain,Manchester City,842
+final,Paris Saint-Germain,Liverpool,503
+final,Paris Saint-Germain,Inter,422
+final,Paris Saint-Germain,Aston Villa,309
+final,Paris Saint-Germain,Borussia Dortmund,247
+final,Paris Saint-Germain,Como,218
+final,Paris Saint-Germain,Sporting CP,204
+final,Paris Saint-Germain,Atletico Madrid,185
+final,Paris Saint-Germain,Club Brugge,158
+final,Paris Saint-Germain,Roma,123
+final,Paris Saint-Germain,Manchester United,79
+final,Paris Saint-Germain,Porto,71
+final,Paris Saint-Germain,Real Betis,64
+final,Paris Saint-Germain,VfB Stuttgart,33
+final,Paris Saint-Germain,RB Leipzig,32
+final,Paris Saint-Germain,Galatasaray,25
+final,Paris Saint-Germain,PSV Eindhoven,25
+final,Paris Saint-Germain,Napoli,21
+final,Paris Saint-Germain,Bodo/Glimt,19
+final,Paris Saint-Germain,Viking,9
+final,Paris Saint-Germain,Villarreal,6
+final,Paris Saint-Germain,Shakhtar Donetsk,5
+final,Paris Saint-Germain,Fenerbahce,4
+final,Paris Saint-Germain,AEK Athens,1
+final,Paris Saint-Germain,Lens,1
+final,Porto,Arsenal,144
+final,Porto,Bayern Munich,125
+final,Porto,Real Madrid,96
+final,Porto,Barcelona,89
+final,Porto,Paris Saint-Germain,71
+final,Porto,Manchester City,44
+final,Porto,Inter,23
+final,Porto,Aston Villa,18
+final,Porto,Liverpool,17
+final,Porto,Sporting CP,15
+final,Porto,Borussia Dortmund,11
+final,Porto,Atletico Madrid,8
+final,Porto,Club Brugge,7
+final,Porto,Como,6
+final,Porto,Roma,5
+final,Porto,Real Betis,4
+final,Porto,Manchester United,2
+final,Porto,PSV Eindhoven,2
+final,Porto,VfB Stuttgart,2
+final,Porto,Bodo/Glimt,1
+final,Porto,Fenerbahce,1
+final,Porto,Galatasaray,1
+final,Porto,LASK,1
+final,Porto,Napoli,1
+final,Porto,Shakhtar Donetsk,1
+final,RB Leipzig,Arsenal,58
+final,RB Leipzig,Bayern Munich,49
+final,RB Leipzig,Barcelona,44
+final,RB Leipzig,Real Madrid,35
+final,RB Leipzig,Paris Saint-Germain,32
+final,RB Leipzig,Manchester City,17
+final,RB Leipzig,Inter,10
+final,RB Leipzig,Aston Villa,9
+final,RB Leipzig,Como,5
+final,RB Leipzig,Roma,5
+final,RB Leipzig,Sporting CP,5
+final,RB Leipzig,Club Brugge,4
+final,RB Leipzig,Liverpool,4
+final,RB Leipzig,Borussia Dortmund,3
+final,RB Leipzig,Manchester United,2
+final,RB Leipzig,Napoli,2
+final,RB Leipzig,Atletico Madrid,1
+final,RB Leipzig,Galatasaray,1
+final,RB Leipzig,Real Betis,1
+final,RB Leipzig,Viking,1
+final,Real Betis,Bayern Munich,95
+final,Real Betis,Arsenal,85
+final,Real Betis,Barcelona,71
+final,Real Betis,Paris Saint-Germain,64
+final,Real Betis,Real Madrid,60
+final,Real Betis,Manchester City,37
+final,Real Betis,Aston Villa,17
+final,Real Betis,Liverpool,16
+final,Real Betis,Inter,14
+final,Real Betis,Borussia Dortmund,10
+final,Real Betis,Sporting CP,8
+final,Real Betis,Atletico Madrid,6
+final,Real Betis,Club Brugge,6
+final,Real Betis,Como,6
+final,Real Betis,Manchester United,4
+final,Real Betis,Porto,4
+final,Real Betis,Roma,4
+final,Real Betis,Napoli,2
+final,Real Betis,PSV Eindhoven,2
+final,Real Betis,Bodo/Glimt,1
+final,Real Betis,RB Leipzig,1
+final,Real Betis,VfB Stuttgart,1
+final,Real Madrid,Arsenal,2518
+final,Real Madrid,Bayern Munich,2339
+final,Real Madrid,Paris Saint-Germain,2199
+final,Real Madrid,Barcelona,1809
+final,Real Madrid,Manchester City,776
+final,Real Madrid,Liverpool,482
+final,Real Madrid,Inter,409
+final,Real Madrid,Aston Villa,299
+final,Real Madrid,Borussia Dortmund,221
+final,Real Madrid,Como,192
+final,Real Madrid,Sporting CP,182
+final,Real Madrid,Atletico Madrid,179
+final,Real Madrid,Roma,151
+final,Real Madrid,Club Brugge,128
+final,Real Madrid,Porto,96
+final,Real Madrid,Manchester United,78
+final,Real Madrid,Real Betis,60
+final,Real Madrid,RB Leipzig,35
+final,Real Madrid,VfB Stuttgart,33
+final,Real Madrid,PSV Eindhoven,24
+final,Real Madrid,Galatasaray,19
+final,Real Madrid,Villarreal,12
+final,Real Madrid,Napoli,11
+final,Real Madrid,Bodo/Glimt,7
+final,Real Madrid,Viking,6
+final,Real Madrid,Fenerbahce,5
+final,Real Madrid,Lille,3
+final,Real Madrid,Feyenoord,1
+final,Real Madrid,LASK,1
+final,Real Madrid,Shakhtar Donetsk,1
+final,Roma,Arsenal,186
+final,Roma,Bayern Munich,177
+final,Roma,Real Madrid,151
+final,Roma,Barcelona,131
+final,Roma,Paris Saint-Germain,123
+final,Roma,Manchester City,56
+final,Roma,Liverpool,46
+final,Roma,Inter,34
+final,Roma,Aston Villa,22
+final,Roma,Borussia Dortmund,21
+final,Roma,Atletico Madrid,13
+final,Roma,Como,12
+final,Roma,Sporting CP,12
+final,Roma,Club Brugge,9
+final,Roma,Manchester United,6
+final,Roma,Porto,5
+final,Roma,RB Leipzig,5
+final,Roma,PSV Eindhoven,4
+final,Roma,Real Betis,4
+final,Roma,VfB Stuttgart,2
+final,Roma,Bodo/Glimt,1
+final,Roma,Napoli,1
+final,Roma,Villarreal,1
+final,Shakhtar Donetsk,Bayern Munich,7
+final,Shakhtar Donetsk,Paris Saint-Germain,5
+final,Shakhtar Donetsk,Barcelona,4
+final,Shakhtar Donetsk,Inter,4
+final,Shakhtar Donetsk,Manchester City,2
+final,Shakhtar Donetsk,Arsenal,1
+final,Shakhtar Donetsk,Liverpool,1
+final,Shakhtar Donetsk,Porto,1
+final,Shakhtar Donetsk,Real Madrid,1
+final,Sporting CP,Arsenal,343
+final,Sporting CP,Bayern Munich,272
+final,Sporting CP,Paris Saint-Germain,204
+final,Sporting CP,Real Madrid,182
+final,Sporting CP,Barcelona,176
+final,Sporting CP,Manchester City,81
+final,Sporting CP,Inter,50
+final,Sporting CP,Liverpool,49
+final,Sporting CP,Borussia Dortmund,36
+final,Sporting CP,Aston Villa,34
+final,Sporting CP,Atletico Madrid,26
+final,Sporting CP,Como,25
+final,Sporting CP,Club Brugge,18
+final,Sporting CP,Porto,15
+final,Sporting CP,Manchester United,12
+final,Sporting CP,Roma,12
+final,Sporting CP,Real Betis,8
+final,Sporting CP,RB Leipzig,5
+final,Sporting CP,Villarreal,4
+final,Sporting CP,Bodo/Glimt,3
+final,Sporting CP,Feyenoord,2
+final,Sporting CP,Viking,2
+final,Sporting CP,Galatasaray,1
+final,Sporting CP,Napoli,1
+final,Sporting CP,PSV Eindhoven,1
+final,Sporting CP,VfB Stuttgart,1
+final,VfB Stuttgart,Arsenal,51
+final,VfB Stuttgart,Bayern Munich,46
+final,VfB Stuttgart,Barcelona,42
+final,VfB Stuttgart,Paris Saint-Germain,33
+final,VfB Stuttgart,Real Madrid,33
+final,VfB Stuttgart,Manchester City,17
+final,VfB Stuttgart,Inter,12
+final,VfB Stuttgart,Liverpool,10
+final,VfB Stuttgart,Aston Villa,6
+final,VfB Stuttgart,Borussia Dortmund,6
+final,VfB Stuttgart,Manchester United,3
+final,VfB Stuttgart,Atletico Madrid,2
+final,VfB Stuttgart,Club Brugge,2
+final,VfB Stuttgart,Porto,2
+final,VfB Stuttgart,Roma,2
+final,VfB Stuttgart,Bodo/Glimt,1
+final,VfB Stuttgart,Como,1
+final,VfB Stuttgart,Napoli,1
+final,VfB Stuttgart,Real Betis,1
+final,VfB Stuttgart,Sporting CP,1
+final,VfB Stuttgart,Viking,1
+final,Viking,Arsenal,15
+final,Viking,Bayern Munich,12
+final,Viking,Paris Saint-Germain,9
+final,Viking,Real Madrid,6
+final,Viking,Barcelona,5
+final,Viking,Manchester City,5
+final,Viking,Borussia Dortmund,2
+final,Viking,Liverpool,2
+final,Viking,Sporting CP,2
+final,Viking,Bodo/Glimt,1
+final,Viking,Club Brugge,1
+final,Viking,Como,1
+final,Viking,Inter,1
+final,Viking,Manchester United,1
+final,Viking,RB Leipzig,1
+final,Viking,VfB Stuttgart,1
+final,Villarreal,Arsenal,20
+final,Villarreal,Bayern Munich,19
+final,Villarreal,Barcelona,15
+final,Villarreal,Real Madrid,12
+final,Villarreal,Paris Saint-Germain,6
+final,Villarreal,Borussia Dortmund,4
+final,Villarreal,Inter,4
+final,Villarreal,Liverpool,4
+final,Villarreal,Manchester City,4
+final,Villarreal,Sporting CP,4
+final,Villarreal,Aston Villa,2
+final,Villarreal,Como,2
+final,Villarreal,Atletico Madrid,1
+final,Villarreal,Club Brugge,1
+final,Villarreal,Roma,1
