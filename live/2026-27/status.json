@@ -2,32 +2,33 @@
   "season": "2026-27",
   "state": "ok",
   "message": "",
-  "pid": 74016,
+  "pid": 69080,
   "model": "v3",
   "iterations": 50000,
   "seed": 20260907,
-  "git_commit": "d77776384b588cd163f2e843f40749a8bcf6eab0",
-  "started_at_utc": "2026-11-24T12:06:08+00:00",
+  "git_commit": "ebdcbb623c750129ce832aca22ca14876a2a4b68",
+  "started_at_utc": "2026-12-08T10:05:02+00:00",
   "collisions": [],
   "pruned": [],
   "wikipedia_refreshed": true,
-  "through_matchday": 4,
-  "as_of": "2026-11-23",
-  "played_matches": 72,
+  "through_matchday": 5,
+  "as_of": "2026-12-07",
+  "played_matches": 90,
   "completed_matchdays": [
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
   "partial_matchdays": {},
-  "next_matchday": 5,
-  "next_matchday_first_date": "2026-11-24",
+  "next_matchday": 6,
+  "next_matchday_first_date": "2026-12-08",
   "domestic_gaps": [],
   "allow_stale": false,
-  "domestic_last_result": "2026-11-22",
-  "inputs_hash": "sha256:8f22ea8a2b22e4b867defb2a8cd44cdcbaf51bbc228ac535bd16b8676e2c8223",
-  "anchor_matchday": 3,
+  "domestic_last_result": "2026-12-06",
+  "inputs_hash": "sha256:af297bf82e97e7fb306fc4285ba0db44db9a855d25d3f27c6c1d0ef06bb2b3a8",
+  "anchor_matchday": 4,
   "simulate_returncode": 0,
   "verification_passed": true,
   "sources": {
@@ -40,16 +41,16 @@
       "used_to": "2021-05-23"
     },
     "domestic/football_data_current": {
-      "cached_to": "2026-11-23",
-      "used_to": "2026-11-22"
+      "cached_to": "2026-12-07",
+      "used_to": "2026-12-06"
     },
     "european/openfootball": {
       "cached_to": "2026-05-30",
       "used_to": "2026-05-30"
     },
     "european/wikipedia": {
-      "cached_to": "2026-11-04",
-      "used_to": "2026-11-04"
+      "cached_to": "2026-11-25",
+      "used_to": "2026-11-25"
     },
     "squad_value/transfermarkt": {
       "cached_to": "2026-06-28",
@@ -64,16 +65,16 @@
     "uniform"
   ],
   "evaluations_added": [],
-  "finished_at_utc": "2026-11-24T12:15:01+00:00",
-  "duration_seconds": 533.1,
+  "finished_at_utc": "2026-12-08T10:14:08+00:00",
+  "duration_seconds": 545.4,
   "artefacts": [
-    "forecast_md4.csv",
-    "next_matchday_5.csv",
-    "positions_md4.csv",
-    "knockout_paths_md4.csv",
-    "ratings_md4.csv",
-    "remaining_fixtures_md4.csv",
-    "matchday_4_evaluation.csv",
+    "forecast_md5.csv",
+    "next_matchday_6.csv",
+    "positions_md5.csv",
+    "knockout_paths_md5.csv",
+    "ratings_md5.csv",
+    "remaining_fixtures_md5.csv",
+    "matchday_5_evaluation.csv",
     "information_set.csv",
     "model_tracking.csv"
   ]
